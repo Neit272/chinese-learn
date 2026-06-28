@@ -1,0 +1,1184 @@
+{
+  "name": "HSK 2.0 - Cấp 2",
+  "group": "HSK_2_0",
+  "hskLevel": 2,
+  "cardCount": 147,
+  "cards": [
+    {
+      "id": "cmqvh89e70awq8dm6selyursv",
+      "chinese": "一起",
+      "pinyin": "yī qǐ",
+      "meaning": "cùng nhau",
+      "exampleSentence": "我们一起去看电影吧。 wǒmen yìqǐ qù kàn diànyǐng ba. Chúng ta cùng nhau đi xem phim đi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax58dm62z3ywe07",
+      "chinese": "丈夫",
+      "pinyin": "zhàng fu",
+      "meaning": "chồng",
+      "exampleSentence": "她的丈夫在国外工作。 tā de zhàngfu zài guówài gōngzuò. Chồng cô ấy làm việc ở nước ngoài.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avp8dm6kr6raone",
+      "chinese": "上班",
+      "pinyin": "shàng bān",
+      "meaning": "đi làm",
+      "exampleSentence": "我爸爸每天七点上班。 wǒ bàba měitiān qī diǎn shàngbān. Bố tôi đi làm lúc 7 giờ mỗi ngày.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av38dm65uf07a5l",
+      "chinese": "两",
+      "pinyin": "liǎng",
+      "meaning": "hai",
+      "exampleSentence": "我有两只猫。 wǒ yǒu liǎng zhī māo. Tôi có hai con mèo.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw78dm6thveejbh",
+      "chinese": "为",
+      "pinyin": "wéi",
+      "meaning": "vì",
+      "exampleSentence": "为了你，我什么都愿意。 wèi le nǐ, wǒ shénme dōu yuànyì. Vì bạn, điều gì tôi cũng sẵn sàng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awp8dm6ilbzzlex",
+      "chinese": "也",
+      "pinyin": "Yě",
+      "meaning": "cũng",
+      "exampleSentence": "我也喜欢这个。 wǒ yě xǐhuān zhège. Tôi cũng thích cái này.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avu8dm6x8axyj9q",
+      "chinese": "事情",
+      "pinyin": "shì qing",
+      "meaning": "sự việc, chuyện",
+      "exampleSentence": "我有很多事情要做。 wǒ yǒu hěn duō shìqing yào zuò. Tôi có nhiều việc phải làm.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aun8dm6afxwvxha",
+      "chinese": "介绍",
+      "pinyin": "jiè shào",
+      "meaning": "giới thiệu",
+      "exampleSentence": "请你介绍一下自己。 qǐng nǐ jièshào yíxià zìjǐ. Mời bạn giới thiệu bản thân một chút.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atq8dm6vzu09l1c",
+      "chinese": "从",
+      "pinyin": "cóng",
+      "meaning": "từ",
+      "exampleSentence": "我从学校回家。 wǒ cóng xuéxiào huí jiā. Tôi từ trường về nhà.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aul8dm6vwvmq696",
+      "chinese": "件",
+      "pinyin": "jiàn",
+      "meaning": "chiếc, cái (lượng từ)",
+      "exampleSentence": "我买了一件衣服。 wǒ mǎi le yī jiàn yīfu. Tôi đã mua một cái áo.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awi8dm6e5xl791n",
+      "chinese": "休息",
+      "pinyin": "xiū xi",
+      "meaning": "nghỉ ngơi",
+      "exampleSentence": "我们先休息一下吧。 wǒmen xiān xiūxi yīxià ba. Chúng ta nghỉ ngơi một chút nhé.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atu8dm6g037nl4r",
+      "chinese": "但是",
+      "pinyin": "dàn shì",
+      "meaning": "nhưng, tuy nhiên",
+      "exampleSentence": "我很累，但是还要工作。 wǒ hěn lèi, dànshì hái yào gōngzuò. Tôi rất mệt, nhưng vẫn phải làm việc.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atj8dm6sn16ce7m",
+      "chinese": "便宜",
+      "pinyin": "biàn yí",
+      "meaning": "rẻ",
+      "exampleSentence": "这件衣服很便宜。 Zhè jiàn yīfu hěn piányi. Bộ quần áo này rất rẻ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80awy8dm6amd3sjy0",
+      "chinese": "元",
+      "pinyin": "Yuán",
+      "meaning": "đồng (đơn vị tiền TQ)",
+      "exampleSentence": "这本书十元钱。 (Cuốn sách này giá 10 tệ.)",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au78dm6m03mnb1k",
+      "chinese": "公共汽车",
+      "pinyin": "gōng gòng qì chē",
+      "meaning": "xe buýt công cộng",
+      "exampleSentence": "我坐公共汽车上班。 Wǒ zuò gōnggòng qìchē shàngbān. Tôi đi làm bằng xe buýt.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au98dm603s510d1",
+      "chinese": "公司",
+      "pinyin": "gōng sī",
+      "meaning": "công ty",
+      "exampleSentence": "我在一家公司上班。 wǒ zài yī jiā gōngsī shàngbān. Tôi làm việc tại một công ty.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au88dm6ynqpy5b3",
+      "chinese": "公斤",
+      "pinyin": "gōng jīn",
+      "meaning": "ki-lô-gam, cân",
+      "exampleSentence": "我买了一公斤苹果。 (Tôi đã mua một ký táo.)",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax18dm6nygke51x",
+      "chinese": "再",
+      "pinyin": "zài",
+      "meaning": "lại, thêm nữa",
+      "exampleSentence": "请说一再遍。 qǐng shuō yī zài biàn. Làm ơn nói lại lần nữa.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80axb8dm62c9529hl",
+      "chinese": "准备",
+      "pinyin": "zhǔn bèi",
+      "meaning": "chuẩn bị",
+      "exampleSentence": "我在准备考试。 wǒ zài zhǔnbèi kǎoshì. Tôi đang chuẩn bị thi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atm8dm6grfvc3wt",
+      "chinese": "出",
+      "pinyin": "chū",
+      "meaning": "ra, xuất",
+      "exampleSentence": "他刚出门。 tā gāng chū mén. Anh ấy vừa ra khỏi cửa.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atk8dm6ub3douez",
+      "chinese": "别",
+      "pinyin": "Bié",
+      "meaning": "đừng, không nên",
+      "exampleSentence": "别说话！ bié shuōhuà! Đừng nói chuyện!",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atv8dm6729qrnym",
+      "chinese": "到",
+      "pinyin": "dào",
+      "meaning": "đến",
+      "exampleSentence": "他已经到家了。 tā yǐjīng dào jiā le. Anh ấy đã về đến nhà rồi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avl8dm60fc0mh2j",
+      "chinese": "千",
+      "pinyin": "qiān",
+      "meaning": "nghìn",
+      "exampleSentence": "这本书要一千块。 Zhè běn shū yào yì qiān kuài. Cuốn sách này giá một nghìn tệ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av68dm6kzv7nof9",
+      "chinese": "卖",
+      "pinyin": "mài",
+      "meaning": "bán",
+      "exampleSentence": "他在市场上卖水果。 tā zài shìchǎng shàng mài shuǐguǒ. Anh ấy bán trái cây ở chợ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avn8dm69lw3r2fc",
+      "chinese": "去年",
+      "pinyin": "qù nián",
+      "meaning": "năm ngoái",
+      "exampleSentence": "我去年去了北京。 wǒ qùnián qùle běijīng. Năm ngoái tôi đã đến Bắc Kinh.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aux8dm6emt42lq5",
+      "chinese": "可以",
+      "pinyin": "kě yǐ",
+      "meaning": "có thể, được phép",
+      "exampleSentence": "我可以进去吗？ wǒ kěyǐ jìnqù ma? Tôi có thể vào không?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auw8dm6nczvs72a",
+      "chinese": "可能",
+      "pinyin": "kě néng",
+      "meaning": "có thể, khả năng",
+      "exampleSentence": "他可能今天不来。 tā kěnéng jīntiān bù lái. Anh ấy có thể hôm nay không đến.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80aww8dm6o8c5rv4y",
+      "chinese": "右边",
+      "pinyin": "yòu bian",
+      "meaning": "bên phải",
+      "exampleSentence": "医院在银行右边。 Yīyuàn zài yínháng yòubian. Bệnh viện ở bên phải ngân hàng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aue8dm6fofazk0x",
+      "chinese": "号",
+      "pinyin": "háo",
+      "meaning": "ngày, số",
+      "exampleSentence": "今天是几号？ Jīntiān shì jǐ hào? (Hôm nay là ngày mấy?)",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awd8dm6tgdt0r2w",
+      "chinese": "向",
+      "pinyin": "Xiàng",
+      "meaning": "về phía, hướng",
+      "exampleSentence": "他向我走过来。 tā xiàng wǒ zǒu guòlái. Anh ấy đi về phía tôi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atd8dm6c8475l8k",
+      "chinese": "吧",
+      "pinyin": "bā",
+      "meaning": "nhé, đi (trợ từ)",
+      "exampleSentence": "我们走吧！ wǒmen zǒu ba! Chúng ta đi thôi!",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au48dm600lq5fb8",
+      "chinese": "告诉",
+      "pinyin": "gào sù",
+      "meaning": "nói, bảo",
+      "exampleSentence": "请告诉我你的名字。 qǐng gàosu wǒ nǐ de míngzì. Làm ơn nói cho tôi biết tên bạn.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aut8dm6qtz7gd7f",
+      "chinese": "咖啡",
+      "pinyin": "kā fēi",
+      "meaning": "cà phê",
+      "exampleSentence": "我每天早上喝咖啡。 wǒ měitiān zǎoshang hē kāfēi. Mỗi sáng tôi uống cà phê.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au58dm6ibpw83sa",
+      "chinese": "哥哥",
+      "pinyin": "gē ge",
+      "meaning": "anh trai",
+      "exampleSentence": "我哥哥是老师。 wǒ gēge shì lǎoshī. Anh trai tôi là giáo viên.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atl8dm6ec6r565s",
+      "chinese": "唱歌",
+      "pinyin": "chàng gē",
+      "meaning": "hát",
+      "exampleSentence": "他喜欢唱歌。 tā xǐhuān chànggē. Anh ấy thích hát.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aui8dm6waivmjc4",
+      "chinese": "回答",
+      "pinyin": "huí dá",
+      "meaning": "trả lời",
+      "exampleSentence": "请回答我的问题。 qǐng huídá wǒ de wèntí. Hãy trả lời câu hỏi của tôi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80awt8dm6zcu4t72b",
+      "chinese": "因为",
+      "pinyin": "yīn wèi",
+      "meaning": "bởi vì",
+      "exampleSentence": "我哭是因为我难过。 wǒ kū shì yīnwèi wǒ nánguò. Tôi khóc vì tôi buồn.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw38dm6nc339g04",
+      "chinese": "外",
+      "pinyin": "wài",
+      "meaning": "bên ngoài",
+      "exampleSentence": "他在外面等你。 tā zài wàimiàn děng nǐ. Anh ấy đang đợi bạn ở bên ngoài.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70att8dm6wux19rki",
+      "chinese": "大家",
+      "pinyin": "dà jiā",
+      "meaning": "mọi người",
+      "exampleSentence": "大家好！ dàjiā hǎo! Chào mọi người!",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avf8dm6p54126q8",
+      "chinese": "女人",
+      "pinyin": "nǚ rén",
+      "meaning": "Phụ nữ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aud8dm6il2fshub",
+      "chinese": "好吃",
+      "pinyin": "hǎo chī",
+      "meaning": "ngon",
+      "exampleSentence": "妈妈做的菜很好吃。 Māma zuò de cài hěn hǎochī. Món ăn mẹ nấu rất ngon.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70ava8dm6mze3hj2f",
+      "chinese": "妹妹",
+      "pinyin": "mèi mei",
+      "meaning": "em gái",
+      "exampleSentence": "妹妹喜欢唱歌。 mèimei xǐhuan chànggē. Em gái tôi thích hát.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avj8dm6muh6ufvk",
+      "chinese": "妻子",
+      "pinyin": "qī zǐ",
+      "meaning": "vợ",
+      "exampleSentence": "他和妻子一起生活。 tā hé qīzi yīqǐ shēnghuó. Anh ấy sống cùng với vợ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auo8dm6gzxhhb9e",
+      "chinese": "姐姐",
+      "pinyin": "jiě jie",
+      "meaning": "chị gái",
+      "exampleSentence": "姐姐在看书。 jiějie zài kànshū. Chị tôi đang đọc sách.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awh8dm6if4vp2p9",
+      "chinese": "姓",
+      "pinyin": "xìng",
+      "meaning": "họ",
+      "exampleSentence": "你姓什么？ Nǐ xìng shénme? Bạn họ gì?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auc8dm6siky75wb",
+      "chinese": "孩子",
+      "pinyin": "hái zi",
+      "meaning": "đứa trẻ, con",
+      "exampleSentence": "这个孩子很聪明。 zhège háizi hěn cōngmíng. Đứa trẻ này rất thông minh.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avz8dm69gc3i6qc",
+      "chinese": "它",
+      "pinyin": "tā",
+      "meaning": "nó",
+      "exampleSentence": "我有一只猫，它很可爱。 wǒ yǒu yī zhī māo, tā hěn kě’ài. Tôi có một con mèo, nó rất dễ thương.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw48dm6hm72rodz",
+      "chinese": "完",
+      "pinyin": "wán",
+      "meaning": "xong, hoàn thành",
+      "exampleSentence": "我吃完了。 wǒ chī wán le. Tôi ăn xong rồi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awe8dm6um4txf03",
+      "chinese": "小时",
+      "pinyin": "xiǎo shí",
+      "meaning": "tiếng (giờ đồng hồ)",
+      "exampleSentence": "我学了两个小时。 wǒ xué le liǎng gè xiǎoshí. Tôi đã học hai tiếng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aur8dm69lfcfppt",
+      "chinese": "就",
+      "pinyin": "jiù",
+      "meaning": "thì, liền, ngay",
+      "exampleSentence": "他来了，我就走了。 tā lái le, wǒ jiù zǒu le. Anh ấy đến là tôi liền đi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80axf8dm670593c3y",
+      "chinese": "左边",
+      "pinyin": "zuǒ bian",
+      "meaning": "bên trái",
+      "exampleSentence": "学校在我家左边。 Xuéxiào zài wǒ jiā zuǒbian. Trường học ở bên trái nhà tôi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awr8dm6ju5bcvrq",
+      "chinese": "已经",
+      "pinyin": "yǐ jīng",
+      "meaning": "đã",
+      "exampleSentence": "我已经吃饭了。 wǒ yǐjīng chī fàn le. Tôi đã ăn cơm rồi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awa8dm60cksb1nv",
+      "chinese": "希望",
+      "pinyin": "xī wàng",
+      "meaning": "hy vọng, mong muốn",
+      "exampleSentence": "我希望你快乐。 wǒ xīwàng nǐ kuàilè. Tôi hy vọng bạn vui vẻ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atg8dm63g0p0t1m",
+      "chinese": "帮助",
+      "pinyin": "bāng zhù",
+      "meaning": "giúp đỡ",
+      "exampleSentence": "谢谢你的帮助。 xièxie nǐ de bāngzhù. Cảm ơn sự giúp đỡ của bạn.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auu8dm6b7kqw322",
+      "chinese": "开始",
+      "pinyin": "kāi shǐ",
+      "meaning": "bắt đầu",
+      "exampleSentence": "现在开始上课。 xiànzài kāishǐ shàngkè. Bây giờ bắt đầu học.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atx8dm63rouoq03",
+      "chinese": "弟弟",
+      "pinyin": "dì di",
+      "meaning": "em trai",
+      "exampleSentence": "我弟弟很可爱。 wǒ dìdi hěn kě’ài. Em trai tôi rất dễ thương.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax38dm6q1kz25kd",
+      "chinese": "张",
+      "pinyin": "Zhāng",
+      "meaning": "tờ, chiếc (lượng từ cho giấy, bàn, giường…)",
+      "exampleSentence": "我买了一张票。 wǒ mǎi le yì zhāng piào. Tôi đã mua một tấm vé.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atw8dm6wo8w7azc",
+      "chinese": "得",
+      "pinyin": "dé",
+      "meaning": "trợ từ bổ ngữ",
+      "exampleSentence": "她跑得很快。 tā pǎo de hěn kuài. Cô ấy chạy rất nhanh.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av88dm6nlvpgx38",
+      "chinese": "忙",
+      "pinyin": "máng",
+      "meaning": "bận",
+      "exampleSentence": "我今天很忙。 wǒ jīntiān hěn máng. Hôm nay tôi rất bận.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auz8dm6hsi76f24",
+      "chinese": "快",
+      "pinyin": "kuài",
+      "meaning": "nhanh, sắp",
+      "exampleSentence": "天快黑了。 tiān kuài hēi le. Trời sắp tối rồi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av08dm614of0qv2",
+      "chinese": "快乐",
+      "pinyin": "kuài lè",
+      "meaning": "vui vẻ",
+      "exampleSentence": "祝你生日快乐！ zhù nǐ shēngrì kuàilè! Chúc bạn sinh nhật vui vẻ!",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avd8dm656agsz40",
+      "chinese": "您",
+      "pinyin": "nín",
+      "meaning": "ngài, ông/bà (lịch sự của 你)",
+      "exampleSentence": "您好，我是王老师。 nín hǎo, wǒ shì Wáng lǎoshī. Chào ngài, tôi là thầy Vương.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80aws8dm6tpicwidz",
+      "chinese": "意思",
+      "pinyin": "yì si",
+      "meaning": "ý nghĩa",
+      "exampleSentence": "这个词的意思是什么？ zhège cí de yìsi shì shénme? Nghĩa của từ này là gì?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av78dm6ftt8g7h4",
+      "chinese": "慢",
+      "pinyin": "màn",
+      "meaning": "chậm",
+      "exampleSentence": "请慢一点儿说。 qǐng màn yìdiǎnr shuō. Làm ơn nói chậm một chút.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atz8dm6fq8pifat",
+      "chinese": "懂",
+      "pinyin": "dǒng",
+      "meaning": "hiểu",
+      "exampleSentence": "我不懂这个问题。 wǒ bù dǒng zhège wèntí. Tôi không hiểu vấn đề này.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au08dm6t2sn7kzl",
+      "chinese": "房间",
+      "pinyin": "fáng jiān",
+      "meaning": "phòng",
+      "exampleSentence": "我的房间很干净。 wǒ de fángjiān hěn gānjìng. Phòng của tôi rất sạch sẽ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avy8dm6yvuhwih7",
+      "chinese": "所以",
+      "pinyin": "suǒ yǐ",
+      "meaning": "cho nên",
+      "exampleSentence": "我生病了，所以没来上课。 wǒ shēngbìng le, suǒyǐ méi lái shàngkè. Tôi bị bệnh, nên không đến lớp.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avw8dm6auyf4vbe",
+      "chinese": "手机",
+      "pinyin": "shǒu jī",
+      "meaning": "điện thoại di động",
+      "exampleSentence": "你的手机在哪儿？ nǐ de shǒujī zài nǎr? Điện thoại của bạn ở đâu vậy?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avv8dm6h2db5xqh",
+      "chinese": "手表",
+      "pinyin": "shǒu biǎo",
+      "meaning": "đồng hồ đeo tay",
+      "exampleSentence": "他有一块手表。 Tā yǒu yí kuài shǒubiǎo. Anh ấy có một cái đồng hồ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70ats8dm6c8yj19jz",
+      "chinese": "打篮球",
+      "pinyin": "dǎ lán qiú",
+      "meaning": "chơi bóng rổ",
+      "exampleSentence": "我弟弟喜欢打篮球。 Wǒ dìdi xǐhuān dǎ lánqiú. Em trai tôi thích chơi bóng rổ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax68dm68w2lubrb",
+      "chinese": "找",
+      "pinyin": "zhǎo",
+      "meaning": "tìm, tìm kiếm",
+      "exampleSentence": "我在找我的手机。 wǒ zài zhǎo wǒ de shǒujī. Tôi đang tìm điện thoại.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70ath8dm6x3ryzk0l",
+      "chinese": "报纸",
+      "pinyin": "bào zhǐ",
+      "meaning": "báo",
+      "exampleSentence": "他在看报纸。 tā zài kàn bàozhǐ. Anh ấy đang đọc báo.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aum8dm6zkm2qeng",
+      "chinese": "教室",
+      "pinyin": "jiào shì",
+      "meaning": "lớp học",
+      "exampleSentence": "我们的教室很大。 Wǒmen de jiàoshì hěn dà. Lớp học của chúng tôi rất lớn.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awg8dm6iwzhgdmu",
+      "chinese": "新",
+      "pinyin": "Xīn",
+      "meaning": "mới",
+      "exampleSentence": "我买了一个新手机。 wǒ mǎi le yī gè xīn shǒujī. Tôi đã mua một cái điện thoại mới.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avg8dm6aqnoy8ze",
+      "chinese": "旁边",
+      "pinyin": "páng biān",
+      "meaning": "bên cạnh",
+      "exampleSentence": "我坐在他旁边。 wǒ zuò zài tā pángbiān. Tôi ngồi bên cạnh anh ấy.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av58dm6fcin3qz5",
+      "chinese": "旅游",
+      "pinyin": "lǚ yóu",
+      "meaning": "du lịch",
+      "exampleSentence": "我们暑假去旅游。 Wǒmen shǔjià qù lǚyóu. Chúng tôi đi du lịch vào kỳ nghỉ hè.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax28dm6571uquu3",
+      "chinese": "早上",
+      "pinyin": "zǎo shang",
+      "meaning": "buổi sáng",
+      "exampleSentence": "我早上六点起床。 wǒ zǎoshang liù diǎn qǐchuáng. Tôi dậy lúc 6 giờ sáng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avt8dm63o7gb3yo",
+      "chinese": "时间",
+      "pinyin": "shí jiān",
+      "meaning": "thời gian",
+      "exampleSentence": "我没有时间。 wǒ méiyǒu shíjiān. Tôi không có thời gian.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw68dm6ehxxlwhr",
+      "chinese": "晚上",
+      "pinyin": "wǎn shang",
+      "meaning": "buổi tối",
+      "exampleSentence": "我晚上看电视。 wǒ wǎnshang kàn diànshì. Tôi xem tivi vào buổi tối.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avm8dm6v2m3tbp7",
+      "chinese": "晴",
+      "pinyin": "qíng",
+      "meaning": "nắng, trời quang",
+      "exampleSentence": "明天是晴天。 Míngtiān shì qíngtiān. Ngày mai trời nắng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80axe8dm62h7qy4nr",
+      "chinese": "最",
+      "pinyin": "zuì",
+      "meaning": "nhất",
+      "exampleSentence": "她是我最好的朋友。 tā shì wǒ zuì hǎo de péngyǒu. Cô ấy là bạn tốt nhất của tôi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au28dm668g5g82p",
+      "chinese": "服务员",
+      "pinyin": "fú wù yuán",
+      "meaning": "nhân viên phục vụ",
+      "exampleSentence": "服务员，请来一下。 Fúwùyuán, qǐng lái yíxià. Phục vụ, làm ơn đến đây một chút.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auj8dm660axslpi",
+      "chinese": "机场",
+      "pinyin": "jī chǎng",
+      "meaning": "sân bay",
+      "exampleSentence": "我在机场等你。 wǒ zài jīchǎng děng nǐ. Tôi đang đợi bạn ở sân bay.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atp8dm6tk6nfd6u",
+      "chinese": "次",
+      "pinyin": "cì",
+      "meaning": "lần",
+      "exampleSentence": "我去过中国三次。 wǒ qù guò Zhōngguó sān cì. Tôi đã đến Trung Quốc ba lần.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auh8dm6de85xa4v",
+      "chinese": "欢迎",
+      "pinyin": "huān yíng",
+      "meaning": "hoan nghênh",
+      "exampleSentence": "欢迎来到我的家！ huānyíng láidào wǒ de jiā! Chào mừng bạn đến nhà tôi!",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax98dm6oipfkyiu",
+      "chinese": "正在",
+      "pinyin": "zhèng zài",
+      "meaning": "đang",
+      "exampleSentence": "我正在学习汉语。 wǒ zhèngzài xuéxí hànyǔ. Tôi đang học tiếng Trung.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av98dm6zwqv6nmt",
+      "chinese": "每",
+      "pinyin": "měi",
+      "meaning": "mỗi",
+      "exampleSentence": "每天我都跑步。 měi tiān wǒ dōu pǎobù. Mỗi ngày tôi đều chạy bộ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70ati8dm6y62gbc4o",
+      "chinese": "比",
+      "pinyin": "Bǐ",
+      "meaning": "so với",
+      "exampleSentence": "他比我高。 tā bǐ wǒ gāo. Anh ấy cao hơn tôi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awb8dm6i8je09gv",
+      "chinese": "洗",
+      "pinyin": "xǐ",
+      "meaning": "rửa, giặt",
+      "exampleSentence": "他在洗衣服。 tā zài xǐ yīfu. Anh ấy đang giặt quần áo.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80awv8dm63uqvq50k",
+      "chinese": "游泳",
+      "pinyin": "yóu yǒng",
+      "meaning": "bơi lội",
+      "exampleSentence": "我会游泳。 Wǒ huì yóuyǒng. Tôi biết bơi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70ave8dm6r9njowgq",
+      "chinese": "牛奶",
+      "pinyin": "niú nǎi",
+      "meaning": "sữa bò",
+      "exampleSentence": "我每天早上喝牛奶。 Wǒ měitiān zǎoshang hē niúnǎi. Tôi uống sữa bò mỗi sáng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw58dm62tny7i5n",
+      "chinese": "玩",
+      "pinyin": "wán",
+      "meaning": "chơi",
+      "exampleSentence": "孩子们在外面玩。 háizimen zài wàimiàn wán. Bọn trẻ đang chơi bên ngoài.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avs8dm63u6mw6l1",
+      "chinese": "生日",
+      "pinyin": "shēng rì",
+      "meaning": "sinh nhật",
+      "exampleSentence": "今天是我生日。 jīntiān shì wǒ de shēngrì. Hôm nay là sinh nhật của tôi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avr8dm6v1lhibte",
+      "chinese": "生病",
+      "pinyin": "shēng bìng",
+      "meaning": "bị bệnh",
+      "exampleSentence": "他生病了，不能来。 Tā shēngbìng le, bù néng lái. Anh ấy bị bệnh, không thể đến.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avc8dm6ti8j6yjz",
+      "chinese": "男人",
+      "pinyin": "nán rén",
+      "meaning": "Đàn ông",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70ate8dm6t9yuaoa2",
+      "chinese": "白",
+      "pinyin": "Bái",
+      "meaning": "trắng",
+      "exampleSentence": "他穿着白衣服。 tā chuānzhe bái yīfu. Anh ấy mặc đồ trắng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atf8dm6ogswdtrn",
+      "chinese": "百",
+      "pinyin": "Bǎi",
+      "meaning": "trăm",
+      "exampleSentence": "我有一百块钱。 Wǒ yǒu yì bǎi kuài qián. Tôi có một trăm tệ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax88dm6kq3n3nsn",
+      "chinese": "真",
+      "pinyin": "zhēn",
+      "meaning": "thật, thật là",
+      "exampleSentence": "你真漂亮！ nǐ zhēn piàoliang! Bạn thật xinh đẹp!",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awl8dm6gbxnz5og",
+      "chinese": "眼睛",
+      "pinyin": "yǎn jing",
+      "meaning": "mắt",
+      "exampleSentence": "她的眼睛很大。 tā de yǎnjing hěn dà. Mắt cô ấy rất to.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax78dm69ur9wykc",
+      "chinese": "着",
+      "pinyin": "zhāo",
+      "meaning": "đang (trợ từ)",
+      "exampleSentence": "他看着书。 tā kàn zhe shū. Anh ấy đang đọc sách.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80axa8dm6bj8u3wjb",
+      "chinese": "知道",
+      "pinyin": "zhī dào",
+      "meaning": "biết",
+      "exampleSentence": "我不知道他的名字。 wǒ bù zhīdao tā de míngzì. Tôi không biết tên anh ấy.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avi8dm6g42azdnd",
+      "chinese": "票",
+      "pinyin": "piào",
+      "meaning": "vé",
+      "exampleSentence": "我买了两张电影票。 wǒ mǎile liǎng zhāng diànyǐng piào. Tôi đã mua hai vé xem phim.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av28dm60npis9wf",
+      "chinese": "离",
+      "pinyin": "chī",
+      "meaning": "cách, rời",
+      "exampleSentence": "学校离我家不远。 xuéxiào lí wǒ jiā bù yuǎn. Trường học cách nhà tôi không xa.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atn8dm6cp125qte",
+      "chinese": "穿",
+      "pinyin": "chuān",
+      "meaning": "mặc (quần áo)",
+      "exampleSentence": "他今天穿红色的衣服。 tā jīntiān chuān hóngsè de yīfu. Hôm nay anh ấy mặc đồ đỏ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awf8dm6yst8xqme",
+      "chinese": "笑",
+      "pinyin": "xiào",
+      "meaning": "cười",
+      "exampleSentence": "她的笑容很好看。 tā de xiàoróng hěn hǎokàn. Nụ cười của cô ấy rất đẹp.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aty8dm6bcwnnfsz",
+      "chinese": "第一",
+      "pinyin": "dì yī",
+      "meaning": "thứ nhất, đầu tiên",
+      "exampleSentence": "他是第一名。 tā shì dì-yī míng. Anh ấy là người đầu tiên.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av18dm60n46qk6k",
+      "chinese": "累",
+      "pinyin": "lěi",
+      "meaning": "mệt",
+      "exampleSentence": "我今天很累。 wǒ jīntiān hěn lèi. Hôm nay tôi rất mệt.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aug8dm65xcvkqfl",
+      "chinese": "红",
+      "pinyin": "Hóng",
+      "meaning": "màu đỏ",
+      "exampleSentence": "我喜欢红色的衣服。 wǒ xǐhuan hóngsè de yīfu. Tôi thích quần áo màu đỏ.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au68dm6i800igty",
+      "chinese": "给",
+      "pinyin": "gěi",
+      "meaning": "cho, đưa",
+      "exampleSentence": "他给了我一本书。 tā gěi le wǒ yī běn shū. Anh ấy đã cho tôi một quyển sách.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awm8dm68d1q8tra",
+      "chinese": "羊肉",
+      "pinyin": "yáng ròu",
+      "meaning": "thịt cừu",
+      "exampleSentence": "我不喜欢吃羊肉。 Wǒ bù xǐhuān chī yángròu. Tôi không thích ăn thịt cừu.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auv8dm6qo3ivkpd",
+      "chinese": "考试",
+      "pinyin": "kǎo shì",
+      "meaning": "kỳ thi, kiểm tra",
+      "exampleSentence": "明天我们有考试。 Míngtiān wǒmen yǒu kǎoshì. Ngày mai chúng tôi có kiểm tra.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80axc8dm6tnmumdfw",
+      "chinese": "自行车",
+      "pinyin": "zì xíng chē",
+      "meaning": "xe đạp",
+      "exampleSentence": "他骑自行车去学校。 (Cậu ấy đi học bằng xe đạp.)",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70ato8dm69thwzyr6",
+      "chinese": "船",
+      "pinyin": "chuán",
+      "meaning": "thuyền",
+      "exampleSentence": "我们坐船去看风景。 wǒmen zuò chuán qù kàn fēngjǐng. Chúng tôi đi thuyền ngắm cảnh.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awn8dm6ic90high",
+      "chinese": "药",
+      "pinyin": "yào",
+      "meaning": "thuốc",
+      "exampleSentence": "他每天吃三次药。 tā měitiān chī sāncì yào. Anh ấy uống thuốc ba lần mỗi ngày.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awc8dm6b9f74diw",
+      "chinese": "西瓜",
+      "pinyin": "xī guā",
+      "meaning": "dưa hấu",
+      "exampleSentence": "夏天我爱吃西瓜。 Xiàtiān wǒ ài chī xīguā. Tôi thích ăn dưa hấu vào mùa hè.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awo8dm6poqrsxka",
+      "chinese": "要",
+      "pinyin": "yāo",
+      "meaning": "muốn, cần, sẽ",
+      "exampleSentence": "我要喝水。 wǒ yào hē shuǐ. Tôi muốn uống nước.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aus8dm6yuk1jpaw",
+      "chinese": "觉得",
+      "pinyin": "jué de",
+      "meaning": "cảm thấy",
+      "exampleSentence": "我觉得很开心。 wǒ juéde hěn kāixīn. Tôi cảm thấy rất vui.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avo8dm6bc6eldc2",
+      "chinese": "让",
+      "pinyin": "ràng",
+      "meaning": "để cho, khiến",
+      "exampleSentence": "妈妈让我学习。 māma ràng wǒ xuéxí. Mẹ bảo tôi học.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auy8dm672c7vt2q",
+      "chinese": "课",
+      "pinyin": "kè",
+      "meaning": "bài học, tiết học",
+      "exampleSentence": "现在是中文课。 xiànzài shì zhōngwén kè. Bây giờ là tiết học tiếng Trung.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aua8dm6svrzjigp",
+      "chinese": "贵",
+      "pinyin": "guì",
+      "meaning": "đắt",
+      "exampleSentence": "这个手机很贵。 Zhè ge shǒujī hěn guì. Chiếc điện thoại này rất đắt.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80axd8dm6w5z3wfxb",
+      "chinese": "走",
+      "pinyin": "zǒu",
+      "meaning": "đi, rời đi",
+      "exampleSentence": "我先走了。 wǒ xiān zǒu le. Tôi đi trước đây.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avk8dm6d73hw87d",
+      "chinese": "起床",
+      "pinyin": "qǐ chuáng",
+      "meaning": "thức dậy",
+      "exampleSentence": "我每天六点起床。 Wǒ měitiān liù diǎn qǐchuáng. Tôi thức dậy lúc 6 giờ mỗi ngày.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avh8dm6z4i9o60j",
+      "chinese": "跑步",
+      "pinyin": "pǎo bù",
+      "meaning": "chạy bộ",
+      "exampleSentence": "他每天早上跑步。 Tā měitiān zǎoshang pǎobù. Anh ấy chạy bộ mỗi sáng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70av48dm676qmokqe",
+      "chinese": "路",
+      "pinyin": "Lù",
+      "meaning": "đường",
+      "exampleSentence": "这条路很长。 zhè tiáo lù hěn cháng. Con đường này rất dài.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw28dm68zynw2hp",
+      "chinese": "跳舞",
+      "pinyin": "tiào wǔ",
+      "meaning": "nhảy múa",
+      "exampleSentence": "她跳舞跳得很好。 tā tiàowǔ tiào de hěn hǎo. Cô ấy nhảy rất giỏi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw08dm6msouw6xq",
+      "chinese": "踢",
+      "pinyin": "tī",
+      "meaning": "đá",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avq8dm6pkac4jcp",
+      "chinese": "身体",
+      "pinyin": "shēn tǐ",
+      "meaning": "cơ thể, sức khỏe",
+      "exampleSentence": "你的身体好吗？ nǐ de shēntǐ hǎo ma? Sức khỏe bạn ổn không?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax08dm6pf5p0svy",
+      "chinese": "运动",
+      "pinyin": "yùn dòng",
+      "meaning": "vận động, thể thao",
+      "exampleSentence": "我每天早上运动。 wǒ měitiān zǎoshang yùndòng. Tôi tập thể dục mỗi sáng.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aup8dm6yuu02dr3",
+      "chinese": "近",
+      "pinyin": "jìn",
+      "meaning": "gần",
+      "exampleSentence": "学校离我家很近。 xuéxiào lí wǒ jiā hěn jìn. Trường học cách nhà tôi rất gần.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aub8dm6jhry7hgx",
+      "chinese": "还",
+      "pinyin": "Huán",
+      "meaning": "vẫn, còn",
+      "exampleSentence": "他还没回来。 tā hái méi huí lái. Anh ấy vẫn chưa về.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auq8dm6rhxz5dfb",
+      "chinese": "进",
+      "pinyin": "jìn",
+      "meaning": "vào",
+      "exampleSentence": "请进来。 qǐng jìn lái. Mời vào.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80awz8dm6iy19thdx",
+      "chinese": "远",
+      "pinyin": "yuǎn",
+      "meaning": "xa",
+      "exampleSentence": "我家离学校很远。 wǒ jiā lí xuéxiào hěn yuǎn. Nhà tôi cách xa trường học.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avx8dm6x9o40hxh",
+      "chinese": "送",
+      "pinyin": "sòng",
+      "meaning": "tặng, tiễn, giao",
+      "exampleSentence": "我送你一本书。 wǒ sòng nǐ yī běn shū. Tôi tặng bạn một quyển sách.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70atr8dm6goy7qioa",
+      "chinese": "错",
+      "pinyin": "Cuò",
+      "meaning": "sai, lỗi",
+      "exampleSentence": "你写错了。 nǐ xiě cuò le. Bạn viết sai rồi.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80ax48dm6m155leg6",
+      "chinese": "长",
+      "pinyin": "cháng",
+      "meaning": "dài (hoặc: zhǎng – trưởng thành)",
+      "exampleSentence": "这条河很长。 zhè tiáo hé hěn cháng. Con sông này rất dài.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70avb8dm6n4y7l7tx",
+      "chinese": "门",
+      "pinyin": "Mén",
+      "meaning": "cửa",
+      "exampleSentence": "他走进了教室的门。 tā zǒu jìn le jiàoshì de mén. Anh ấy bước vào cửa lớp học.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw88dm6cp4u440m",
+      "chinese": "问",
+      "pinyin": "wèn",
+      "meaning": "hỏi",
+      "exampleSentence": "请问你叫什么名字？ qǐng wèn nǐ jiào shénme míngzì? Cho hỏi bạn tên là gì?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw98dm6ej5pbign",
+      "chinese": "问题",
+      "pinyin": "wèn tí",
+      "meaning": "vấn đề, câu hỏi",
+      "exampleSentence": "你有什么问题吗？ nǐ yǒu shénme wèntí ma? Bạn có câu hỏi gì không?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80awu8dm6o5x0h3xu",
+      "chinese": "阴",
+      "pinyin": "Yīn",
+      "meaning": "âm u (thời tiết)",
+      "exampleSentence": "今天是阴天。 Jīntiān shì yīn tiān. Hôm nay trời âm u.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awj8dm6webo4iff",
+      "chinese": "雪",
+      "pinyin": "Xuě",
+      "meaning": "tuyết",
+      "exampleSentence": "外面下雪了。 Wàimiàn xià xuě le. Bên ngoài đang có tuyết.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au18dm61l96e2yx",
+      "chinese": "非常",
+      "pinyin": "fēi cháng",
+      "meaning": "vô cùng, rất",
+      "exampleSentence": "我非常喜欢你。 wǒ fēicháng xǐhuān nǐ. Tôi rất thích bạn.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70aw18dm65gq9dy6g",
+      "chinese": "题",
+      "pinyin": "Tí",
+      "meaning": "câu hỏi, đề bài",
+      "exampleSentence": "这道题不难。 Zhè dào tí bù nán. Câu hỏi này không khó.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70awk8dm6u5s7kyo4",
+      "chinese": "颜色",
+      "pinyin": "yán sè",
+      "meaning": "màu sắc",
+      "exampleSentence": "你喜欢什么颜色？ nǐ xǐhuan shénme yánsè? Bạn thích màu gì?",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70au38dm6m56g23kr",
+      "chinese": "高",
+      "pinyin": "Gāo",
+      "meaning": "cao",
+      "exampleSentence": "这个建筑很高。 zhège jiànzhù hěn gāo. Tòa nhà này rất cao.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e80awx8dm62pnt4p4u",
+      "chinese": "鱼",
+      "pinyin": "Yú",
+      "meaning": "cá",
+      "exampleSentence": "我不喜欢吃鱼。 wǒ bù xǐhuan chī yú. Tôi không thích ăn cá.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auk8dm6dx5k1s8a",
+      "chinese": "鸡蛋",
+      "pinyin": "jī dàn",
+      "meaning": "trứng gà",
+      "exampleSentence": "早餐我吃了两个鸡蛋。 Zǎocān wǒ chī le liǎng ge jīdàn. Bữa sáng tôi ăn hai quả trứng gà.",
+      "notes": "HSK 2.0 - Cấp 2"
+    },
+    {
+      "id": "cmqvh89e70auf8dm676uweni7",
+      "chinese": "黑",
+      "pinyin": "Hēi",
+      "meaning": "màu đen",
+      "exampleSentence": "他穿了一件黑衣服。 tā chuān le yī jiàn hēi yīfu. Anh ấy mặc một chiếc áo đen.",
+      "notes": "HSK 2.0 - Cấp 2"
+    }
+  ]
+}

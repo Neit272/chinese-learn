@@ -1,0 +1,128 @@
+[
+  {
+    "name": "Giáo trình Hán ngữ - Quyển 1",
+    "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+    "hskLevel": null,
+    "cardCount": 327
+  },
+  {
+    "name": "Giáo trình Hán ngữ - Quyển 2",
+    "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+    "hskLevel": null,
+    "cardCount": 454
+  },
+  {
+    "name": "Giáo trình Hán ngữ - Quyển 3",
+    "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+    "hskLevel": null,
+    "cardCount": 385
+  },
+  {
+    "name": "Giáo trình Hán ngữ - Quyển 4",
+    "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+    "hskLevel": null,
+    "cardCount": 383
+  },
+  {
+    "name": "Giáo trình Hán ngữ - Quyển 5",
+    "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+    "hskLevel": null,
+    "cardCount": 563
+  },
+  {
+    "name": "Giáo trình Hán ngữ - Quyển 6",
+    "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+    "hskLevel": null,
+    "cardCount": 644
+  },
+  {
+    "name": "HSK 2.0 - Cấp 1",
+    "group": "HSK_2_0",
+    "hskLevel": 1,
+    "cardCount": 150
+  },
+  {
+    "name": "HSK 2.0 - Cấp 2",
+    "group": "HSK_2_0",
+    "hskLevel": 2,
+    "cardCount": 147
+  },
+  {
+    "name": "HSK 2.0 - Cấp 3",
+    "group": "HSK_2_0",
+    "hskLevel": 3,
+    "cardCount": 298
+  },
+  {
+    "name": "HSK 2.0 - Cấp 4",
+    "group": "HSK_2_0",
+    "hskLevel": 4,
+    "cardCount": 598
+  },
+  {
+    "name": "HSK 2.0 - Cấp 5",
+    "group": "HSK_2_0",
+    "hskLevel": 5,
+    "cardCount": 1300
+  },
+  {
+    "name": "HSK 2.0 - Cấp 6",
+    "group": "HSK_2_0",
+    "hskLevel": 6,
+    "cardCount": 2500
+  },
+  {
+    "name": "HSK 3.0 - Cấp 1",
+    "group": "HSK_3_0",
+    "hskLevel": 1,
+    "cardCount": 541
+  },
+  {
+    "name": "HSK 3.0 - Cấp 2",
+    "group": "HSK_3_0",
+    "hskLevel": 2,
+    "cardCount": 888
+  },
+  {
+    "name": "HSK 3.0 - Cấp 3",
+    "group": "HSK_3_0",
+    "hskLevel": 3,
+    "cardCount": 1385
+  },
+  {
+    "name": "HSK 3.0 - Cấp 4",
+    "group": "HSK_3_0",
+    "hskLevel": 4,
+    "cardCount": 1006
+  },
+  {
+    "name": "HSK 3.0 - Cấp 5",
+    "group": "HSK_3_0",
+    "hskLevel": 5,
+    "cardCount": 2303
+  },
+  {
+    "name": "HSK 3.0 - Cấp 6",
+    "group": "HSK_3_0",
+    "hskLevel": 6,
+    "cardCount": 1813
+  },
+  {
+    "name": "HSK 3.0 - Cấp 7",
+    "group": "HSK_3_0",
+    "hskLevel": 7,
+    "cardCount": 1882
+  },
+  {
+    "name": "HSK 3.0 - Cấp 8",
+    "group": "HSK_3_0",
+    "hskLevel": 8,
+    "cardCount": 2062
+  },
+  {
+    "name": "HSK 3.0 - Cấp 9",
+    "group": "HSK_3_0",
+    "hskLevel": 9,
+    "cardCount": 1976
+  }
+]

@@ -1,0 +1,4792 @@
+{
+  "name": "HSK 2.0 - Cấp 4",
+  "group": "HSK_2_0",
+  "hskLevel": 4,
+  "cardCount": 598,
+  "cards": [
+    {
+      "id": "cmqvh89gl0bjn8dm684noqf8h",
+      "chinese": "一切",
+      "pinyin": "yī qiè",
+      "meaning": "Tất cả, mọi thứ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6m8dm6swmzbmat",
+      "chinese": "不仅",
+      "pinyin": "bù jǐn",
+      "meaning": "Không những",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6i8dm61kd1yvud",
+      "chinese": "不但",
+      "pinyin": "bù dàn",
+      "meaning": "không những… mà còn…",
+      "exampleSentence": "他不但聪明，而且很努力。 (Cậu ấy không những thông minh mà còn rất chăm chỉ.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6j8dm6vuhnhxr1",
+      "chinese": "不得不",
+      "pinyin": "bù dé bù",
+      "meaning": "Đành phải",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6k8dm6y03tf2qy",
+      "chinese": "不管",
+      "pinyin": "bù guǎn",
+      "meaning": "Dù, bất kể",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6l8dm6wj1rfv7p",
+      "chinese": "不过",
+      "pinyin": "bù guò",
+      "meaning": "Nhưng, tuy nhiên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkb8dm68vq71kq0",
+      "chinese": "与",
+      "pinyin": "yú",
+      "meaning": "Với, và",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blv8dm6muw348gm",
+      "chinese": "专业",
+      "pinyin": "zhuān yè",
+      "meaning": "Chuyên ngành, ngành học",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blu8dm6f17walt1",
+      "chinese": "专门",
+      "pinyin": "zhuān mén",
+      "meaning": "Chuyên môn, đặc biệt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgd8dm60k9cnh9n",
+      "chinese": "世纪",
+      "pinyin": "shì jì",
+      "meaning": "Thế kỷ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b858dm6i84tfris",
+      "chinese": "丢",
+      "pinyin": "diū",
+      "meaning": "mất, đánh rơi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj98dm6wboc4tae",
+      "chinese": "严格",
+      "pinyin": "yán gé",
+      "meaning": "Nghiêm khắc; nghiêm ngặt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bja8dm6e8ww3xbh",
+      "chinese": "严重",
+      "pinyin": "yán zhòng",
+      "meaning": "Nghiêm trọng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9h8dm6y5v8yt75",
+      "chinese": "个子",
+      "pinyin": "gè zi",
+      "meaning": "vóc dáng, chiều cao",
+      "exampleSentence": "她个子不高但很可爱。 (Cô ấy không cao nhưng rất dễ thương.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blk8dm6210ru3jp",
+      "chinese": "中文",
+      "pinyin": "Zhōng wén",
+      "meaning": "tiếng Trung",
+      "exampleSentence": "我在大学学习中文。 (Tôi học tiếng Trung ở đại học.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8y8dm6ep8friw5",
+      "chinese": "丰富",
+      "pinyin": "fēng fù",
+      "meaning": "phong phú, giàu có",
+      "exampleSentence": "他的知识很丰富。 Kiến thức của anh ấy rất phong phú.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blr8dm6prlfmwvb",
+      "chinese": "主动",
+      "pinyin": "zhǔ dòng",
+      "meaning": "Chủ động",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bls8dm64a9b4ym3",
+      "chinese": "主意",
+      "pinyin": "zhǔ yi",
+      "meaning": "Chủ kiến, ý kiến",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcc8dm63wz528hc",
+      "chinese": "举办",
+      "pinyin": "jǔ bàn",
+      "meaning": "tổ chức",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl78dm6i2iuh4rx",
+      "chinese": "之",
+      "pinyin": "zhī",
+      "meaning": "(từ cổ, dùng nối)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bek8dm63z9y3v1j",
+      "chinese": "乒乓球",
+      "pinyin": "pīng pāng qiú",
+      "meaning": "bóng bàn",
+      "exampleSentence": "我们喜欢打乒乓球。 Chúng tôi thích chơi bóng bàn.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b718dm6rar89ul5",
+      "chinese": "乘坐",
+      "pinyin": "chéng zuò",
+      "meaning": "đi (xe, tàu, máy bay)",
+      "exampleSentence": "我们乘坐火车去北京。 Chúng tôi đi tàu đến Bắc Kinh.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjk8dm6n7jtnwmg",
+      "chinese": "也许",
+      "pinyin": "yě xǔ",
+      "meaning": "Có lẽ, có thể",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdp8dm6uaf68ez4",
+      "chinese": "乱",
+      "pinyin": "luàn",
+      "meaning": "Lộn xộn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk98dm6k4m4dq1j",
+      "chinese": "于是",
+      "pinyin": "yú shì",
+      "meaning": "Vì vậy, rồi thì",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bap8dm6j6syhacn",
+      "chinese": "互相",
+      "pinyin": "hù xiāng",
+      "meaning": "Lẫn nhau",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj78dm6mkgrkwgb",
+      "chinese": "亚洲",
+      "pinyin": "Yà zhōu",
+      "meaning": "châu Á",
+      "exampleSentence": "亚洲有很多国家。 Châu Á có nhiều quốc gia.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbm8dm6e7bkghgw",
+      "chinese": "交",
+      "pinyin": "jiāo",
+      "meaning": "giao, nộp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbn8dm684i8ss5m",
+      "chinese": "交流",
+      "pinyin": "jiāo liú",
+      "meaning": "giao lưu, trao đổi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbo8dm61kyf3yll",
+      "chinese": "交通",
+      "pinyin": "jiāo tōng",
+      "meaning": "Giao thông",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc18dm603d6oxq2",
+      "chinese": "京剧",
+      "pinyin": "Jīng jù",
+      "meaning": "kịch Bắc Kinh",
+      "exampleSentence": "京剧是一种传统戏剧。 Kịch Bắc Kinh là một loại kịch truyền thống.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdg8dm6suetshgp",
+      "chinese": "亮",
+      "pinyin": "liàng",
+      "meaning": "Sáng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf08dm6do0y21g1",
+      "chinese": "亲戚",
+      "pinyin": "qīn qi",
+      "meaning": "Họ hàng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfh8dm6h8cownwn",
+      "chinese": "人民币",
+      "pinyin": "rén mín bì",
+      "meaning": "Nhân dân tệ",
+      "exampleSentence": "人民币是中国的货币。 (Nhân dân tệ là đồng tiền của Trung Quốc.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjp8dm6h9rnc9xt",
+      "chinese": "亿",
+      "pinyin": "yì",
+      "meaning": "một trăm triệu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfl8dm6s0g1k6uu",
+      "chinese": "仍然",
+      "pinyin": "réng rán",
+      "meaning": "vẫn, vẫn cứ, vẫn tiếp tục",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7a8dm6at36c9no",
+      "chinese": "从来",
+      "pinyin": "cóng lái",
+      "meaning": "Từ trước đến nay",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm08dm6pfj8vb1q",
+      "chinese": "仔细",
+      "pinyin": "zǐ xì",
+      "meaning": "Cẩn thận, kỹ lưỡng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7n8dm6df7uzgr7",
+      "chinese": "代替",
+      "pinyin": "dài tì",
+      "meaning": "thay thế",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7m8dm663v9kuyf",
+      "chinese": "代表",
+      "pinyin": "dài biǎo",
+      "meaning": "Đại diện",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjo8dm6chw0buxz",
+      "chinese": "以",
+      "pinyin": "yǐ",
+      "meaning": "biến thể cổ của 以",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbf8dm6q051qd6t",
+      "chinese": "价格",
+      "pinyin": "jià gé",
+      "meaning": "Giá cả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfi8dm6pjrnc5fs",
+      "chinese": "任何",
+      "pinyin": "rèn hé",
+      "meaning": "bất cứ, bất kỳ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfj8dm6bwls88ok",
+      "chinese": "任务",
+      "pinyin": "rèn wu",
+      "meaning": "nhiệm vụ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8x8dm6tbeng63o",
+      "chinese": "份",
+      "pinyin": "fèn",
+      "meaning": "Phần, suất",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk08dm6xx5x0buj",
+      "chinese": "优点",
+      "pinyin": "yōu diǎn",
+      "meaning": "ưu điểm",
+      "exampleSentence": "这个方法有很多优点。 Phương pháp này có nhiều ưu điểm.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk18dm6gdg17ry3",
+      "chinese": "优秀",
+      "pinyin": "yōu xiù",
+      "meaning": "Xuất sắc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b778dm6f87onu63",
+      "chinese": "传真",
+      "pinyin": "chuán zhēn",
+      "meaning": "fax, máy fax",
+      "exampleSentence": "请把文件传真给我。 Vui lòng fax tài liệu cho tôi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfs8dm67fqkyvc6",
+      "chinese": "伤心",
+      "pinyin": "shāng xīn",
+      "meaning": "đau lòng, tổn thương",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9p8dm6npnivgqh",
+      "chinese": "估计",
+      "pinyin": "gū jì",
+      "meaning": "Ước tính, đoán",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bma8dm6jm15av6h",
+      "chinese": "作者",
+      "pinyin": "zuò zhě",
+      "meaning": "tác giả",
+      "exampleSentence": "这本书的作者很有名。 Tác giả cuốn sách này rất nổi tiếng.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgc8dm6sbzphc6d",
+      "chinese": "使用",
+      "pinyin": "shǐ yòng",
+      "meaning": "Sử dụng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdb8dm6i91lf48j",
+      "chinese": "例如",
+      "pinyin": "lì rú",
+      "meaning": "ví dụ",
+      "exampleSentence": "比如说，苹果和香蕉。 Ví dụ, táo và chuối.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5z8dm6qu35j73f",
+      "chinese": "保护",
+      "pinyin": "bǎo hù",
+      "meaning": "Bảo vệ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b608dm6owra6vmi",
+      "chinese": "保证",
+      "pinyin": "bǎo zhèng",
+      "meaning": "Cam đoan, đảm bảo",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bit8dm69xhe11um",
+      "chinese": "信任",
+      "pinyin": "xìn rèn",
+      "meaning": "Tin tưởng, tín nhiệm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0biu8dm61rm64167",
+      "chinese": "信心",
+      "pinyin": "xìn xīn",
+      "meaning": "Lòng tin",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0biv8dm6s4zy7149",
+      "chinese": "信用卡",
+      "pinyin": "xìn yòng kǎ",
+      "meaning": "thẻ tín dụng",
+      "exampleSentence": "我想用信用卡付款。 (Tôi muốn thanh toán bằng thẻ tín dụng.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdc8dm62quqq3zn",
+      "chinese": "俩",
+      "pinyin": "liǎ",
+      "meaning": "hai (người/vật)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj28dm68zogo633",
+      "chinese": "修",
+      "pinyin": "Xiū",
+      "meaning": "sửa",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b658dm62ma61ntp",
+      "chinese": "倍",
+      "pinyin": "bèi",
+      "meaning": "Lần (gấp bội)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blb8dm6d3nh7nx4",
+      "chinese": "值得",
+      "pinyin": "zhí de",
+      "meaning": "Đáng, xứng đáng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbe8dm6mhmalk3h",
+      "chinese": "假",
+      "pinyin": "gēi",
+      "meaning": "Giả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bmd8dm6ed6gs1s2",
+      "chinese": "做生意",
+      "pinyin": "zuò shēng yì",
+      "meaning": "làm ăn; kinh doanh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bho8dm619zr0grt",
+      "chinese": "停止",
+      "pinyin": "tíng zhǐ",
+      "meaning": "Đình chỉ, dừng, ngừng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0beb8dm641umuv7x",
+      "chinese": "偶尔",
+      "pinyin": "ǒu ěr",
+      "meaning": "thỉnh thoảng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8f8dm65u6o9z92",
+      "chinese": "儿童",
+      "pinyin": "ér tóng",
+      "meaning": "Trẻ em",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkm8dm6lobgizv0",
+      "chinese": "允许",
+      "pinyin": "yǔn xǔ",
+      "meaning": "Cho phép",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9z8dm6b4mdcvuc",
+      "chinese": "光",
+      "pinyin": "guāng",
+      "meaning": "Ánh sáng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdx8dm6citoecqc",
+      "chinese": "免费",
+      "pinyin": "miǎn fèi",
+      "meaning": "miễn phí",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfn8dm65lmrdo1n",
+      "chinese": "入口",
+      "pinyin": "rù kǒu",
+      "meaning": "Lối vào",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf98dm6iougsw7k",
+      "chinese": "全部",
+      "pinyin": "quán bù",
+      "meaning": "Toàn bộ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9l8dm61crfdvze",
+      "chinese": "公里",
+      "pinyin": "gōng lǐ",
+      "meaning": "km",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9m8dm62r55d3qx",
+      "chinese": "共同",
+      "pinyin": "gòng tóng",
+      "meaning": "Chung, cùng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9w8dm672v37wte",
+      "chinese": "关键",
+      "pinyin": "guān jiàn",
+      "meaning": "Chìa khóa, mấu chốt; quan trọng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0biy8dm64mjn05km",
+      "chinese": "兴奋",
+      "pinyin": "xīng fèn",
+      "meaning": "Phấn khích; làm phấn khích",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0beq8dm6yt5a69p7",
+      "chinese": "其中",
+      "pinyin": "qí zhōng",
+      "meaning": "Trong đó",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bep8dm6gotg1m8l",
+      "chinese": "其次",
+      "pinyin": "qí cì",
+      "meaning": "thứ hai, tiếp theo",
+      "exampleSentence": "首先学习， 其次工作。 Trước tiên học, thứ hai mới làm việc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjg8dm6ki1tujvw",
+      "chinese": "养成",
+      "pinyin": "yǎng chéng",
+      "meaning": "hình thành (thói quen)",
+      "exampleSentence": "养成早睡的习惯很重要。 Hình thành thói quen ngủ sớm rất quan trọng.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be48dm6d4skuvqm",
+      "chinese": "内",
+      "pinyin": "nèi",
+      "meaning": "Bên trong",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be58dm6z58aaiwz",
+      "chinese": "内容",
+      "pinyin": "nèi róng",
+      "meaning": "Nội dung",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be88dm6acsbe934",
+      "chinese": "农村",
+      "pinyin": "nóng cūn",
+      "meaning": "Nông thôn",
+      "exampleSentence": "他来自农村。 (Anh ấy đến từ nông thôn.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd48dm6sq1tk7uo",
+      "chinese": "冷静",
+      "pinyin": "lěng jìng",
+      "meaning": "Bình tĩnh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blz8dm6mrkcsptt",
+      "chinese": "准时",
+      "pinyin": "zhǔn shí",
+      "meaning": "Đúng giờ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bly8dm69fn95xdi",
+      "chinese": "准确",
+      "pinyin": "zhǔn què",
+      "meaning": "Chính xác",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdf8dm66hcrow4j",
+      "chinese": "凉快",
+      "pinyin": "liáng kuai",
+      "meaning": "mát mẻ",
+      "exampleSentence": "春天的晚上很凉快。 Tối mùa xuân rất mát mẻ.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbi8dm612flcezj",
+      "chinese": "减少",
+      "pinyin": "jiǎn shǎo",
+      "meaning": "Giảm bớt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbh8dm6z5sews81",
+      "chinese": "减肥",
+      "pinyin": "jiǎn féi",
+      "meaning": "giảm cân",
+      "exampleSentence": "她在努力减肥。 Cô ấy đang cố gắng giảm cân.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b758dm6ibyei9y2",
+      "chinese": "出发",
+      "pinyin": "chū fā",
+      "meaning": "Xuất phát",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b748dm60hpo9ilr",
+      "chinese": "出差",
+      "pinyin": "chū chāi",
+      "meaning": "đi công tác",
+      "exampleSentence": "他下周要出差。 Tuần tới anh ấy phải đi công tác.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b768dm6uhf527gd",
+      "chinese": "出生",
+      "pinyin": "chū shēng",
+      "meaning": "sinh ra, chào đời",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7t8dm65c1vxhzl",
+      "chinese": "刀",
+      "pinyin": "Dāo",
+      "meaning": "Con dao",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8w8dm6x58lm7m3",
+      "chinese": "分之",
+      "pinyin": "fēn zhī",
+      "meaning": "",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9f8dm6ginuusjj",
+      "chinese": "刚刚",
+      "pinyin": "gāng gang",
+      "meaning": "Vừa mới",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bed8dm6ili67ijb",
+      "chinese": "判断",
+      "pinyin": "pàn duàn",
+      "meaning": "Phán đoán",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7v8dm62d341qqx",
+      "chinese": "到处",
+      "pinyin": "dào chù",
+      "meaning": "khắp nơi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7w8dm6ylm1uyna",
+      "chinese": "到底",
+      "pinyin": "dào dǐ",
+      "meaning": "Rốt cuộc, cuối cùng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bli8dm6927tch5y",
+      "chinese": "制造",
+      "pinyin": "zhì zào",
+      "meaning": "Chế tạo, sản xuất",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg28dm6xyx655qr",
+      "chinese": "剩",
+      "pinyin": "shèng",
+      "meaning": "Còn lại",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd98dm6jfpz431x",
+      "chinese": "力气",
+      "pinyin": "lì qi",
+      "meaning": "Sức lực",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbc8dm6hxvho65z",
+      "chinese": "加油站",
+      "pinyin": "jiā yóu zhàn",
+      "meaning": "trạm xăng",
+      "exampleSentence": "我们去加油站加油吧。 Chúng ta đi đổ xăng nhé.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbb8dm6y9ljgd9q",
+      "chinese": "加班",
+      "pinyin": "jiā bān",
+      "meaning": "làm thêm giờ",
+      "exampleSentence": "他常常加班到很晚。 Anh ấy thường xuyên làm thêm giờ đến khuya.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b868dm6uhxvs478",
+      "chinese": "动作",
+      "pinyin": "dòng zuò",
+      "meaning": "Động tác; hành động",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjz8dm6rvqfqccf",
+      "chinese": "勇敢",
+      "pinyin": "yǒng gǎn",
+      "meaning": "Dũng cảm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5y8dm6n80ji3tr",
+      "chinese": "包括",
+      "pinyin": "bāo kuò",
+      "meaning": "bao gồm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf78dm669rkgtjr",
+      "chinese": "区别",
+      "pinyin": "qū bié",
+      "meaning": "điểm khác nhau, sự khác biệt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg88dm6ou6g6vwx",
+      "chinese": "十分",
+      "pinyin": "shí fēn",
+      "meaning": "Rất, vô cùng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0beu8dm62o704xpm",
+      "chinese": "千万",
+      "pinyin": "qiān wàn",
+      "meaning": "nhất định",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6h8dm6sdagq92y",
+      "chinese": "博士",
+      "pinyin": "bó shì",
+      "meaning": "Tiến sĩ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjv8dm63wrbzzvj",
+      "chinese": "印象",
+      "pinyin": "yìn xiàng",
+      "meaning": "Ấn tượng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi28dm604w9jm5l",
+      "chinese": "危险",
+      "pinyin": "wēi xiǎn",
+      "meaning": "Nguy hiểm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb28dm6k3glw03w",
+      "chinese": "即使",
+      "pinyin": "jí shǐ",
+      "meaning": "Dù, ngay cả khi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfc8dm6y9xqlv9t",
+      "chinese": "却",
+      "pinyin": "què",
+      "meaning": "Nhưng, thế mà",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bda8dm6nzyoxpzf",
+      "chinese": "厉害",
+      "pinyin": "lì hai",
+      "meaning": "lợi hại",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj58dm65hbw05we",
+      "chinese": "压力",
+      "pinyin": "yā lì",
+      "meaning": "Áp lực, áp suất",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ban8dm6f0rgq6hv",
+      "chinese": "厚",
+      "pinyin": "hòu",
+      "meaning": "dày",
+      "exampleSentence": "这本书很厚。 Cuốn sách này rất dày.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bki8dm6nrpneuz6",
+      "chinese": "原因",
+      "pinyin": "yuán yīn",
+      "meaning": "Nguyên nhân",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkg8dm6jcoio9k4",
+      "chinese": "原来",
+      "pinyin": "yuán lái",
+      "meaning": "Hóa ra, vốn dĩ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkh8dm6htui53or",
+      "chinese": "原谅",
+      "pinyin": "yuán liàng",
+      "meaning": "tha thứ, bỏ qua",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6r8dm6tx8jnsy9",
+      "chinese": "参观",
+      "pinyin": "cān guān",
+      "meaning": "tham quan",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb18dm6q9hhxrzy",
+      "chinese": "及时",
+      "pinyin": "jí shí",
+      "meaning": "Kịp thời",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk78dm6r2xskq4k",
+      "chinese": "友好",
+      "pinyin": "Yǒu hǎo",
+      "meaning": "Thân thiện",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk88dm61r8hciai",
+      "chinese": "友谊",
+      "pinyin": "yǒu yì",
+      "meaning": "Tình hữu nghị",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8n8dm6qfec1wqr",
+      "chinese": "反对",
+      "pinyin": "fǎn duì",
+      "meaning": "phản đối",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8o8dm6xpci1x4y",
+      "chinese": "反映",
+      "pinyin": "fǎn yìng",
+      "meaning": "phản ánh; phản chiếu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8h8dm6n1td9u7u",
+      "chinese": "发",
+      "pinyin": "fā",
+      "meaning": "gửi, phát ra",
+      "exampleSentence": "我刚才发了邮件给你。 wǒ gāngcái fā le yóujiàn gěi nǐ. Tôi vừa gửi email cho bạn.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8j8dm6vpeof09l",
+      "chinese": "发展",
+      "pinyin": "fā zhǎn",
+      "meaning": "phát triển",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8i8dm6pr8qx1np",
+      "chinese": "发生",
+      "pinyin": "fā shēng",
+      "meaning": "xảy ra, phát sinh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf88dm6ebo00j8i",
+      "chinese": "取",
+      "pinyin": "qǔ",
+      "meaning": "rút, lấy, nhắc (tiền)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgn8dm6cg93ld6l",
+      "chinese": "受不了",
+      "pinyin": "shòu bù liǎo",
+      "meaning": "Không chịu nổi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgo8dm6065yoobh",
+      "chinese": "受到",
+      "pinyin": "shòu dào",
+      "meaning": "Nhận được",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdi8dm6c9lgr98m",
+      "chinese": "另外",
+      "pinyin": "lìng wài",
+      "meaning": "Ngoài ra, hơn nữa",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0ble8dm6h780swf3",
+      "chinese": "只好",
+      "pinyin": "zhǐ hǎo",
+      "meaning": "đành phải",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blf8dm6958qcg0a",
+      "chinese": "只要",
+      "pinyin": "zhǐ yào",
+      "meaning": "Chỉ cần",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bck8dm63oa7ctcb",
+      "chinese": "可怜",
+      "pinyin": "kě lián",
+      "meaning": "Đáng thương",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcm8dm6tz234zcj",
+      "chinese": "可惜",
+      "pinyin": "kě xī",
+      "meaning": "đáng tiếc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcl8dm61lei2bpk",
+      "chinese": "可是",
+      "pinyin": "kě shì",
+      "meaning": "nhưng, thế nhưng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bh98dm6qpozvk9j",
+      "chinese": "台",
+      "pinyin": "Tái",
+      "meaning": "Cái bục, cái đài, sân khấu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjl8dm66tufmfw2",
+      "chinese": "叶子",
+      "pinyin": "yè zi",
+      "meaning": "lá cây",
+      "exampleSentence": "树上的叶子变黄了。 Lá trên cây đã chuyển sang màu vàng.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bag8dm6s412t0gk",
+      "chinese": "号码",
+      "pinyin": "hào mǎ",
+      "meaning": "số, mã số",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b728dm6smrr3tb5",
+      "chinese": "吃惊",
+      "pinyin": "chī jīng",
+      "meaning": "Ngạc nhiên, giật mình",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9i8dm66hop8xdg",
+      "chinese": "各",
+      "pinyin": "gè",
+      "meaning": "Các; mỗi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bah8dm6eyq730yv",
+      "chinese": "合格",
+      "pinyin": "hé gé",
+      "meaning": "đạt tiêu chuẩn",
+      "exampleSentence": "这批产品质量合格。 Lô hàng này đạt chất lượng tiêu chuẩn.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bai8dm6zwcjzrou",
+      "chinese": "合适",
+      "pinyin": "hé shì",
+      "meaning": "Phù hợp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhs8dm62y782pmo",
+      "chinese": "同情",
+      "pinyin": "tóng qíng",
+      "meaning": "thông cảm; đồng cảm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bal8dm60cjvp9fm",
+      "chinese": "后悔",
+      "pinyin": "hòu huǐ",
+      "meaning": "Hối hận",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bam8dm67084bff6",
+      "chinese": "后来",
+      "pinyin": "hòu lái",
+      "meaning": "sau đó, về sau",
+      "exampleSentence": "我先去图书馆，后来回家。 (Tôi đi thư viện trước, sau đó về nhà.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b908dm6uc91xvd4",
+      "chinese": "否则",
+      "pinyin": "fǒu zé",
+      "meaning": "Nếu không thì, bằng không",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6w8dm6bjgtpfet",
+      "chinese": "吵",
+      "pinyin": "chǎo",
+      "meaning": "Cãi nhau",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bic8dm632xvlms6",
+      "chinese": "吸引",
+      "pinyin": "xī yǐn",
+      "meaning": "Thu hút",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj88dm69q7fig0j",
+      "chinese": "呀",
+      "pinyin": "ya",
+      "meaning": "",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blo8dm6sck889wr",
+      "chinese": "周围",
+      "pinyin": "zhōu wéi",
+      "meaning": "Xung quanh, chu vi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi38dm69qtpvnid",
+      "chinese": "味道",
+      "pinyin": "wèi dao",
+      "meaning": "Hương vị",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bko8dm6izq5toqh",
+      "chinese": "咱们",
+      "pinyin": "zán men",
+      "meaning": "Chúng ta",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba88dm6m47y5fmh",
+      "chinese": "咳嗽",
+      "pinyin": "ké sou",
+      "meaning": "ho",
+      "exampleSentence": "他咳嗽得很厉害。 Anh ấy ho rất nặng.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bif8dm6s40tspcu",
+      "chinese": "咸",
+      "pinyin": "Xián",
+      "meaning": "mặn",
+      "exampleSentence": "这汤有点咸。 Canh này hơi mặn.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bim8dm6dsmdxgws",
+      "chinese": "响",
+      "pinyin": "xiǎng",
+      "meaning": "reo, vang lên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgp8dm6n2068kel",
+      "chinese": "售货员",
+      "pinyin": "shòu huò yuán",
+      "meaning": "nhân viên bán hàng",
+      "exampleSentence": "售货员很热情。 Nhân viên bán hàng rất nhiệt tình.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bft8dm62tu4xa3p",
+      "chinese": "商量",
+      "pinyin": "shāng liang",
+      "meaning": "Thương lượng, bàn bạc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm68dm69hgbyimi",
+      "chinese": "嘴",
+      "pinyin": "zuǐ",
+      "meaning": "miệng",
+      "exampleSentence": "他张开嘴想说话。 tā zhāngkāi zuǐ xiǎng shuōhuà. Anh ấy há miệng định nói gì đó.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bas8dm627apecte",
+      "chinese": "回忆",
+      "pinyin": "huí yì",
+      "meaning": "Hồi tưởng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjs8dm615dmx3s3",
+      "chinese": "因此",
+      "pinyin": "yīn cǐ",
+      "meaning": "Do đó, vì vậy, cho nên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcs8dm663ryuoo9",
+      "chinese": "困",
+      "pinyin": "kùn",
+      "meaning": "Buồn ngủ, mệt mỏi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bct8dm6r5zk4djz",
+      "chinese": "困难",
+      "pinyin": "kùn nan",
+      "meaning": "Khó khăn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba48dm6ycmbvq9c",
+      "chinese": "国际",
+      "pinyin": "guó jì",
+      "meaning": "Quốc tế",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkj8dm6b9vtnwvk",
+      "chinese": "圆",
+      "pinyin": "yuán",
+      "meaning": "tròn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7z8dm64u4stss3",
+      "chinese": "地址",
+      "pinyin": "dì zhǐ",
+      "meaning": "Địa chỉ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7y8dm6pco3hfvu",
+      "chinese": "地球",
+      "pinyin": "dì qiú",
+      "meaning": "Trái đất",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6u8dm6ie0r29hg",
+      "chinese": "场",
+      "pinyin": "cháng",
+      "meaning": "Sân, bãi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbg8dm6opza25hx",
+      "chinese": "坚持",
+      "pinyin": "jiān chí",
+      "meaning": "Kiên trì",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcv8dm654f0re7i",
+      "chinese": "垃圾桶",
+      "pinyin": "lā jī tǒng",
+      "meaning": "thùng rác",
+      "exampleSentence": "请把垃圾放进垃圾桶。 Hãy bỏ rác vào thùng rác.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0baz8dm6o2iel3sm",
+      "chinese": "基础",
+      "pinyin": "jī chǔ",
+      "meaning": "Nền tảng, cơ sở",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b878dm67zyodayu",
+      "chinese": "堵车",
+      "pinyin": "dǔ chē",
+      "meaning": "tắc đường",
+      "exampleSentence": "今天早上路上堵车了。 Sáng nay đường bị tắc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh28dm6pdhzh7vq",
+      "chinese": "塑料袋",
+      "pinyin": "sù liào dài",
+      "meaning": "túi nhựa",
+      "exampleSentence": "请不要使用塑料袋。 Vui lòng không sử dụng túi nhựa.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhm8dm69vy43wlz",
+      "chinese": "填空",
+      "pinyin": "tián kòng",
+      "meaning": "điền vào chỗ trống",
+      "exampleSentence": "请在空白处填空。 Vui lòng điền vào chỗ trống.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gh0bew8dm61j3kpiua",
+      "chinese": "墙",
+      "pinyin": "qiáng",
+      "meaning": "Bức tường",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bks8dm6y1zmxoqp",
+      "chinese": "增加",
+      "pinyin": "zēng jiā",
+      "meaning": "Tăng lên, thêm vào",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkt8dm65v91e9ao",
+      "chinese": "增长",
+      "pinyin": "zēng zhǎng",
+      "meaning": "Tăng trưởng, sự tăng trưởng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b948dm6t1z1l6lt",
+      "chinese": "复印",
+      "pinyin": "fù yìn",
+      "meaning": "sao chép, photocopy",
+      "exampleSentence": "请帮我复印几份文件。 Làm ơn giúp tôi photocopy vài bản tài liệu.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b958dm67hbd91al",
+      "chinese": "复杂",
+      "pinyin": "fù zá",
+      "meaning": "Phức tạp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9o8dm6ycesva42",
+      "chinese": "够",
+      "pinyin": "gòu",
+      "meaning": "Đủ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7k8dm6kxl2ef85",
+      "chinese": "大使馆",
+      "pinyin": "dà shǐ guǎn",
+      "meaning": "đại sứ quán",
+      "exampleSentence": "我去大使馆办理签证。 Tôi đến đại sứ quán làm visa.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7i8dm67teneq55",
+      "chinese": "大夫",
+      "pinyin": "dà fū",
+      "meaning": "đại phu, bác sĩ (khẩu ngữ)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7j8dm6kbn2q0f6",
+      "chinese": "大概",
+      "pinyin": "dà gài",
+      "meaning": "về, khoảng, đại khái",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7l8dm69dozv8pu",
+      "chinese": "大约",
+      "pinyin": "dà yuē",
+      "meaning": "Khoảng chừng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg48dm69qkxyz3q",
+      "chinese": "失望",
+      "pinyin": "shī wàng",
+      "meaning": "Thất vọng; thất vọng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg38dm66aw352c6",
+      "chinese": "失败",
+      "pinyin": "shī bài",
+      "meaning": "Thất bại; thất bại",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbk8dm6sj76teve",
+      "chinese": "奖金",
+      "pinyin": "jiǎng jīn",
+      "meaning": "Tiền thưởng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0baf8dm6ez8707t0",
+      "chinese": "好像",
+      "pinyin": "hǎo xiàng",
+      "meaning": "Hình như, dường như",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bae8dm6gjli9jv7",
+      "chinese": "好处",
+      "pinyin": "hǎo chǔ",
+      "meaning": "Điểm tốt, lợi ích",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh78dm60leuvphs",
+      "chinese": "孙子",
+      "pinyin": "Sūn zǐ",
+      "meaning": "cháu trai (con trai)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9q8dm65v6zvevv",
+      "chinese": "孤单",
+      "pinyin": "gū dān",
+      "meaning": "cô đơn, lẻ loi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5u8dm60on97dld",
+      "chinese": "安全",
+      "pinyin": "ān quán",
+      "meaning": "An toàn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5t8dm6mrfkzo6k",
+      "chinese": "安排",
+      "pinyin": "ān pái",
+      "meaning": "Sắp xếp, bố trí",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhx8dm6gxbvzegq",
+      "chinese": "完全",
+      "pinyin": "wán quán",
+      "meaning": "Hoàn toàn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bga8dm6nqvagv02",
+      "chinese": "实在",
+      "pinyin": "shí zài",
+      "meaning": "Quả thực, thực sự",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg98dm6dmy6mo69",
+      "chinese": "实际",
+      "pinyin": "shí jì",
+      "meaning": "Thực tế",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0baa8dm61hboxt68",
+      "chinese": "害羞",
+      "pinyin": "hài xiū",
+      "meaning": "Ngượng ngùng, xấu hổ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbd8dm6vs6ejx37",
+      "chinese": "家具",
+      "pinyin": "jiā jù",
+      "meaning": "đồ dùng trong nhà",
+      "exampleSentence": "新家具很漂亮。 Đồ dùng mới trong nhà rất đẹp.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcr8dm6b23v0fre",
+      "chinese": "宽",
+      "pinyin": "Kuān",
+      "meaning": "rộng, khoan dung",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bba8dm637ntzm0u",
+      "chinese": "寄",
+      "pinyin": "jì",
+      "meaning": "gửi (thư, bưu kiện)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdw8dm6ioj5aans",
+      "chinese": "密码",
+      "pinyin": "mì mǎ",
+      "meaning": "Mật khẩu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b968dm6jvqj6p2n",
+      "chinese": "富",
+      "pinyin": "Fù",
+      "meaning": "Giàu có",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bab8dm6bnao3vv5",
+      "chinese": "寒假",
+      "pinyin": "hán jià",
+      "meaning": "kỳ nghỉ đông",
+      "exampleSentence": "我寒假去滑雪了。 Kỳ nghỉ đông tôi đi trượt tuyết.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8a8dm6jploe73u",
+      "chinese": "对",
+      "pinyin": "duì",
+      "meaning": "đúng, đối với",
+      "exampleSentence": "你说得对。 nǐ shuō de duì. Bạn nói đúng rồi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8b8dm64e9bbfb9",
+      "chinese": "对话",
+      "pinyin": "duì huà",
+      "meaning": "Đối thoại",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8c8dm6mb77mhrp",
+      "chinese": "对面",
+      "pinyin": "duì miàn",
+      "meaning": "Đối diện",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7u8dm6mmyhh54m",
+      "chinese": "导游",
+      "pinyin": "dǎo yóu",
+      "meaning": "hướng dẫn viên du lịch",
+      "exampleSentence": "导游带我们参观了很多地方。 Hướng dẫn viên dẫn chúng tôi tham quan nhiều nơi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbj8dm6l0k0omdg",
+      "chinese": "将来",
+      "pinyin": "jiāng lái",
+      "meaning": "tương lai",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm98dm6bbtnz4ms",
+      "chinese": "尊重",
+      "pinyin": "zūn zhòng",
+      "meaning": "Tôn trọng; được tôn trọng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bio8dm6caqkwenp",
+      "chinese": "小说",
+      "pinyin": "xiǎo shuō",
+      "meaning": "tiểu thuyết, truyện",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6t8dm6tieduytk",
+      "chinese": "尝",
+      "pinyin": "cháng",
+      "meaning": "Nếm, thử",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk38dm6imw1njyf",
+      "chinese": "尤其",
+      "pinyin": "yóu qí",
+      "meaning": "Đặc biệt, nhất là",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbx8dm6mavcca85",
+      "chinese": "尽管",
+      "pinyin": "jǐn guǎn",
+      "meaning": "Cứ việc; dù",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9j8dm6z0w93htl",
+      "chinese": "工具",
+      "pinyin": "gōng jù",
+      "meaning": "Công cụ; dụng cụ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9k8dm6iv3za7yz",
+      "chinese": "工资",
+      "pinyin": "gōng zī",
+      "meaning": "Lương",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bez8dm6po3ndlab",
+      "chinese": "巧克力",
+      "pinyin": "qiǎo kè lì",
+      "meaning": "Sô cô la",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6s8dm6x72hpgfl",
+      "chinese": "差不多",
+      "pinyin": "chà bu duō",
+      "meaning": "Gần như, xấp xỉ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bge8dm6bvi2te2a",
+      "chinese": "市场",
+      "pinyin": "shì chǎng",
+      "meaning": "Thị trường, chợ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgu8dm6jdhzd5w5",
+      "chinese": "帅",
+      "pinyin": "Shuài",
+      "meaning": "Đẹp trai",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg58dm65qcsew8i",
+      "chinese": "师傅",
+      "pinyin": "shī fu",
+      "meaning": "thầy, thợ (xưng hô kính trọng)",
+      "exampleSentence": "师傅，帮我修自行车。 Thầy (anh thợ), giúp tôi sửa xe đạp.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9c8dm6u1fxwerp",
+      "chinese": "干",
+      "pinyin": "gān",
+      "meaning": "làm, khô, cạn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9d8dm6socki30x",
+      "chinese": "干杯",
+      "pinyin": "gān bēi",
+      "meaning": "Cạn ly",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9e8dm61r6k91o8",
+      "chinese": "干燥",
+      "pinyin": "gān zào",
+      "meaning": "khô ráo",
+      "exampleSentence": "冬天北方的空气很干燥。 (Dōngtiān běifāng de kōngqì hěn gānzào.) Mùa đông không khí ở miền Bắc rất khô.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bel8dm6hu09x5t6",
+      "chinese": "平时",
+      "pinyin": "píng shí",
+      "meaning": "Thường ngày",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be78dm60nrt22xh",
+      "chinese": "年龄",
+      "pinyin": "nián líng",
+      "meaning": "Tuổi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6g8dm6y9edihs0",
+      "chinese": "并且",
+      "pinyin": "bìng qiě",
+      "meaning": "Đồng thời, hơn nữa",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0biz8dm654v6u2j3",
+      "chinese": "幸福",
+      "pinyin": "xìng fú",
+      "meaning": "hạnh phúc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk28dm6wbw4t3b1",
+      "chinese": "幽默",
+      "pinyin": "yōu mò",
+      "meaning": "Hài hước",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba18dm6iy2rnx5l",
+      "chinese": "广告",
+      "pinyin": "guǎng gào",
+      "meaning": "quảng cáo",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba08dm6g6ihd1te",
+      "chinese": "广播",
+      "pinyin": "guǎng bō",
+      "meaning": "Phát thanh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b828dm64tpgzhey",
+      "chinese": "底",
+      "pinyin": "de",
+      "meaning": "Đáy, nền",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bmb8dm6qvausk47",
+      "chinese": "座",
+      "pinyin": "zuò",
+      "meaning": "Tòa (dùng cho núi, cầu, công trình lớn)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bmc8dm65tdg63tq",
+      "chinese": "座位",
+      "pinyin": "zuò wèi",
+      "meaning": "Chỗ ngồi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcf8dm64aaesg8p",
+      "chinese": "开玩笑",
+      "pinyin": "kāi wán xiào",
+      "meaning": "Đùa, nói đùa",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be98dm6u3u26wxw",
+      "chinese": "弄",
+      "pinyin": "lòng",
+      "meaning": "làm, nghịch",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjt8dm6w5o1w112",
+      "chinese": "引起",
+      "pinyin": "yǐn qǐ",
+      "meaning": "Gây ra, dẫn đến",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7p8dm6yjx3s6ts",
+      "chinese": "弹",
+      "pinyin": "dàn",
+      "meaning": "Đánh (đàn), bật",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7q8dm6rrdbkvjh",
+      "chinese": "当",
+      "pinyin": "dāng",
+      "meaning": "Làm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7r8dm68ah29mwu",
+      "chinese": "当地",
+      "pinyin": "dāng dì",
+      "meaning": "Địa phương",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7s8dm6tr0i7x33",
+      "chinese": "当时",
+      "pinyin": "dāng shí",
+      "meaning": "Lúc đó, thời điểm đó",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi08dm6qa1maoz2",
+      "chinese": "往",
+      "pinyin": "wǎng",
+      "meaning": "hướng, về phía",
+      "exampleSentence": "他往左走了。 tā wǎng zuǒ zǒu le. Anh ấy rẽ trái rồi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi18dm66ol62o28",
+      "chinese": "往往",
+      "pinyin": "wǎng wǎng",
+      "meaning": "thường, hay",
+      "exampleSentence": "他往往很晚睡觉。 Anh ấy thường ngủ muộn.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdo8dm6sdifb2v6",
+      "chinese": "律师",
+      "pinyin": "lǜ shī",
+      "meaning": "luật sư",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b808dm6gi4jfsfk",
+      "chinese": "得意",
+      "pinyin": "dé yì",
+      "meaning": "tự mãn, hãnh diện",
+      "exampleSentence": "他对自己的成绩很得意。 Anh ấy rất tự mãn với thành tích của mình.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bir8dm6tvicicnk",
+      "chinese": "心情",
+      "pinyin": "xīn qíng",
+      "meaning": "Tâm trạng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bao8dm6qqzhe7ch",
+      "chinese": "忽然",
+      "pinyin": "hū rán",
+      "meaning": "Đột nhiên, bỗng nhiên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bar8dm65t0kfuil",
+      "chinese": "怀疑",
+      "pinyin": "huái yí",
+      "meaning": "Nghi ngờ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bhb8dm69mwcnuz1",
+      "chinese": "态度",
+      "pinyin": "tài du",
+      "meaning": "thái độ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj08dm6dqg2b3l1",
+      "chinese": "性别",
+      "pinyin": "xìng bié",
+      "meaning": "giới tính",
+      "exampleSentence": "请填写性别。 Vui lòng ghi giới tính.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj18dm64hhhuth1",
+      "chinese": "性格",
+      "pinyin": "xìng gé",
+      "meaning": "Tính cách",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm28dm6h4vvkgpn",
+      "chinese": "总结",
+      "pinyin": "zǒng jié",
+      "meaning": "tổng kết, tóm tắt",
+      "exampleSentence": "请写一份总结报告。 Vui lòng viết báo cáo tổng kết.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcp8dm64ctg3uc5",
+      "chinese": "恐怕",
+      "pinyin": "kǒng pà",
+      "meaning": "E rằng, sợ rằng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf38dm6lksitt8w",
+      "chinese": "情况",
+      "pinyin": "qíng kuàng",
+      "meaning": "tình hình, tình huống, hoàn cảnh.",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bka8dm6ac62igl0",
+      "chinese": "愉快",
+      "pinyin": "yú kuài",
+      "meaning": "vui vẻ, vui sướng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjr8dm6il4m61xt",
+      "chinese": "意见",
+      "pinyin": "yì jiàn",
+      "meaning": "Ý kiến",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b988dm6k3a87290",
+      "chinese": "感动",
+      "pinyin": "gǎn dòng",
+      "meaning": "Cảm động, xúc động",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b9a8dm6a1uvnkxd",
+      "chinese": "感情",
+      "pinyin": "gǎn qíng",
+      "meaning": "Tình cảm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b998dm61re3jy2c",
+      "chinese": "感觉",
+      "pinyin": "gǎn jué",
+      "meaning": "Cảm giác, cảm thấy",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b9b8dm6jxwwwxev",
+      "chinese": "感谢",
+      "pinyin": "gǎn xiè",
+      "meaning": "cảm ơn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd08dm651wvd0ia",
+      "chinese": "懒",
+      "pinyin": "lǎn",
+      "meaning": "lười",
+      "exampleSentence": "他有点懒，不喜欢运动。 Anh ấy hơi lười, không thích vận động.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6z8dm61sf4syyy",
+      "chinese": "成为",
+      "pinyin": "chéng wéi",
+      "meaning": "Trở thành",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6x8dm63oxv5tk3",
+      "chinese": "成功",
+      "pinyin": "Chéng gōng",
+      "meaning": "Thành công",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6y8dm6gmvy5s33",
+      "chinese": "成熟",
+      "pinyin": "chéng shú",
+      "meaning": "Trưởng thành, chín chắn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7o8dm6s87kox8l",
+      "chinese": "戴",
+      "pinyin": "Dài",
+      "meaning": "Đeo, đội",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bh88dm6mfvmr0aj",
+      "chinese": "所有",
+      "pinyin": "suǒ yǒu",
+      "meaning": "Tất cả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7f8dm6zpiop93b",
+      "chinese": "打印",
+      "pinyin": "dǎ yìn",
+      "meaning": "in ấn",
+      "exampleSentence": "请帮我打印这份文件。 Làm ơn giúp tôi in tài liệu này.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7d8dm6d5phpfq3",
+      "chinese": "打扮",
+      "pinyin": "dǎ ban",
+      "meaning": "Trang điểm, ăn mặc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7e8dm68jgcgvwp",
+      "chinese": "打扰",
+      "pinyin": "dǎ rǎo",
+      "meaning": "Làm phiền",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7g8dm66f50zjbu",
+      "chinese": "打折",
+      "pinyin": "dǎ zhé",
+      "meaning": "giảm giá",
+      "exampleSentence": "这家商店正在打折。 Cửa hàng này đang giảm giá.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7h8dm68etqfnoo",
+      "chinese": "打针",
+      "pinyin": "dǎ zhēn",
+      "meaning": "tiêm",
+      "exampleSentence": "他生病了，要去医院打针。 Anh ấy bị ốm, phải đi viện tiêm thuốc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfk8dm6q89ky1vv",
+      "chinese": "扔",
+      "pinyin": "rēng",
+      "meaning": "ném, vứt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcu8dm6fp62ulpe",
+      "chinese": "扩大",
+      "pinyin": "kuò dà",
+      "meaning": "mở rộng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bef8dm6gfxo3k23",
+      "chinese": "批评",
+      "pinyin": "pī píng",
+      "meaning": "phê bình",
+      "exampleSentence": "他批评了我的工作。 Anh ấy đã phê bình công việc của tôi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb78dm647ws9fdw",
+      "chinese": "技术",
+      "pinyin": "jì shù",
+      "meaning": "Kỹ thuật",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0baq8dm6nkg1r29l",
+      "chinese": "护士",
+      "pinyin": "hù shi",
+      "meaning": "hộ lý, y tá",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b628dm6cvb5gnj7",
+      "chinese": "报名",
+      "pinyin": "bào míng",
+      "meaning": "đăng ký",
+      "exampleSentence": "我报名参加了比赛。 Tôi đăng ký tham gia cuộc thi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b618dm6kl763wci",
+      "chinese": "报道",
+      "pinyin": "bào dào",
+      "meaning": "Đưa tin",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bha8dm695rimch7",
+      "chinese": "抬",
+      "pinyin": "tái",
+      "meaning": "Nhấc, nâng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b638dm6e7y5iu44",
+      "chinese": "抱",
+      "pinyin": "bào",
+      "meaning": "Ôm, bế",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b648dm6110aeasa",
+      "chinese": "抱歉",
+      "pinyin": "bào qiàn",
+      "meaning": "có lỗi, xin lỗi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b738dm61ir7ulhp",
+      "chinese": "抽烟",
+      "pinyin": "chōu yān",
+      "meaning": "hút thuốc (lá)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcw8dm61g5w6soz",
+      "chinese": "拉",
+      "pinyin": "lā",
+      "meaning": "Kéo, lôi, lôi kéo, dắt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcd8dm61qdbwfjr",
+      "chinese": "拒绝",
+      "pinyin": "jù jué",
+      "meaning": "Từ chối",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkx8dm6glaid2vi",
+      "chinese": "招聘",
+      "pinyin": "zhāo pìn",
+      "meaning": "tuyển dụng",
+      "exampleSentence": "公司正在招聘新员工。 Công ty đang tuyển nhân viên mới.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9v8dm67ax85eof",
+      "chinese": "挂",
+      "pinyin": "guà",
+      "meaning": "treo, móc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blg8dm6vryrl9gl",
+      "chinese": "指",
+      "pinyin": "zhǐ",
+      "meaning": "Chỉ (ngón tay), chỉ vào",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5v8dm68tq9k2gh",
+      "chinese": "按时",
+      "pinyin": "àn shí",
+      "meaning": "đúng giờ",
+      "exampleSentence": "请按时完成作业。 Hãy hoàn thành bài tập đúng giờ.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5w8dm6ahoqmmpe",
+      "chinese": "按照",
+      "pinyin": "àn zhào",
+      "meaning": "Theo, dựa theo",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhp8dm6vdbrufz4",
+      "chinese": "挺",
+      "pinyin": "tǐng",
+      "meaning": "khá, khá là, rất",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b848dm6v736ntka",
+      "chinese": "掉",
+      "pinyin": "diào",
+      "meaning": "Rơi, rớt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bec8dm656qpq3z7",
+      "chinese": "排列",
+      "pinyin": "pái liè",
+      "meaning": "sắp xếp",
+      "exampleSentence": "请把书按照字母顺序排列。 Hãy sắp xếp sách theo thứ tự chữ cái.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbt8dm6m0gavo7k",
+      "chinese": "接受",
+      "pinyin": "jiē shòu",
+      "meaning": "Chấp nhận, tiếp nhận",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bht8dm6ifko9nr4",
+      "chinese": "推",
+      "pinyin": "tuī",
+      "meaning": "đẩy",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhu8dm6h1ygvxl3",
+      "chinese": "推迟",
+      "pinyin": "tuī chí",
+      "meaning": "trì hoãn",
+      "exampleSentence": "会议推迟到明天举行。 Cuộc họp bị trì hoãn đến ngày mai.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhj8dm6mtlo2ydd",
+      "chinese": "提供",
+      "pinyin": "tí gōng",
+      "meaning": "Cung cấp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhk8dm6d3akjbq8",
+      "chinese": "提前",
+      "pinyin": "tí qián",
+      "meaning": "Làm sớm hơn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhl8dm6ubuxvfbp",
+      "chinese": "提醒",
+      "pinyin": "tí xǐng",
+      "meaning": "Nhắc nhở",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi68dm62q8b4pvf",
+      "chinese": "握手",
+      "pinyin": "wò shǒu",
+      "meaning": "Bắt tay",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blx8dm61rvkt4w3",
+      "chinese": "撞",
+      "pinyin": "zhuàng",
+      "meaning": "Đâm, va",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6o8dm6922tfscs",
+      "chinese": "擦",
+      "pinyin": "cā",
+      "meaning": "Lau, chùi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl88dm6bvda84mr",
+      "chinese": "支持",
+      "pinyin": "zhī chí",
+      "meaning": "Ủng hộ, hỗ trợ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgi8dm6ieh5nxga",
+      "chinese": "收",
+      "pinyin": "shōu",
+      "meaning": "Nhận, thu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgj8dm6m2n8m6me",
+      "chinese": "收入",
+      "pinyin": "shōu rù",
+      "meaning": "Thu nhập",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgk8dm6byoxxb8f",
+      "chinese": "收拾",
+      "pinyin": "shōu shi",
+      "meaning": "Dọn dẹp, thu dọn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b978dm6klfjscr8",
+      "chinese": "改变",
+      "pinyin": "gǎi biàn",
+      "meaning": "Thay đổi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8u8dm64dmmvo63",
+      "chinese": "放弃",
+      "pinyin": "fàng qì",
+      "meaning": "Bỏ cuộc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8v8dm64alwwzaj",
+      "chinese": "放暑假",
+      "pinyin": "fàng shǔ jià",
+      "meaning": "nghỉ hè",
+      "exampleSentence": "学生们放暑假了。 Học sinh đã nghỉ hè rồi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9t8dm6u63rcpya",
+      "chinese": "故意",
+      "pinyin": "gù yì",
+      "meaning": "Cố ý",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bip8dm6hq3dysj2",
+      "chinese": "效果",
+      "pinyin": "xiào guǒ",
+      "meaning": "Hiệu quả, kết quả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbr8dm6486tygex",
+      "chinese": "教授",
+      "pinyin": "jiào shòu",
+      "meaning": "giáo sư",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbs8dm6hq4cdb73",
+      "chinese": "教育",
+      "pinyin": "jiào yù",
+      "meaning": "Giáo dục",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfp8dm6z8cgcz0e",
+      "chinese": "散步",
+      "pinyin": "sàn bù",
+      "meaning": "đi dạo, tản bộ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgt8dm67w6qwi73",
+      "chinese": "数字",
+      "pinyin": "shù zì",
+      "meaning": "Chữ số",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgs8dm6mmmdb5gt",
+      "chinese": "数量",
+      "pinyin": "shù liàng",
+      "meaning": "số lượng",
+      "exampleSentence": "货物的数量不够。 Số lượng hàng hóa không đủ.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gh0bex8dm6fe0iv4xs",
+      "chinese": "敲",
+      "pinyin": "qiāo",
+      "meaning": "Gõ, đập",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl08dm69f5ffkzb",
+      "chinese": "整理",
+      "pinyin": "zhěng lǐ",
+      "meaning": "Sắp xếp, thu dọn, dọn dẹp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl18dm6zqbavt6v",
+      "chinese": "整齐",
+      "pinyin": "zhěng qí",
+      "meaning": "Gọn gàng, ngăn nắp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi58dm6sr6jlhc8",
+      "chinese": "文章",
+      "pinyin": "wén zhāng",
+      "meaning": "Bài văn, bài viết",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b898dm6fjv3bbs8",
+      "chinese": "断",
+      "pinyin": "duàn",
+      "meaning": "Đứt, ngắt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8s8dm6lsy9109a",
+      "chinese": "方向",
+      "pinyin": "fāng xiàng",
+      "meaning": "Phương hướng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8q8dm65ghaf33u",
+      "chinese": "方法",
+      "pinyin": "fāng fǎ",
+      "meaning": "Phương pháp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8r8dm6y6h3fdho",
+      "chinese": "方面",
+      "pinyin": "fāng miàn",
+      "meaning": "Phương diện, khía cạnh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi88dm64vw18oag",
+      "chinese": "无",
+      "pinyin": "wú",
+      "meaning": "Không có",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi98dm6i7936827",
+      "chinese": "无聊",
+      "pinyin": "wú liáo",
+      "meaning": "Buồn chán",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bia8dm6pqxkwir8",
+      "chinese": "无论",
+      "pinyin": "wú lùn",
+      "meaning": "Dù, bất kể",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb88dm6p8bv66jr",
+      "chinese": "既然",
+      "pinyin": "jì rán",
+      "meaning": "Đã vậy, vì đã",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfm8dm6ltor326c",
+      "chinese": "日记",
+      "pinyin": "rì jì",
+      "meaning": "Nhật ký",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0beo8dm6vyqpd2lg",
+      "chinese": "普遍",
+      "pinyin": "pǔ biàn",
+      "meaning": "phổ biến, chung",
+      "exampleSentence": "这种现象很普遍。 Hiện tượng này rất phổ biến.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkp8dm67mjagktj",
+      "chinese": "暂时",
+      "pinyin": "zàn shí",
+      "meaning": "Tạm thời",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bea8dm6rif8pl9c",
+      "chinese": "暖和",
+      "pinyin": "nuǎn huo",
+      "meaning": "ấm áp",
+      "exampleSentence": "今天很暖和。 Hôm nay rất ấm áp.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5x8dm6xajvkqya",
+      "chinese": "暗",
+      "pinyin": "àn",
+      "meaning": "biến thể của 暗",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm88dm6um389lpt",
+      "chinese": "最后",
+      "pinyin": "zuì hòu",
+      "meaning": "cuối cùng",
+      "exampleSentence": "最后一个问题很难。 zuìhòu yí gè wèntí hěn nán. Câu hỏi cuối cùng rất khó.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm78dm6xlv00dtw",
+      "chinese": "最好",
+      "pinyin": "zuì hǎo",
+      "meaning": "Tốt nhất",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk68dm6roh7zavk",
+      "chinese": "有趣",
+      "pinyin": "yǒu qù",
+      "meaning": "Thú vị, hay",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b668dm60svfrdwq",
+      "chinese": "本来",
+      "pinyin": "běn lái",
+      "meaning": "Vốn dĩ, ban đầu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8e8dm6trcsblue",
+      "chinese": "朵",
+      "pinyin": "duǒ",
+      "meaning": "Bông (hoa), đám (mây)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkn8dm6n7lmbdow",
+      "chinese": "杂志",
+      "pinyin": "zá zhì",
+      "meaning": "tạp chí",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6q8dm618l7fa2r",
+      "chinese": "材料",
+      "pinyin": "cái liào",
+      "meaning": "Tài liệu, vật liệu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhn8dm6oy49m73d",
+      "chinese": "条件",
+      "pinyin": "tiáo jiàn",
+      "meaning": "Điều kiện",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcy8dm684m5eoqe",
+      "chinese": "来不及",
+      "pinyin": "lái bu jí",
+      "meaning": "không kịp",
+      "exampleSentence": "我来不及吃早饭了。 Tôi không kịp ăn sáng rồi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcz8dm6kevjsfm9",
+      "chinese": "来得及",
+      "pinyin": "lái de jí",
+      "meaning": "kịp (làm gì đó)",
+      "exampleSentence": "我来得及赶上火车。 Tôi kịp bắt tàu.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb38dm6xw7sqtwu",
+      "chinese": "极其",
+      "pinyin": "jí qí",
+      "meaning": "cực kỳ, hết sức",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba58dm6ixl0k18t",
+      "chinese": "果然",
+      "pinyin": "guǒ rán",
+      "meaning": "Quả nhiên, đúng là",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6b8dm669tqphw5",
+      "chinese": "标准",
+      "pinyin": "biāo zhǔn",
+      "meaning": "Tiêu chuẩn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjh8dm6ze1xh9ic",
+      "chinese": "样子",
+      "pinyin": "yàng zi",
+      "meaning": "kiểu dáng, dáng vẻ, điệu bộ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gh0bey8dm6s7lvquvg",
+      "chinese": "桥",
+      "pinyin": "qiáo",
+      "meaning": "cây cầu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdv8dm6jvm72uqb",
+      "chinese": "梦",
+      "pinyin": "mèng",
+      "meaning": "Giấc mơ; mơ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfq8dm6wd8cjyfi",
+      "chinese": "森林",
+      "pinyin": "sēn lín",
+      "meaning": "Rừng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcj8dm60dj2vttl",
+      "chinese": "棵",
+      "pinyin": "kē",
+      "meaning": "Cây (dùng cho cây cối)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bld8dm6zydo2tvq",
+      "chinese": "植物",
+      "pinyin": "zhí wù",
+      "meaning": "thực vật",
+      "exampleSentence": "植物需要阳光和水。 Thực vật cần ánh sáng mặt trời và nước.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl38dm62zt2ly7s",
+      "chinese": "正好",
+      "pinyin": "zhèng hǎo",
+      "meaning": "Vừa hay, đúng lúc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl28dm65ri9obl1",
+      "chinese": "正常",
+      "pinyin": "zhèng cháng",
+      "meaning": "Bình thường",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl58dm69tqjfeb3",
+      "chinese": "正式",
+      "pinyin": "zhèng shì",
+      "meaning": "Chính thức",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl48dm6nrbpprbm",
+      "chinese": "正确",
+      "pinyin": "zhèng què",
+      "meaning": "Chính xác, đúng đắn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh08dm6xiff0api",
+      "chinese": "死",
+      "pinyin": "sǐ",
+      "meaning": "Chết, qua đời",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdz8dm6ua2z86qw",
+      "chinese": "母亲",
+      "pinyin": "mǔ qīn",
+      "meaning": "Mẹ, mẫu thân",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b698dm6dstzddh3",
+      "chinese": "毕业",
+      "pinyin": "bì yè",
+      "meaning": "Tốt nghiệp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdt8dm6pfzwjh2k",
+      "chinese": "毛巾",
+      "pinyin": "máo jīn",
+      "meaning": "khăn tắm, khăn mặt",
+      "exampleSentence": "请给我一条毛巾。 Làm ơn cho tôi một chiếc khăn.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdy8dm6tu0myew2",
+      "chinese": "民族",
+      "pinyin": "mín zú",
+      "meaning": "dân tộc",
+      "exampleSentence": "中国有很多民族。 Trung Quốc có nhiều dân tộc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bet8dm6w5d2vxk5",
+      "chinese": "气候",
+      "pinyin": "qì hòu",
+      "meaning": "khí hậu",
+      "exampleSentence": "这里的气候很温暖。 Khí hậu ở đây rất ấm áp.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjy8dm611yxylo7",
+      "chinese": "永远",
+      "pinyin": "yǒng yuǎn",
+      "meaning": "Mãi mãi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bac8dm6zk0trlgy",
+      "chinese": "汗",
+      "pinyin": "hán",
+      "meaning": "Mồ hôi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi78dm6klp7cxma",
+      "chinese": "污染",
+      "pinyin": "wū rǎn",
+      "meaning": "ô nhiễm",
+      "exampleSentence": "工厂污染了河流。 Nhà máy đã làm ô nhiễm sông.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bhd8dm6jme3d4x3",
+      "chinese": "汤",
+      "pinyin": "Tāng",
+      "meaning": "canh, súp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfr8dm6r0pbicek",
+      "chinese": "沙发",
+      "pinyin": "shā fā",
+      "meaning": "ghế sofa",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8k8dm6cxrldqy9",
+      "chinese": "法律",
+      "pinyin": "fǎ lǜ",
+      "meaning": "Luật pháp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bid8dm6jnhxxbqm",
+      "chinese": "洗衣机",
+      "pinyin": "xǐ yī jī",
+      "meaning": "Máy giặt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bat8dm6z3juvink",
+      "chinese": "活动",
+      "pinyin": "huó dòng",
+      "meaning": "hoạt động",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bau8dm645tdzga8",
+      "chinese": "活泼",
+      "pinyin": "huó po",
+      "meaning": "hoạt bát, năng động",
+      "exampleSentence": "她是个活泼的孩子。 Cô ấy là một đứa trẻ năng động.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdk8dm6s9s9eqes",
+      "chinese": "流利",
+      "pinyin": "liú lì",
+      "meaning": "lưu loát",
+      "exampleSentence": "他的汉语说得很流利。 Tiếng Trung của anh ấy nói rất lưu loát.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdj8dm6b0v7lt43",
+      "chinese": "流泪",
+      "pinyin": "liú lèi",
+      "meaning": "chảy nước mắt; rơi lệ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdl8dm6jcw72fgw",
+      "chinese": "流行",
+      "pinyin": "liú xíng",
+      "meaning": "Thịnh hành, phổ biến",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd28dm6cu1f7xdh",
+      "chinese": "浪漫",
+      "pinyin": "làng màn",
+      "meaning": "Lãng mạn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd18dm67xrr3g5y",
+      "chinese": "浪费",
+      "pinyin": "làng fèi",
+      "meaning": "lãng phí",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba98dm6wfqjalgv",
+      "chinese": "海洋",
+      "pinyin": "hǎi yáng",
+      "meaning": "đại dương",
+      "exampleSentence": "地球上有很多海洋。 Trên trái đất có rất nhiều đại dương.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bin8dm6dwdl6ulm",
+      "chinese": "消息",
+      "pinyin": "xiāo xi",
+      "meaning": "Tin tức, thông tin",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfx8dm65ix8y13j",
+      "chinese": "深",
+      "pinyin": "shēn",
+      "meaning": "Sâu sắc, sâu đậm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bi48dm6ccf6rw5m",
+      "chinese": "温度",
+      "pinyin": "wēn dù",
+      "meaning": "nhiệt độ",
+      "exampleSentence": "今天的温度很高。 Nhiệt độ hôm nay rất cao.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg78dm67djb0u8h",
+      "chinese": "湿润",
+      "pinyin": "shī rùn",
+      "meaning": "Ẩm ướt",
+      "exampleSentence": "早晨空气湿润。 (Không khí buổi sáng ẩm ướt.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bds8dm6tx7jlhy3",
+      "chinese": "满",
+      "pinyin": "Mǎn",
+      "meaning": "đầy",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjd8dm6w4ii0apq",
+      "chinese": "演出",
+      "pinyin": "yǎn chū",
+      "meaning": "Biểu diễn, trình diễn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bje8dm6v8zdghxj",
+      "chinese": "演员",
+      "pinyin": "yǎn yuán",
+      "meaning": "Diễn viên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb08dm6x73a7ehv",
+      "chinese": "激动",
+      "pinyin": "jī dòng",
+      "meaning": "Phấn khích; làm xúc động",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bav8dm6hxrhhfgz",
+      "chinese": "火",
+      "pinyin": "Huǒ",
+      "meaning": "Lửa",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8m8dm6xfd3m856",
+      "chinese": "烦恼",
+      "pinyin": "fán nǎo",
+      "meaning": "Lo lắng, phiền não",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfg8dm6x4r8qdq9",
+      "chinese": "热闹",
+      "pinyin": "rè nao",
+      "meaning": "náo nhiệt, sôi động",
+      "exampleSentence": "节日的街道很热闹。 Đường phố ngày lễ rất náo nhiệt.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bff8dm6wnxrw5jh",
+      "chinese": "然而",
+      "pinyin": "rán ér",
+      "meaning": "Tuy nhiên, nhưng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgr8dm6iau7p098",
+      "chinese": "熟悉",
+      "pinyin": "shú xī",
+      "meaning": "Quen thuộc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b5s8dm6d6e70plf",
+      "chinese": "爱情",
+      "pinyin": "ài qíng",
+      "meaning": "Tình yêu, tình cảm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b928dm656e1up5k",
+      "chinese": "父亲",
+      "pinyin": "fù qīn",
+      "meaning": "Mẹ; mẫu thân",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj68dm6uwv6pwug",
+      "chinese": "牙膏",
+      "pinyin": "yá gāo",
+      "meaning": "kem đánh răng",
+      "exampleSentence": "你买牙膏了吗？ Bạn đã mua kem đánh răng chưa?",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhi8dm6cq10r1gh",
+      "chinese": "特点",
+      "pinyin": "tè diǎn",
+      "meaning": "đặc điểm",
+      "exampleSentence": "他的特点是很认真。 Đặc điểm của anh ấy là rất nghiêm túc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg68dm6zqog1rd5",
+      "chinese": "狮子",
+      "pinyin": "Shī zǐ",
+      "meaning": "Sư tử",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6p8dm6hgvavqw7",
+      "chinese": "猜",
+      "pinyin": "cāi",
+      "meaning": "đoán",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blp8dm6t25su8m5",
+      "chinese": "猪",
+      "pinyin": "zhū",
+      "meaning": "Lợn, heo",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bak8dm6okvcf7yy",
+      "chinese": "猴子",
+      "pinyin": "hóu zi",
+      "meaning": "con khỉ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0big8dm64rq6mk5s",
+      "chinese": "现代",
+      "pinyin": "Xiàn dài",
+      "meaning": "Hiện đại, thời hiện đại",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd68dm6h0h9o4p2",
+      "chinese": "理发",
+      "pinyin": "lǐ fà",
+      "meaning": "cắt tóc",
+      "exampleSentence": "他去理发店理发了。 Anh ấy đi tiệm cắt tóc rồi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd88dm6kdr8yyzr",
+      "chinese": "理想",
+      "pinyin": "lǐ xiǎng",
+      "meaning": "Lý tưởng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd78dm6aj8ixvn9",
+      "chinese": "理解",
+      "pinyin": "lǐ jiě",
+      "meaning": "Hiểu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bem8dm65492i3kc",
+      "chinese": "瓶子",
+      "pinyin": "píng zi",
+      "meaning": "cái chai",
+      "exampleSentence": "桌子上有一个水瓶子。 (Trên bàn có một chai nước.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfy8dm6dsjhoocw",
+      "chinese": "甚至",
+      "pinyin": "shèn zhì",
+      "meaning": "Thậm chí",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg08dm6hw3hqc9b",
+      "chinese": "生命",
+      "pinyin": "shēng mìng",
+      "meaning": "Sinh mệnh, sự sống",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfz8dm60bap6lzd",
+      "chinese": "生活",
+      "pinyin": "shēng huó",
+      "meaning": "Cuộc sống, sinh hoạt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk48dm6oz1d87wz",
+      "chinese": "由",
+      "pinyin": "yóu",
+      "meaning": "Do, bởi, từ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bk58dm67vr9sxfa",
+      "chinese": "由于",
+      "pinyin": "yóu yú",
+      "meaning": "Do, bởi vì",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfw8dm6h1je6hg1",
+      "chinese": "申请",
+      "pinyin": "shēn qǐng",
+      "meaning": "Nộp đơn, xin",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdm8dm6yxi9xfi0",
+      "chinese": "留",
+      "pinyin": "liú",
+      "meaning": "Lưu lại, ở lại",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdn8dm6275y7z8p",
+      "chinese": "留学",
+      "pinyin": "liú xué",
+      "meaning": "du học",
+      "exampleSentence": "她想去法国留学。 (Cô ấy muốn đi du học ở Pháp.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0beg8dm6htr809kh",
+      "chinese": "皮肤",
+      "pinyin": "pí fū",
+      "meaning": "Da",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjc8dm6paw7noq3",
+      "chinese": "盐",
+      "pinyin": "yán",
+      "meaning": "muối",
+      "exampleSentence": "请加一点盐。 Vui lòng thêm một chút muối.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0baj8dm6cki97k9y",
+      "chinese": "盒子",
+      "pinyin": "hé zi",
+      "meaning": "Hộp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be08dm6ldv1thi0",
+      "chinese": "目的",
+      "pinyin": "mù dì",
+      "meaning": "Mục đích",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bla8dm6ldesezob",
+      "chinese": "直接",
+      "pinyin": "zhí jiē",
+      "meaning": "Trực tiếp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bij8dm64v5d7oua",
+      "chinese": "相反",
+      "pinyin": "xiāng fǎn",
+      "meaning": "Ngược lại, trái ngược; ngược lại",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bg18dm6uf7yjqlp",
+      "chinese": "省",
+      "pinyin": "shěng",
+      "meaning": "Tỉnh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcg8dm63c6irtc1",
+      "chinese": "看法",
+      "pinyin": "kàn fǎ",
+      "meaning": "Quan điểm, cách nhìn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkz8dm6qltjbw3e",
+      "chinese": "真正",
+      "pinyin": "zhēn zhèng",
+      "meaning": "Thật sự",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl98dm6wsuey5lp",
+      "chinese": "知识",
+      "pinyin": "zhī shi",
+      "meaning": "Kiến thức",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjb8dm6k73ognyi",
+      "chinese": "研究生",
+      "pinyin": "yán jiū shēng",
+      "meaning": "Nghiên cứu sinh, thạc sĩ/sau đại học",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ben8dm6ze8fgkp5",
+      "chinese": "破",
+      "pinyin": "pò",
+      "meaning": "vỡ, hư, hư hỏng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgz8dm6hukcgesp",
+      "chinese": "硕士",
+      "pinyin": "shuò shì",
+      "meaning": "thạc sĩ",
+      "exampleSentence": "他获得了硕士学位。 Anh ấy nhận được bằng thạc sĩ.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjx8dm61qsn4g40",
+      "chinese": "硬",
+      "pinyin": "yìng",
+      "meaning": "Cứng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfd8dm60j4d0oky",
+      "chinese": "确实",
+      "pinyin": "què shí",
+      "meaning": "thật sự, quả thật",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd58dm61pd2nlal",
+      "chinese": "礼貌",
+      "pinyin": "lǐ mào",
+      "meaning": "Lịch sự; có lễ phép",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfv8dm6najdrrir",
+      "chinese": "社会",
+      "pinyin": "shè huì",
+      "meaning": "xã hội",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blt8dm6jhxbcjob",
+      "chinese": "祝贺",
+      "pinyin": "zhù hè",
+      "meaning": "chúc mừng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc08dm64phuc03e",
+      "chinese": "禁止",
+      "pinyin": "jìn zhǐ",
+      "meaning": "Cấm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bci8dm61sanr631",
+      "chinese": "科学",
+      "pinyin": "kē xué",
+      "meaning": "Khoa học",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm38dm6qndtlaij",
+      "chinese": "租",
+      "pinyin": "zū",
+      "meaning": "Thuê",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bax8dm6cdq72tcl",
+      "chinese": "积极",
+      "pinyin": "jī jí",
+      "meaning": "tích cực",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bay8dm69gogt2h1",
+      "chinese": "积累",
+      "pinyin": "jī lěi",
+      "meaning": "tích lũy",
+      "exampleSentence": "他积累了很多经验。 Anh ấy đã tích lũy nhiều kinh nghiệm.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfu8dm6ln0ddimy",
+      "chinese": "稍微",
+      "pinyin": "shāo wēi",
+      "meaning": "Hơi, một chút",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcb8dm6ks68f9ss",
+      "chinese": "究竟",
+      "pinyin": "jiū jìng",
+      "meaning": "Rốt cuộc, cuối cùng là",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf68dm662gb1yxx",
+      "chinese": "穷",
+      "pinyin": "qióng",
+      "meaning": "nghèo",
+      "exampleSentence": "他家很穷。 Nhà anh ấy rất nghèo.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bco8dm6b8rp5uj3",
+      "chinese": "空气",
+      "pinyin": "kōng qì",
+      "meaning": "Không khí",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bku8dm63e2es9iq",
+      "chinese": "窄",
+      "pinyin": "zhǎi",
+      "meaning": "hẹp",
+      "exampleSentence": "这条路很窄。 (Zhè tiáo lù hěn zhǎi.) Con đường này rất hẹp.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b788dm6764amnyy",
+      "chinese": "窗户",
+      "pinyin": "chuāng hu",
+      "meaning": "Cửa sổ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc88dm63mxhi0p4",
+      "chinese": "竞争",
+      "pinyin": "jìng zhēng",
+      "meaning": "Cạnh tranh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc98dm6vj5utb6t",
+      "chinese": "竟然",
+      "pinyin": "jìng rán",
+      "meaning": "Không ngờ, hóa ra",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0biq8dm66zpam992",
+      "chinese": "笑话",
+      "pinyin": "xiào hua",
+      "meaning": "Cười, trêu đùa\n\nchế nhạo, cười nhạo",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b688dm6di86b2o4",
+      "chinese": "笔记本",
+      "pinyin": "bǐ jì běn",
+      "meaning": "sổ tay / máy tính xách tay",
+      "exampleSentence": "我的笔记本不见了。 (Sổ tay của tôi bị mất rồi.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b918dm6lpadpywn",
+      "chinese": "符合",
+      "pinyin": "fú hé",
+      "meaning": "Phù hợp, đúng với",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b678dm6jvzaljum",
+      "chinese": "笨",
+      "pinyin": "bèn",
+      "meaning": "Ngốc, ngu ngốc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b818dm6ygyt5bdv",
+      "chinese": "等",
+      "pinyin": "děng",
+      "meaning": "đợi, chờ",
+      "exampleSentence": "请等一下。 qǐng děng yīxià. Xin đợi một chút.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7c8dm6v58pkgty",
+      "chinese": "答案",
+      "pinyin": "dá àn",
+      "meaning": "Câu trả lời, đáp án",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gh0bev8dm6hgzqhzg7",
+      "chinese": "签证",
+      "pinyin": "qiān zhèng",
+      "meaning": "thị thực, visa",
+      "exampleSentence": "我去大使馆办签证。 Tôi đi đại sứ quán làm visa.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh48dm668onswi3",
+      "chinese": "算",
+      "pinyin": "suàn",
+      "meaning": "tính toán",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9y8dm6fseqjk83",
+      "chinese": "管理",
+      "pinyin": "guǎn lǐ",
+      "meaning": "Quản lý",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bei8dm638r6y7ms",
+      "chinese": "篇",
+      "pinyin": "piān",
+      "meaning": "Bài (dùng cho bài viết, bài văn)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7b8dm6xqgwkuf7",
+      "chinese": "粗心",
+      "pinyin": "cū xīn",
+      "meaning": "cẩu thả, không cẩn thận",
+      "exampleSentence": "他太粗心，经常出错。 Anh ấy quá cẩu thả, thường xuyên mắc lỗi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc58dm6dqg7og6x",
+      "chinese": "精彩",
+      "pinyin": "jīng cǎi",
+      "meaning": "tuyệt vời, xuất sắc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc68dm6akdlae1u",
+      "chinese": "精神",
+      "pinyin": "jīng shén",
+      "meaning": "Tinh thần, trí óc",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bby8dm68z89uyl8",
+      "chinese": "紧张",
+      "pinyin": "jǐn zhāng",
+      "meaning": "Căng thẳng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkk8dm6az23d060",
+      "chinese": "约会",
+      "pinyin": "yuē huì",
+      "meaning": "hẹn hò, cuộc hẹn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm48dm61zahgh9q",
+      "chinese": "组成",
+      "pinyin": "zǔ chéng",
+      "meaning": "Cấu thành",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm58dm6i2uznp2h",
+      "chinese": "组织",
+      "pinyin": "zǔ zhī",
+      "meaning": "tổ chức; sắp xếp, tổ chức (thực hiện)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc38dm6lg8lb1gk",
+      "chinese": "经历",
+      "pinyin": "jīng lì",
+      "meaning": "Trải qua",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc28dm6b5wlrou9",
+      "chinese": "经济",
+      "pinyin": "jīng jì",
+      "meaning": "Kinh tế",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc48dm61impq9qs",
+      "chinese": "经验",
+      "pinyin": "jīng yàn",
+      "meaning": "Kinh nghiệm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbv8dm6b47loe4d",
+      "chinese": "结果",
+      "pinyin": "jiē guǒ",
+      "meaning": "kết quả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb98dm6p94ls0vw",
+      "chinese": "继续",
+      "pinyin": "jì xù",
+      "meaning": "Tiếp tục",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfb8dm6apng8yqq",
+      "chinese": "缺少",
+      "pinyin": "quē shǎo",
+      "meaning": "thiếu",
+      "exampleSentence": "这个项目缺少资金。 Dự án này thiếu vốn.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfa8dm6oh29a2ub",
+      "chinese": "缺点",
+      "pinyin": "quē diǎn",
+      "meaning": "khuyết điểm",
+      "exampleSentence": "每个人都有缺点。 Mọi người đều có khuyết điểm.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhy8dm67mcln9l4",
+      "chinese": "网球",
+      "pinyin": "wǎng qiú",
+      "meaning": "quần vợt",
+      "exampleSentence": "他喜欢打网球。 Anh ấy thích chơi quần vợt.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhz8dm6158bloos",
+      "chinese": "网站",
+      "pinyin": "wǎng zhàn",
+      "meaning": "trang web",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdu8dm6b1zhl2pe",
+      "chinese": "美丽",
+      "pinyin": "měi lì",
+      "meaning": "Xinh đẹp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bii8dm6btlfefd3",
+      "chinese": "羡慕",
+      "pinyin": "xiàn mù",
+      "meaning": "ngưỡng mộ",
+      "exampleSentence": "我很羡慕他的生活。 Tôi rất ngưỡng mộ cuộc sống của anh ấy.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfe8dm6tu3g4ic2",
+      "chinese": "群",
+      "pinyin": "qún",
+      "meaning": "nhóm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkc8dm6jbplz2sk",
+      "chinese": "羽毛球",
+      "pinyin": "yǔ máo qiú",
+      "meaning": "cầu lông",
+      "exampleSentence": "他们在打羽毛球。 Họ đang chơi cầu lông.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8l8dm6mbi9o3he",
+      "chinese": "翻译",
+      "pinyin": "fān yì",
+      "meaning": "phiên dịch, dịch",
+      "exampleSentence": "他是我的翻译。 Anh ấy là phiên dịch của tôi.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bd38dm6peekdetb",
+      "chinese": "老虎",
+      "pinyin": "lǎo hǔ",
+      "meaning": "con hổ",
+      "exampleSentence": "老虎是森林之王。 Hổ là chúa tể rừng xanh.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bch8dm69dvwtiuq",
+      "chinese": "考虑",
+      "pinyin": "kǎo lǜ",
+      "meaning": "Xem xét, suy nghĩ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8g8dm6oe7qbzb7",
+      "chinese": "而",
+      "pinyin": "ér",
+      "meaning": "mà, nhưng, nhi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be18dm641l7ugl7",
+      "chinese": "耐心",
+      "pinyin": "nài xīn",
+      "meaning": "Kiên nhẫn; sự kiên nhẫn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdh8dm6j34fyydl",
+      "chinese": "聊天",
+      "pinyin": "liáo tiān",
+      "meaning": "trò chuyện, tán gẫu",
+      "exampleSentence": "我们一起喝茶聊天吧。 (Chúng ta cùng uống trà và trò chuyện nhé.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blc8dm68higm0a3",
+      "chinese": "职业",
+      "pinyin": "zhí yè",
+      "meaning": "Nghề nghiệp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bde8dm6skol8vhm",
+      "chinese": "联系",
+      "pinyin": "lián xì",
+      "meaning": "liên hệ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b888dm6dtec08h0",
+      "chinese": "肚子",
+      "pinyin": "dù zi",
+      "meaning": "bụng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcn8dm6mn7j5zny",
+      "chinese": "肯定",
+      "pinyin": "kěn dìng",
+      "meaning": "Xác nhận; chắc chắn; chắc chắn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be68dm66eghovio",
+      "chinese": "能力",
+      "pinyin": "néng lì",
+      "meaning": "Năng lực",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkq8dm6x0oq6tvf",
+      "chinese": "脏",
+      "pinyin": "zàng",
+      "meaning": "bẩn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhv8dm6pmhxiehf",
+      "chinese": "脱",
+      "pinyin": "tuō",
+      "meaning": "Cởi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0beh8dm6p4mgowh0",
+      "chinese": "脾气",
+      "pinyin": "pí qi",
+      "meaning": "Tính tình",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bm18dm6i2bw54j4",
+      "chinese": "自然",
+      "pinyin": "zì rán",
+      "meaning": "Tự nhiên, thiên nhiên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blh8dm6vi03bq1u",
+      "chinese": "至少",
+      "pinyin": "zhì shǎo",
+      "meaning": "Ít nhất, tối thiểu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bad8dm6qzg5a0sb",
+      "chinese": "航班",
+      "pinyin": "háng bān",
+      "meaning": "Chuyến bay",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjq8dm6v44rzs1g",
+      "chinese": "艺术",
+      "pinyin": "yì shù",
+      "meaning": "Nghệ thuật",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbu8dm6ydkml9qd",
+      "chinese": "节约",
+      "pinyin": "jié yuē",
+      "meaning": "tiết kiệm",
+      "exampleSentence": "我们应该节约用水。 Chúng ta nên tiết kiệm nước.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcq8dm6jlqf6pzq",
+      "chinese": "苦",
+      "pinyin": "kǔ",
+      "meaning": "Đắng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8p8dm68ml1wltk",
+      "chinese": "范围",
+      "pinyin": "fàn wéi",
+      "meaning": "Phạm vi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0baw8dm6ovdjun2p",
+      "chinese": "获得",
+      "pinyin": "huò dé",
+      "meaning": "Nhận được, đạt được",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bky8dm6iloo26e6",
+      "chinese": "著名",
+      "pinyin": "zhù míng",
+      "meaning": "Nổi tiếng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj48dm6oabyvkno",
+      "chinese": "血",
+      "pinyin": "xuè",
+      "meaning": "huyết",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0biw8dm61y8meepi",
+      "chinese": "行",
+      "pinyin": "háng",
+      "meaning": "hành",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6e8dm6l2la287f",
+      "chinese": "表扬",
+      "pinyin": "biǎo yáng",
+      "meaning": "khen ngợi",
+      "exampleSentence": "老师表扬了他的表现。 Giáo viên khen ngợi thành tích của anh ấy.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6d8dm6nryfvpjq",
+      "chinese": "表格",
+      "pinyin": "biǎo gé",
+      "meaning": "bảng biểu, biểu mẫu",
+      "exampleSentence": "请填写这张表格。 Vui lòng điền vào mẫu này.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6c8dm6l2b908rp",
+      "chinese": "表达",
+      "pinyin": "biǎo dá",
+      "meaning": "Biểu đạt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhw8dm6ur7sgxac",
+      "chinese": "袜子",
+      "pinyin": "wà zi",
+      "meaning": "Vớ, tất",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bie8dm6yv8t8kb8",
+      "chinese": "西红柿",
+      "pinyin": "xī hóng shì",
+      "meaning": "cà chua",
+      "exampleSentence": "我喜欢吃西红柿。 Tôi thích ăn cà chua.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9x8dm67zlmlb20",
+      "chinese": "观众",
+      "pinyin": "guān zhòng",
+      "meaning": "Khán giả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba38dm6ed1qqa4v",
+      "chinese": "规定",
+      "pinyin": "guī dìng",
+      "meaning": "Quy định",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbw8dm6q71dj9m0",
+      "chinese": "解释",
+      "pinyin": "jiě shì",
+      "meaning": "Giải thích",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bc78dm6lo9zhpud",
+      "chinese": "警察",
+      "pinyin": "jǐng chá",
+      "meaning": "Cảnh sát",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb58dm6fvwxteb2",
+      "chinese": "计划",
+      "pinyin": "jì huà",
+      "meaning": "Kế hoạch",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bhh8dm6ob52jxlu",
+      "chinese": "讨厌",
+      "pinyin": "tǎo yàn",
+      "meaning": "Ghét, khó chịu; ghét",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bhg8dm65x6ndi10",
+      "chinese": "讨论",
+      "pinyin": "tǎo lùn",
+      "meaning": "Thảo luận",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb68dm6jzs5l3vq",
+      "chinese": "记者",
+      "pinyin": "jì zhě",
+      "meaning": "nhà báo, phóng viên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bj38dm64b7f907f",
+      "chinese": "许多",
+      "pinyin": "xǔ duō",
+      "meaning": "Nhiều",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8t8dm69js9zm1h",
+      "chinese": "访问",
+      "pinyin": "fǎng wèn",
+      "meaning": "Thăm; thăm hỏi; đến thăm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bl68dm60xnsdk2r",
+      "chinese": "证明",
+      "pinyin": "zhèng míng",
+      "meaning": "Chứng minh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b798dm6wb50hzo3",
+      "chinese": "词典",
+      "pinyin": "cí diǎn",
+      "meaning": "từ điển",
+      "exampleSentence": "我买了一本新词典。 (Tôi đã mua một quyển từ điển mới.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgf8dm6byenqvek",
+      "chinese": "试",
+      "pinyin": "shì",
+      "meaning": "thử",
+      "exampleSentence": "你可以试试这件衣服。 nǐ kěyǐ shìshi zhè jiàn yīfu. Bạn có thể thử cái áo này.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b708dm67dnoghme",
+      "chinese": "诚实",
+      "pinyin": "chéng shí",
+      "meaning": "Trung thực",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bil8dm6p3yxjxwy",
+      "chinese": "详细",
+      "pinyin": "xiáng xì",
+      "meaning": "Chi tiết, tỉ mỉ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkd8dm6a4myo473",
+      "chinese": "语法",
+      "pinyin": "yǔ fǎ",
+      "meaning": "ngữ pháp",
+      "exampleSentence": "学习语法很重要。 Học ngữ pháp rất quan trọng.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bke8dm60thrr4ts",
+      "chinese": "语言",
+      "pinyin": "yǔ yán",
+      "meaning": "ngôn ngữ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bib8dm6pp8xmco8",
+      "chinese": "误会",
+      "pinyin": "wù huì",
+      "meaning": "Hiểu lầm; sự hiểu lầm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgy8dm6vakb7i8y",
+      "chinese": "说明",
+      "pinyin": "shuō míng",
+      "meaning": "Giải thích",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf48dm686w2oew4",
+      "chinese": "请假",
+      "pinyin": "qǐng jià",
+      "meaning": "xin nghỉ phép",
+      "exampleSentence": "我生病了，想请假一天。 (Tôi bị bệnh, muốn xin nghỉ một ngày.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf58dm65eydck7u",
+      "chinese": "请客",
+      "pinyin": "qǐng kè",
+      "meaning": "Mời khách",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b838dm68ej96jke",
+      "chinese": "调查",
+      "pinyin": "diào chá",
+      "meaning": "Điều tra, khảo sát",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bhc8dm67xk9gzqk",
+      "chinese": "谈",
+      "pinyin": "Tán",
+      "meaning": "Nói, thảo luận, bàn luận",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b938dm66umygmuu",
+      "chinese": "负责",
+      "pinyin": "fù zé",
+      "meaning": "Chịu trách nhiệm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkr8dm6tes1s2wq",
+      "chinese": "责任",
+      "pinyin": "zé rèn",
+      "meaning": "Trách nhiệm, phụ trách",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blj8dm6jpwyrx3h",
+      "chinese": "质量",
+      "pinyin": "zhì liàng",
+      "meaning": "chất lượng",
+      "exampleSentence": "产品质量很好。 Chất lượng sản phẩm rất tốt.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9n8dm6pwzx9wx1",
+      "chinese": "购物",
+      "pinyin": "gòu wù",
+      "meaning": "Mua sắm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blw8dm6gvcwatuf",
+      "chinese": "赚",
+      "pinyin": "zhuàn",
+      "meaning": "Kiếm (tiền)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjw8dm67td58uhq",
+      "chinese": "赢",
+      "pinyin": "yíng",
+      "meaning": "thắng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bes8dm6lld4y403",
+      "chinese": "起来",
+      "pinyin": "qǐ lai",
+      "meaning": "dậy, đứng dậy",
+      "exampleSentence": "他站起来说话了。 tā zhàn qǐlai shuōhuà le. Anh ấy đứng lên nói chuyện.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ber8dm6yvseyxmn",
+      "chinese": "起飞",
+      "pinyin": "qǐ fēi",
+      "meaning": "cất cánh",
+      "exampleSentence": "飞机几点起飞？ (Máy bay cất cánh lúc mấy giờ?)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6v8dm6evzysz4t",
+      "chinese": "超过",
+      "pinyin": "chāo guò",
+      "meaning": "Vượt qua",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bhf8dm61h3h6br1",
+      "chinese": "趟",
+      "pinyin": "tāng",
+      "meaning": "Chuyến (đi)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bce8dm6lk4yzpwp",
+      "chinese": "距离",
+      "pinyin": "jù lí",
+      "meaning": "Khoảng cách; cách",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gk0bhe8dm6eexmua9o",
+      "chinese": "躺",
+      "pinyin": "tǎng",
+      "meaning": "Nằm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bfo8dm6xg848p3u",
+      "chinese": "软",
+      "pinyin": "ruǎn",
+      "meaning": "Mềm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf18dm6nq88m34g",
+      "chinese": "轻",
+      "pinyin": "qīng",
+      "meaning": "nhẹ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bf28dm6ludi7uc4",
+      "chinese": "轻松",
+      "pinyin": "qīng sōng",
+      "meaning": "Thư giãn, nhẹ nhàng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgq8dm6p9zx94kw",
+      "chinese": "输",
+      "pinyin": "shū",
+      "meaning": "thua",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bis8dm6qtupgsh8",
+      "chinese": "辛苦",
+      "pinyin": "xīn kǔ",
+      "meaning": "Vất vả, gian khổ; vất vả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bcx8dm60350ij9a",
+      "chinese": "辣",
+      "pinyin": "là",
+      "meaning": "cay",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba68dm63kjj06pk",
+      "chinese": "过",
+      "pinyin": "Guō",
+      "meaning": "từng, đã từng",
+      "exampleSentence": "我去过中国。 wǒ qù guò zhōngguó. Tôi đã từng đến Trung Quốc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba78dm6s24yv9fr",
+      "chinese": "过程",
+      "pinyin": "guò chéng",
+      "meaning": "Quá trình",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbz8dm6wt3xohpv",
+      "chinese": "进行",
+      "pinyin": "jìn xíng",
+      "meaning": "Tiến hành",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdd8dm6nir6de3w",
+      "chinese": "连",
+      "pinyin": "Lián",
+      "meaning": "Thậm chí, ngay cả",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgg8dm657md6h4r",
+      "chinese": "适合",
+      "pinyin": "shì hé",
+      "meaning": "Phù hợp, hợp với",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgh8dm66hxufvhi",
+      "chinese": "适应",
+      "pinyin": "shì yìng",
+      "meaning": "Thích nghi, thích ứng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blq8dm6d14yw8ec",
+      "chinese": "逐渐",
+      "pinyin": "zhú jiàn",
+      "meaning": "dần dần, từ từ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhr8dm6lwv4uzvv",
+      "chinese": "通知",
+      "pinyin": "tōng zhī",
+      "meaning": "báo tin, thông báo",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bhq8dm64hs94uy5",
+      "chinese": "通过",
+      "pinyin": "tōng guò",
+      "meaning": "Thông qua",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0ba28dm6sqrikkqq",
+      "chinese": "逛",
+      "pinyin": "guàng",
+      "meaning": "đi dạo, tham quan",
+      "exampleSentence": "我们去商场逛逛吧。 Chúng ta đi dạo trung tâm thương mại nhé.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh18dm688pgk63c",
+      "chinese": "速度",
+      "pinyin": "sù dù",
+      "meaning": "Tốc độ, nhịp độ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6a8dm6tnfjbynp",
+      "chinese": "遍",
+      "pinyin": "biàn",
+      "meaning": "Lần",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b7x8dm6d6qzifgh",
+      "chinese": "道歉",
+      "pinyin": "dào qiàn",
+      "meaning": "Xin lỗi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bji8dm6odvs8tzp",
+      "chinese": "邀请",
+      "pinyin": "yāo qǐng",
+      "meaning": "Mời",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6n8dm66pinevw7",
+      "chinese": "部分",
+      "pinyin": "bù fen",
+      "meaning": "Phần, bộ phận",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh38dm6bemmcxz3",
+      "chinese": "酸",
+      "pinyin": "suān",
+      "meaning": "chua",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bix8dm6o0ffefmy",
+      "chinese": "醒",
+      "pinyin": "xǐng",
+      "meaning": "tỉnh",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bln8dm602rfutse",
+      "chinese": "重新",
+      "pinyin": "chóng xīn",
+      "meaning": "Làm lại từ đầu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bll8dm6qpttz9fs",
+      "chinese": "重点",
+      "pinyin": "chóng diǎn",
+      "meaning": "Trọng điểm",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0blm8dm60pnr646x",
+      "chinese": "重视",
+      "pinyin": "zhòng shì",
+      "meaning": "coi trọng",
+      "exampleSentence": "公司很重视人才。 Công ty rất coi trọng nhân tài.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjj8dm6goq5h8bh",
+      "chinese": "钥匙",
+      "pinyin": "yào shi",
+      "meaning": "Chìa khóa",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bca8dm672va65du",
+      "chinese": "镜子",
+      "pinyin": "jìng zi",
+      "meaning": "Gương",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkv8dm6ru3wvt5d",
+      "chinese": "长城",
+      "pinyin": "Cháng chéng",
+      "meaning": "Vạn Lý Trường Thành",
+      "exampleSentence": "长城是中国的著名景点。 Vạn Lý Trường Thành là điểm du lịch nổi tiếng của Trung Quốc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkw8dm6raxmldka",
+      "chinese": "长江",
+      "pinyin": "Cháng Jiāng",
+      "meaning": "sông Trường Giang",
+      "exampleSentence": "长江是中国最长的河流。 Sông Trường Giang là con sông dài nhất Trung Quốc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkl8dm6ipvwk8lm",
+      "chinese": "阅读",
+      "pinyin": "yuè dú",
+      "meaning": "đọc",
+      "exampleSentence": "我喜欢阅读小说。 Tôi thích đọc tiểu thuyết.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjf8dm6d3gipadf",
+      "chinese": "阳光",
+      "pinyin": "yáng guāng",
+      "meaning": "Ánh nắng, ánh mặt trời",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbl8dm6g3ey2ff6",
+      "chinese": "降低",
+      "pinyin": "jiàng dī",
+      "meaning": "giảm bớt, hạ thấp",
+      "exampleSentence": "公司降低了价格。 Công ty đã giảm giá.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bih8dm6nz4byk00",
+      "chinese": "限制",
+      "pinyin": "xiàn zhì",
+      "meaning": "hạn chế; giới hạn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bee8dm6gkekahhj",
+      "chinese": "陪",
+      "pinyin": "péi",
+      "meaning": "đi cùng, bầu bạn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh58dm6esw4714k",
+      "chinese": "随便",
+      "pinyin": "suí biàn",
+      "meaning": "Tùy tiện, tùy ý",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gj0bh68dm673x21iur",
+      "chinese": "随着",
+      "pinyin": "suí zhe",
+      "meaning": "Theo, cùng với",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be38dm68v1cimo0",
+      "chinese": "难受",
+      "pinyin": "nán shòu",
+      "meaning": "Khó chịu",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0be28dm6wlg16jpq",
+      "chinese": "难道",
+      "pinyin": "nán dào",
+      "meaning": "Lẽ nào, chẳng lẽ",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bb48dm6m7t9kqkh",
+      "chinese": "集合",
+      "pinyin": "jí hé",
+      "meaning": "tập hợp; tụ tập",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bjm8dm6o4eiulz3",
+      "chinese": "页",
+      "pinyin": "xié",
+      "meaning": "Trang (sách, giấy)",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgv8dm62k4knsxk",
+      "chinese": "顺便",
+      "pinyin": "shùn biàn",
+      "meaning": "Nhân tiện, tiện thể",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgw8dm687eqs1ba",
+      "chinese": "顺利",
+      "pinyin": "shùn lì",
+      "meaning": "Thuận lợi",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgx8dm6x10o54qr",
+      "chinese": "顺序",
+      "pinyin": "shùn xù",
+      "meaning": "thứ tự, trình tự",
+      "exampleSentence": "请按顺序排队。 Xin hãy xếp hàng theo thứ tự.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9u8dm6wfas7dff",
+      "chinese": "顾客",
+      "pinyin": "gù kè",
+      "meaning": "Khách hàng",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8d8dm6qrgdxte2",
+      "chinese": "顿",
+      "pinyin": "dùn",
+      "meaning": "Bữa; phần",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bkf8dm6jws0wv9i",
+      "chinese": "预习",
+      "pinyin": "yù xí",
+      "meaning": "chuẩn bị bài",
+      "exampleSentence": "我每天预习第二天的课。 Tôi mỗi ngày chuẩn bị bài cho ngày hôm sau.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b8z8dm6og2hvlbp",
+      "chinese": "风景",
+      "pinyin": "fēng jǐng",
+      "meaning": "Phong cảnh, cảnh quan",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgb8dm6avf4ehnt",
+      "chinese": "食品",
+      "pinyin": "shí pǐn",
+      "meaning": "Thực phẩm, thức ăn",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bju8dm66vcokkl5",
+      "chinese": "饮料",
+      "pinyin": "yǐn liào",
+      "meaning": "đồ uống",
+      "exampleSentence": "夏天我喜欢喝冷饮料。 (Mùa hè tôi thích uống đồ uống lạnh.)",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbq8dm6taksag97",
+      "chinese": "饺子",
+      "pinyin": "jiǎo zi",
+      "meaning": "há cảo",
+      "exampleSentence": "我喜欢吃饺子。 Tôi thích ăn há cảo.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gf0b6f8dm63h0wljmw",
+      "chinese": "饼干",
+      "pinyin": "bǐng gān",
+      "meaning": "Bánh quy, bánh bích quy",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgm8dm6h8vxe403",
+      "chinese": "首先",
+      "pinyin": "shǒu xiān",
+      "meaning": "Đầu tiên, trước tiên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gi0bgl8dm69lam4t7e",
+      "chinese": "首都",
+      "pinyin": "shǒu dū",
+      "meaning": "thủ đô",
+      "exampleSentence": "北京是中国的首都。 Bắc Kinh là thủ đô của Trung Quốc.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gl0bik8dm6n33khnfp",
+      "chinese": "香",
+      "pinyin": "xiāng",
+      "meaning": "hương",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdr8dm6kjjf0vfh",
+      "chinese": "马虎",
+      "pinyin": "mǎ hu",
+      "meaning": "qua loa, sơ sài",
+      "exampleSentence": "他做事很马虎。 Anh ấy làm việc rất qua loa.",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bbp8dm6aqgpfksw",
+      "chinese": "骄傲",
+      "pinyin": "jiāo ào",
+      "meaning": "Tự hào; kiêu ngạo",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bej8dm6teu7ci1w",
+      "chinese": "骗",
+      "pinyin": "piàn",
+      "meaning": "Lừa, lừa gạt",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9g8dm655n4ocip",
+      "chinese": "高级",
+      "pinyin": "gāo jí",
+      "meaning": "Cao cấp",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0bdq8dm6y9ngy0m4",
+      "chinese": "麻烦",
+      "pinyin": "má fan",
+      "meaning": "Làm phiền\n\nphiền phức",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9r8dm6n4028d74",
+      "chinese": "鼓励",
+      "pinyin": "gǔ lì",
+      "meaning": "khuyến khích, động viên",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    },
+    {
+      "id": "cmqvh89gg0b9s8dm6soo66on8",
+      "chinese": "鼓掌",
+      "pinyin": "gǔ zhǎng",
+      "meaning": "Vỗ tay",
+      "exampleSentence": "",
+      "notes": "HSK 2.0 - Cấp 4"
+    }
+  ]
+}

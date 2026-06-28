@@ -1,0 +1,4336 @@
+{
+  "name": "HSK 3.0 - Cấp 1",
+  "group": "HSK_3_0",
+  "hskLevel": 1,
+  "cardCount": 541,
+  "cards": [
+    {
+      "id": "cmqvh88ec00bs8dm6v8t6ebor",
+      "chinese": "一",
+      "pinyin": "/yī/",
+      "meaning": "một",
+      "exampleSentence": "我有一个妹妹。 (Tôi có một em gái.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ev8dm67k3f5h8e",
+      "chinese": "一下",
+      "pinyin": "yí xià",
+      "meaning": "một chút, một lát",
+      "exampleSentence": "让我看一下。 (Để tôi xem một chút.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bz8dm6i3h32jky",
+      "chinese": "一下儿",
+      "pinyin": "/yíxiàr/",
+      "meaning": "Một chút, một lát",
+      "exampleSentence": "你等我一下儿。 (Đợi tôi một chút.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c48dm6acjyefdn",
+      "chinese": "一些",
+      "pinyin": "/yìxiē/",
+      "meaning": "một vài, một số",
+      "exampleSentence": "我买了一些书。 (Tôi đã mua một vài cuốn sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bx8dm6i6n5z4gk",
+      "chinese": "一会儿",
+      "pinyin": "/yíhuìr/",
+      "meaning": "một lát",
+      "exampleSentence": "请等我一会儿。 (Xin hãy đợi tôi một lát.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bw8dm6u32e0h5g",
+      "chinese": "一半",
+      "pinyin": "/yíbàn/",
+      "meaning": "một nửa",
+      "exampleSentence": "我吃了一半。 (Tôi đã ăn một nửa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00by8dm6m387h1w5",
+      "chinese": "一块儿",
+      "pinyin": "/yíkuàir/",
+      "meaning": "cùng nhau, cùng",
+      "exampleSentence": "我们一块儿去商店吧。 (Chúng ta cùng nhau đi cửa hàng nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c08dm6jurrkkxt",
+      "chinese": "一样",
+      "pinyin": "/yíyàng/",
+      "meaning": "giống nhau",
+      "exampleSentence": "我的想法和你一样。 (Ý kiến của tôi giống bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c28dm6yl6v0cye",
+      "chinese": "一点儿",
+      "pinyin": "/yìdiǎnr/",
+      "meaning": "một chút, một ít",
+      "exampleSentence": "我要一点儿水。 (Tôi muốn một ít nước.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c38dm6wksoczzp",
+      "chinese": "一起",
+      "pinyin": "/yìqǐ/",
+      "meaning": "cùng nhau",
+      "exampleSentence": "我们一起吃饭吧。 (Chúng ta cùng nhau ăn cơm nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c18dm6jf83fu61",
+      "chinese": "一边",
+      "pinyin": "/yìbiān/",
+      "meaning": "vừa...vừa, đồng thời",
+      "exampleSentence": "她一边唱歌一边跳舞。 (Cô ấy vừa hát vừa nhảy múa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007v8dm6xvgk4kqw",
+      "chinese": "七",
+      "pinyin": "/qī/",
+      "meaning": "bảy",
+      "exampleSentence": "我有七本书。 (Tôi có bảy quyển sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008k8dm6671fjbzw",
+      "chinese": "三",
+      "pinyin": "/sān/",
+      "meaning": "Ba",
+      "exampleSentence": "我有三个苹果。 (Tôi có ba quả táo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008o8dm6f0xxxbxs",
+      "chinese": "上",
+      "pinyin": "/shàng/",
+      "meaning": "Trên, lên",
+      "exampleSentence": "书在桌子上。 (Sách ở trên bàn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008v8dm658jwt4wu",
+      "chinese": "上午",
+      "pinyin": "/shàngwǔ/",
+      "meaning": "Buổi sáng",
+      "exampleSentence": "我上午有课。 (Tôi có tiết học vào buổi sáng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008w8dm6zemr73dk",
+      "chinese": "上学",
+      "pinyin": "/shàng xué/",
+      "meaning": "Đi học",
+      "exampleSentence": "孩子几点上学？ (Mấy giờ con đi học?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008s8dm605iqu1en",
+      "chinese": "上次",
+      "pinyin": "/shàng cì/",
+      "meaning": "Lần trước",
+      "exampleSentence": "上次我们去上海了。 (Lần trước chúng tôi đã đi Thượng Hải.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008p8dm6qqlsmvir",
+      "chinese": "上班",
+      "pinyin": "/shàngbān/",
+      "meaning": "Đi làm",
+      "exampleSentence": "我每天八点上班。 (Tôi đi làm lúc tám giờ mỗi ngày.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008u8dm6dnmt7o5t",
+      "chinese": "上网",
+      "pinyin": "/shàng wǎng/",
+      "meaning": "lên mạng, truy cập",
+      "exampleSentence": "他正在上网呢。 (Anh ấy đang lên mạng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008t8dm6to66xycu",
+      "chinese": "上课",
+      "pinyin": "/shàng kè/",
+      "meaning": "Lên lớp, học",
+      "exampleSentence": "我们九点上课。 (Chúng tôi bắt đầu học lúc chín giờ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008r8dm6h5s80uvg",
+      "chinese": "上车",
+      "pinyin": "/shàng chē/",
+      "meaning": "Lên xe",
+      "exampleSentence": "我们快上车吧。 (Chúng ta mau lên xe đi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008q8dm69sfqqfff",
+      "chinese": "上边",
+      "pinyin": "/shàngbiān/",
+      "meaning": "Phía trên",
+      "exampleSentence": "笔在书的上边。 (Cây bút ở phía trên quyển sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00aq8dm6nuvsj4ce",
+      "chinese": "下",
+      "pinyin": "/xià/",
+      "meaning": "dưới, xuống, lần",
+      "exampleSentence": "下次我们一起去吧。 (Lần sau chúng ta cùng đi nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00aw8dm6jrieqtx9",
+      "chinese": "下午",
+      "pinyin": "/xiàwǔ/",
+      "meaning": "buổi chiều",
+      "exampleSentence": "我下午去商店。 (Buổi chiều tôi đi cửa hàng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00au8dm6izflx5gp",
+      "chinese": "下次",
+      "pinyin": "/xià cì/",
+      "meaning": "Lần sau",
+      "exampleSentence": "下次我们一起去看电影吧。 (Lần sau chúng ta cùng đi xem phim nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ar8dm6zk6ri64b",
+      "chinese": "下班",
+      "pinyin": "/xiàbān/",
+      "meaning": "tan làm",
+      "exampleSentence": "我六点下班。 (Tôi tan làm lúc sáu giờ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00av8dm6wki6ar5r",
+      "chinese": "下课",
+      "pinyin": "/xiàkè/",
+      "meaning": "tan học",
+      "exampleSentence": "我们几点下课？ (Mấy giờ chúng ta tan học?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00at8dm67f0i2z97",
+      "chinese": "下车",
+      "pinyin": "/xià chē/",
+      "meaning": "Xuống xe",
+      "exampleSentence": "我要在这一站下车。 (Tôi muốn xuống xe ở trạm này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00as8dm6oanigy6a",
+      "chinese": "下边",
+      "pinyin": "/xiàbian/",
+      "meaning": "Bên dưới",
+      "exampleSentence": "桌子下边有一只猫。 (Dưới bàn có một con mèo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ax8dm6z58hz8vl",
+      "chinese": "下雨",
+      "pinyin": "/xià yǔ/",
+      "meaning": "mưa",
+      "exampleSentence": "今天下雨了。 (Hôm nay trời mưa rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000y8dm6qgo6sdh2",
+      "chinese": "不",
+      "pinyin": "/bù/",
+      "meaning": "không",
+      "exampleSentence": "我不要这个。 (Tôi không muốn cái này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000u8dm6c35g7eb0",
+      "chinese": "不大",
+      "pinyin": "/bù dà/",
+      "meaning": "Không to; không lớn",
+      "exampleSentence": "这个房间不大。 (Căn phòng này không lớn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000w8dm6yoqyxyrg",
+      "chinese": "不客气",
+      "pinyin": "/búkèqi/",
+      "meaning": "đừng khách sáo",
+      "exampleSentence": "没关系，不客气。 (Không sao đâu, đừng khách sáo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000v8dm6ov4f426v",
+      "chinese": "不对",
+      "pinyin": "/bùduì/",
+      "meaning": "Không đúng",
+      "exampleSentence": "你的答案不对。 (Đáp án của bạn không đúng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000x8dm6mndpxv0p",
+      "chinese": "不用",
+      "pinyin": "/búyòng/",
+      "meaning": "Không cần",
+      "exampleSentence": "你不用担心，我会帮你。 (Bạn không cần lo lắng, tôi sẽ giúp bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dw8dm6wl9h00dh",
+      "chinese": "不要",
+      "pinyin": "bú yào",
+      "meaning": "đừng, không muốn",
+      "exampleSentence": "我不要咖啡。 (Tôi không muốn cà phê.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002b8dm645pcbwcd",
+      "chinese": "东",
+      "pinyin": "/dōng/",
+      "meaning": "Đông",
+      "exampleSentence": "太阳从东边升起来。 (Mặt trời mọc từ phía đông.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002d8dm64oqgu4ni",
+      "chinese": "东西",
+      "pinyin": "/dōngxi/",
+      "meaning": "đồ vật, thứ",
+      "exampleSentence": "我想买东西。 (Tôi muốn mua đồ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002c8dm6i824l334",
+      "chinese": "东边",
+      "pinyin": "/dōngbian/",
+      "meaning": "Phía đông, hướng đông",
+      "exampleSentence": "",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005x8dm6leav9d72",
+      "chinese": "两",
+      "pinyin": "/liǎng/",
+      "meaning": "hai, đôi",
+      "exampleSentence": "我有两本书。 (Tôi có hai quyển sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9003b8dm6hausu5ik",
+      "chinese": "个",
+      "pinyin": "/gè/",
+      "meaning": "cái, chiếc",
+      "exampleSentence": "我有一个哥哥。 (Tôi có một người anh trai.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d58dm6293wm4d1",
+      "chinese": "中",
+      "pinyin": "/zhōng/",
+      "meaning": "giữa, trung tâm",
+      "exampleSentence": "我想去中国学习。 (Tôi muốn đi Trung Quốc học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d98dm67fy2bcyi",
+      "chinese": "中午",
+      "pinyin": "/zhōngwǔ/",
+      "meaning": "buổi trưa",
+      "exampleSentence": "我们中午吃饭。 (Chúng tôi ăn cơm vào buổi trưa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d68dm6r9ynztus",
+      "chinese": "中国",
+      "pinyin": "/Zhōngguó/",
+      "meaning": "Trung Quốc",
+      "exampleSentence": "我喜欢中国。 (Tôi thích Trung Quốc.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00da8dm6lmpg5115",
+      "chinese": "中学",
+      "pinyin": "/zhōngxué/",
+      "meaning": "trường cấp 2/3",
+      "exampleSentence": "我的孩子上中学。 (Con tôi học cấp hai (trung học).)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00db8dm6sj7897zn",
+      "chinese": "中学生",
+      "pinyin": "/zhōngxuéshēng/",
+      "meaning": "học sinh cấp 2/3",
+      "exampleSentence": "他是一个中学生。 (Anh ấy là một học sinh cấp hai (trung học).)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d88dm6hbjmiz4y",
+      "chinese": "中文",
+      "pinyin": "/Zhōngwén/",
+      "meaning": "tiếng Trung",
+      "exampleSentence": "我正在学中文。 (Tôi đang học tiếng Trung.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d78dm6h55w5dtp",
+      "chinese": "中间",
+      "pinyin": "/zhōngjiān/",
+      "meaning": "ở giữa, giữa",
+      "exampleSentence": "我坐在他们中间。 (Tôi ngồi giữa họ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00538dm6kybudpzz",
+      "chinese": "九",
+      "pinyin": "/jiǔ/",
+      "meaning": "chín",
+      "exampleSentence": "我有九本书。 (Tôi có chín quyển sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bq8dm69m3u67a6",
+      "chinese": "也",
+      "pinyin": "/yě/",
+      "meaning": "cũng",
+      "exampleSentence": "我也很开心。 (Tôi cũng rất vui.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009e8dm62x2zwk9h",
+      "chinese": "书",
+      "pinyin": "/shū/",
+      "meaning": "sách",
+      "exampleSentence": "这是一本书。 (Đây là một cuốn sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009f8dm66ttj8eng",
+      "chinese": "书包",
+      "pinyin": "/shūbāo/",
+      "meaning": "cặp sách, ba lô",
+      "exampleSentence": "我的书包很重。 (Cặp sách của tôi rất nặng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009g8dm6ycq0xfuk",
+      "chinese": "书店",
+      "pinyin": "/shūdiàn/",
+      "meaning": "hiệu sách",
+      "exampleSentence": "我去书店买书。 (Tôi đi hiệu sách mua sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006a8dm6ag74i1pt",
+      "chinese": "买",
+      "pinyin": "/mǎi/",
+      "meaning": "mua",
+      "exampleSentence": "我想买一个苹果。 (Tôi muốn mua một quả táo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005s8dm68fpof9zb",
+      "chinese": "了",
+      "pinyin": "/le/",
+      "meaning": "rồi (trợ từ)",
+      "exampleSentence": "我很高兴了。 (Tôi rất vui rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00988dm6acpecmle",
+      "chinese": "事",
+      "pinyin": "/shì/",
+      "meaning": "việc, chuyện",
+      "exampleSentence": "有什么事吗？ (Có chuyện gì không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002p8dm60f5wpmrv",
+      "chinese": "二",
+      "pinyin": "/èr/",
+      "meaning": "hai",
+      "exampleSentence": "二加二等于四。 (Hai cộng hai bằng bốn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00aj8dm6q78q6xsv",
+      "chinese": "五",
+      "pinyin": "/wǔ/",
+      "meaning": "năm",
+      "exampleSentence": "我有五本书。 (Tôi có năm quyển sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00et8dm65r1krhxb",
+      "chinese": "些",
+      "pinyin": "xiē",
+      "meaning": "vài, một ít",
+      "exampleSentence": "我买了一些水果。 (Tôi đã mua một ít trái cây.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008e8dm6yxwsqry1",
+      "chinese": "人",
+      "pinyin": "/rén/",
+      "meaning": "Người",
+      "exampleSentence": "这里很多人。 (Ở đây có rất nhiều người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00918dm6brsl80ug",
+      "chinese": "什么",
+      "pinyin": "/shénme/",
+      "meaning": "gì, cái gì",
+      "exampleSentence": "你要买什么？ (Bạn muốn mua gì?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004z8dm6zb3zsris",
+      "chinese": "今天",
+      "pinyin": "/jīntiān/",
+      "meaning": "hôm nay",
+      "exampleSentence": "我今天很忙。 (Hôm nay tôi rất bận.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004y8dm6kqyq0fdd",
+      "chinese": "今年",
+      "pinyin": "/jīnnián/",
+      "meaning": "năm nay",
+      "exampleSentence": "我今年十八岁。 (Năm nay tôi mười tám tuổi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004x8dm6vuh6zm7s",
+      "chinese": "介绍",
+      "pinyin": "/jièshào/",
+      "meaning": "giới thiệu",
+      "exampleSentence": "我来介绍一下。 (Để tôi giới thiệu một chút.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001i8dm62ykmi00b",
+      "chinese": "从",
+      "pinyin": "/cóng/",
+      "meaning": "từ, theo",
+      "exampleSentence": "我从北京来。 (Tôi đến từ Bắc Kinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009r8dm6fv2rgubz",
+      "chinese": "他",
+      "pinyin": "/tā/",
+      "meaning": "anh ấy, ông ấy",
+      "exampleSentence": "他是我的老师。 (Anh ấy là giáo viên của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009s8dm60b4ri177",
+      "chinese": "他们",
+      "pinyin": "/tāmen/",
+      "meaning": "họ (nam)",
+      "exampleSentence": "他们是学生。 (Họ là học sinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006n8dm6zo772rgd",
+      "chinese": "们（朋友们）",
+      "pinyin": "/men (péngyǒumen)/",
+      "meaning": "Các, những",
+      "exampleSentence": "我们是学生。 (Chúng tôi là học sinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e88dm601kpy93g",
+      "chinese": "件",
+      "pinyin": "jiàn",
+      "meaning": "cái, chiếc",
+      "exampleSentence": "我买了一件衣服。 (Tôi đã mua một bộ quần áo.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bi8dm6k1jklsqa",
+      "chinese": "休息",
+      "pinyin": "/xiūxi/",
+      "meaning": "nghỉ ngơi",
+      "exampleSentence": "你好好休息一下。 (Bạn hãy nghỉ ngơi thật tốt nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004e8dm6o1eol5oi",
+      "chinese": "会",
+      "pinyin": "/huì/",
+      "meaning": "biết, sẽ, họp",
+      "exampleSentence": "我会说汉语。 (Tôi có thể nói tiếng Hán.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00de8dm63ietggks",
+      "chinese": "住",
+      "pinyin": "/zhù/",
+      "meaning": "sống, ở",
+      "exampleSentence": "我住在北京。 (Tôi sống ở Bắc Kinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007g8dm6kpg6mxmb",
+      "chinese": "你",
+      "pinyin": "/nǐ/",
+      "meaning": "bạn, anh",
+      "exampleSentence": "你是学生吗？ (Bạn là học sinh phải không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007h8dm61iyghsy6",
+      "chinese": "你们",
+      "pinyin": "/nǐmen/",
+      "meaning": "các bạn",
+      "exampleSentence": "你们好吗？ (Các bạn có khỏe không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ei8dm6wxy6bju7",
+      "chinese": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "xin chào",
+      "exampleSentence": "你好，老师！ (Chào thầy/cô giáo!)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00el8dm67vi9qjrf",
+      "chinese": "便宜",
+      "pinyin": "piányi",
+      "meaning": "rẻ",
+      "exampleSentence": "这个很便宜。 (Cái này rất rẻ.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dt8dm6mzl6i2lw",
+      "chinese": "做",
+      "pinyin": "/zuò/",
+      "meaning": "làm, chế tạo",
+      "exampleSentence": "你在做什么？ (Bạn đang làm gì vậy?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00f18dm6s6f586ge",
+      "chinese": "做饭",
+      "pinyin": "zuò fàn",
+      "meaning": "nấu cơm, nấu ăn",
+      "exampleSentence": "我喜欢做饭。 (Tôi thích nấu ăn.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002o8dm67ggoyn9a",
+      "chinese": "儿子",
+      "pinyin": "/érzi/",
+      "meaning": "con trai",
+      "exampleSentence": "我有一个儿子。 (Tôi có một người con trai.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cf8dm619re84ds",
+      "chinese": "元",
+      "pinyin": "/yuán/",
+      "meaning": "tệ, đồng",
+      "exampleSentence": "这本书二十元。 (Cuốn sách này hai mươi tệ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ay8dm63fdcjin7",
+      "chinese": "先",
+      "pinyin": "/xiān/",
+      "meaning": "Trước, đầu tiên",
+      "exampleSentence": "我们先吃饭，然后去看电影。 (Chúng ta ăn cơm trước, sau đó đi xem phim.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00az8dm6sxgrdsk0",
+      "chinese": "先生",
+      "pinyin": "/xiānsheng/",
+      "meaning": "ông, ngài",
+      "exampleSentence": "李先生在家吗？ (Ông Lý có ở nhà không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800038dm65nq2c13d",
+      "chinese": "八",
+      "pinyin": "/ bā/",
+      "meaning": "tám",
+      "exampleSentence": "今天有八个人。 (Hôm nay có tám người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e58dm6f063x8qf",
+      "chinese": "公司",
+      "pinyin": "gōng sī",
+      "meaning": "công ty",
+      "exampleSentence": "我在公司上班。 (Tôi làm việc ở công ty.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005z8dm6l1op9ybn",
+      "chinese": "六",
+      "pinyin": "/liù/",
+      "meaning": "sáu",
+      "exampleSentence": "我有六个苹果。 (Tôi có sáu quả táo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003g8dm69q8jx5u7",
+      "chinese": "关",
+      "pinyin": "/guān/",
+      "meaning": "Đóng, cửa ải",
+      "exampleSentence": "请你把门关上。 (Xin bạn đóng cửa lại.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003h8dm6urkrarp6",
+      "chinese": "关上",
+      "pinyin": "/guān shàng/",
+      "meaning": "Đóng; đóng vào; đóng lại",
+      "exampleSentence": "请关上门，谢谢你！ (Hãy đóng cửa lại, cảm ơn bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ci8dm6qx31srif",
+      "chinese": "再",
+      "pinyin": "/zài/",
+      "meaning": "lại, nữa",
+      "exampleSentence": "请你再说一遍。 (Xin bạn nói lại một lần nữa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cj8dm6ix1c8pgj",
+      "chinese": "再见",
+      "pinyin": "/zàijiàn/",
+      "meaning": "tạm biệt",
+      "exampleSentence": "老师，再见！ (Chào thầy/cô, tạm biệt!)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ba8dm6fmc3ury5",
+      "chinese": "写",
+      "pinyin": "/xiě/",
+      "meaning": "viết",
+      "exampleSentence": "你会写汉字吗？ (Bạn có biết viết chữ Hán không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005u8dm6iq8kgxy9",
+      "chinese": "冷",
+      "pinyin": "/lěng/",
+      "meaning": "lạnh",
+      "exampleSentence": "今天很冷。 (Hôm nay rất lạnh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00df8dm6mhu9l6ni",
+      "chinese": "准备",
+      "pinyin": "/zhǔnbèi/",
+      "meaning": "chuẩn bị",
+      "exampleSentence": "我准备回家了。 (Tôi chuẩn bị về nhà rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004j8dm6woo3u5ka",
+      "chinese": "几",
+      "pinyin": "/jǐ/",
+      "meaning": "mấy, vài",
+      "exampleSentence": "你有几本书？ (Bạn có mấy quyển sách?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001c8dm6rqceffa0",
+      "chinese": "出",
+      "pinyin": "/chū/",
+      "meaning": "ra, xuất",
+      "exampleSentence": "外面出太阳了。 (Ngoài trời nắng rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001e8dm65lg3g8aa",
+      "chinese": "出去",
+      "pinyin": "/chūqù/",
+      "meaning": "đi ra",
+      "exampleSentence": "我们出去玩吧。 (Chúng ta ra ngoài chơi đi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001d8dm6aigpzjl7",
+      "chinese": "出来",
+      "pinyin": "/chūlái/",
+      "meaning": "ra, xuất hiện",
+      "exampleSentence": "他从房间里出来了。 (Anh ấy đã ra khỏi phòng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dy8dm6bh27qabn",
+      "chinese": "出租车",
+      "pinyin": "chū zū chē",
+      "meaning": "taxi, xe taxi",
+      "exampleSentence": "我们坐出租车去。 (Chúng ta đi bằng taxi.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900308dm692f6g5yd",
+      "chinese": "分",
+      "pinyin": "/fēn/",
+      "meaning": "phút, điểm",
+      "exampleSentence": "现在是八点十分。 (Bây giờ là tám giờ mười phút.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e38dm6c1ww70h3",
+      "chinese": "分钟",
+      "pinyin": "fēn zhōng",
+      "meaning": "phút",
+      "exampleSentence": "请等我五分钟。 (Xin hãy đợi tôi năm phút.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000p8dm6lurm2l14",
+      "chinese": "别",
+      "pinyin": "/bié/",
+      "meaning": "đừng, khác",
+      "exampleSentence": "别担心，没关系。 (Đừng lo lắng, không sao đâu.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000r8dm6sttfjf6m",
+      "chinese": "别人",
+      "pinyin": "/biérén/",
+      "meaning": "Người khác",
+      "exampleSentence": "别把这件事告诉别人。 (Đừng kể chuyện này cho người khác.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000q8dm6k34ek9et",
+      "chinese": "别的",
+      "pinyin": "/bié de/",
+      "meaning": "Khác, cái khác",
+      "exampleSentence": "我没有别的选择了。 (Tôi không có lựa chọn nào khác.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001s8dm6i2fc5upp",
+      "chinese": "到",
+      "pinyin": "/dào/",
+      "meaning": "đến, tới",
+      "exampleSentence": "我们十点到。 (Chúng tôi đến lúc mười giờ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00808dm6ju443vlj",
+      "chinese": "前",
+      "pinyin": "/qián/",
+      "meaning": "trước, phía trước",
+      "exampleSentence": "请往前走。 (Xin hãy đi thẳng về phía trước.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00828dm6y31xektd",
+      "chinese": "前天",
+      "pinyin": "/qiántiān/",
+      "meaning": "Hôm kia",
+      "exampleSentence": "前天晚上我睡得很好。 (Tối hôm kia tôi ngủ rất ngon.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00818dm6q0tycugg",
+      "chinese": "前边",
+      "pinyin": "/qiánbiān/",
+      "meaning": "Phía trước",
+      "exampleSentence": "学校就在前边。 (Trường học ở ngay phía trước.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002e8dm64fvrl3ko",
+      "chinese": "动",
+      "pinyin": "/dòng/",
+      "meaning": "động, di chuyển",
+      "exampleSentence": "我的手不能动。 (Tay tôi không thể cử động được.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002f8dm6b7iz9x56",
+      "chinese": "动作",
+      "pinyin": "/dòngzuò/",
+      "meaning": "Hành động, động tác",
+      "exampleSentence": "这个舞蹈动作虽然难，但是很优美。 (Động tác múa này tuy khó nhưng rất uyển chuyển.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000f8dm647vxrh8q",
+      "chinese": "包",
+      "pinyin": "/bāo/",
+      "meaning": "túi, gói, bao",
+      "exampleSentence": "我的包在这里。 (Túi của tôi ở đây.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000g8dm686bdffmu",
+      "chinese": "包子",
+      "pinyin": "/bāozǐ/",
+      "meaning": "bánh bao",
+      "exampleSentence": "我想吃包子。 (Tôi muốn ăn bánh bao.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000j8dm6jesl1otf",
+      "chinese": "北",
+      "pinyin": "/běi/",
+      "meaning": "phía bắc",
+      "exampleSentence": "商店在银行的北边。 (Cửa hàng ở phía bắc của ngân hàng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000l8dm6egd84asx",
+      "chinese": "北京",
+      "pinyin": "/Běijīng/",
+      "meaning": "Bắc kinh",
+      "exampleSentence": "北京是中国的首都。 (Bắc Kinh là thủ đô của Trung Quốc.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000k8dm6e92ofpyq",
+      "chinese": "北边",
+      "pinyin": "/běibian/",
+      "meaning": "Phía bắc",
+      "exampleSentence": "北边的天气很冷。 (Thời tiết của phương bắc rất lạnh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bu8dm6o0prdshg",
+      "chinese": "医生",
+      "pinyin": "/yīshēng/",
+      "meaning": "bác sĩ",
+      "exampleSentence": "我爸爸是医生。 (Bố tôi là bác sĩ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bv8dm6ttborntd",
+      "chinese": "医院",
+      "pinyin": "/yīyuàn/",
+      "meaning": "bệnh viện",
+      "exampleSentence": "医院在哪里？ (Bệnh viện ở đâu?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00958dm6tcwz17mt",
+      "chinese": "十",
+      "pinyin": "/shí/",
+      "meaning": "mười",
+      "exampleSentence": "我有十本书。 (Tôi có mười cuốn sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00en8dm6bmfi5b5u",
+      "chinese": "千",
+      "pinyin": "qiān",
+      "meaning": "nghìn, ngàn",
+      "exampleSentence": "这个一千块钱。 (Cái này một nghìn đồng.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ak8dm6y7dxce9l",
+      "chinese": "午饭",
+      "pinyin": "/wǔfàn/",
+      "meaning": "bữa trưa",
+      "exampleSentence": "你吃午饭了吗？ (Bạn ăn trưa chưa?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e8000a8dm6rk6oypa8",
+      "chinese": "半",
+      "pinyin": "/bàn/",
+      "meaning": "nửa",
+      "exampleSentence": "现在是两点半。 (Bây giờ là hai giờ rưỡi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000c8dm6o1khyv2n",
+      "chinese": "半天",
+      "pinyin": "/bàntiān/",
+      "meaning": "Nửa ngày, lâu",
+      "exampleSentence": "我等了你半天。 (Tôi đã đợi bạn cả buổi rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000b8dm6iwakvlzk",
+      "chinese": "半年",
+      "pinyin": "/bànnián/",
+      "meaning": "Nửa năm",
+      "exampleSentence": "我来上海学习已经有半年了。 (Tôi đến Thượng Hải học đã được nửa năm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ec8dm6y2gb8dg5",
+      "chinese": "卖",
+      "pinyin": "mài",
+      "meaning": "bán",
+      "exampleSentence": "这家店卖衣服。 (Cửa hàng này bán quần áo.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007b8dm629nqs985",
+      "chinese": "南",
+      "pinyin": "/nán/",
+      "meaning": "Nam, phía nam",
+      "exampleSentence": "我家在学校的南边。 (Nhà tôi ở phía nam của trường học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007c8dm6s4or8imc",
+      "chinese": "南边",
+      "pinyin": "/nánbiān/",
+      "meaning": "Phía nam",
+      "exampleSentence": "我家在学校南边。 (Nhà tôi ở phía nam của trường.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008b8dm6p6eotmnl",
+      "chinese": "去",
+      "pinyin": "/qù/",
+      "meaning": "Đi, đến",
+      "exampleSentence": "我要去学校。 (Tôi muốn đi học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008c8dm6wrhdmktj",
+      "chinese": "去年",
+      "pinyin": "/qùnián/",
+      "meaning": "Năm ngoái",
+      "exampleSentence": "我去年来了中国。 (Tôi đã đến Trung Quốc vào năm ngoái.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005k8dm6gfi00ii4",
+      "chinese": "口",
+      "pinyin": "/kǒu/",
+      "meaning": "miệng, khẩu",
+      "exampleSentence": "我家有三口人。 (Nhà tôi có ba người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00f08dm6m2ls3wqn",
+      "chinese": "只",
+      "pinyin": "zhī",
+      "meaning": "chỉ, con (lượng từ)",
+      "exampleSentence": "我有一只狗。 (Tôi có một con chó.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004u8dm6057j8gpr",
+      "chinese": "叫",
+      "pinyin": "/jiào/",
+      "meaning": "gọi, kêu",
+      "exampleSentence": "我叫李明。 (Tôi tên là Lý Minh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ea8dm6lv12g5pg",
+      "chinese": "可以",
+      "pinyin": "kě yǐ",
+      "meaning": "có thể, được",
+      "exampleSentence": "我可以进去吗？ (Tôi có thể vào không?)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cc8dm64ycuuko6",
+      "chinese": "右",
+      "pinyin": "/yòu/",
+      "meaning": "phải",
+      "exampleSentence": "请往右走。 (Xin hãy đi về bên phải.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cd8dm6w22s23eg",
+      "chinese": "右边",
+      "pinyin": "/yòubian/",
+      "meaning": "bên phải",
+      "exampleSentence": "商店在右边。 (Cửa hàng ở bên phải.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003y8dm61b4wkc3u",
+      "chinese": "号",
+      "pinyin": "/hào/",
+      "meaning": "số, cỡ, ngày",
+      "exampleSentence": "今天是五号。 (Hôm nay là ngày mùng năm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001a8dm68sgdo0m6",
+      "chinese": "吃",
+      "pinyin": "/chī/",
+      "meaning": "ăn",
+      "exampleSentence": "你想吃什么？ (Bạn muốn ăn gì?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001b8dm6cgmz6f6b",
+      "chinese": "吃饭",
+      "pinyin": "/chīfàn/",
+      "meaning": "Ăn cơm",
+      "exampleSentence": "我们一起去吃饭吧。 (Chúng ta cùng nhau đi ăn cơm nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a28dm6gfiqxxl6",
+      "chinese": "同学",
+      "pinyin": "/tóngxué/",
+      "meaning": "bạn học",
+      "exampleSentence": "他是我的同学。 (Anh ấy là bạn học của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006r8dm6r52189ho",
+      "chinese": "名字",
+      "pinyin": "/míngzi/",
+      "meaning": "Tên, danh tính",
+      "exampleSentence": "你叫什么名字？ (Bạn tên là gì?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e78dm6yc56x7t9",
+      "chinese": "后",
+      "pinyin": "hòu",
+      "meaning": "sau, phía sau",
+      "exampleSentence": "十分钟后见。 (Hẹn gặp lại sau mười phút.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00428dm6ef619xby",
+      "chinese": "后 | 后边",
+      "pinyin": "/hòu/ | /hòubian/",
+      "meaning": "Sau; phía sau",
+      "exampleSentence": "书店在学校的后边。 (Hiệu sách ở phía sau trường học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00438dm6affddzux",
+      "chinese": "后天",
+      "pinyin": "/hòutiān/",
+      "meaning": "ngày mốt",
+      "exampleSentence": "我们后天去看电影，怎么样？ (Ngày mốt chúng ta đi xem phim nhé, được không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00698dm669xjjhry",
+      "chinese": "吗",
+      "pinyin": "/ma/",
+      "meaning": "không, à (trợ từ)",
+      "exampleSentence": "你是学生吗？ (Bạn là học sinh phải không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800058dm6vdg4v1dc",
+      "chinese": "吧",
+      "pinyin": "/ba/",
+      "meaning": "nhé, đi",
+      "exampleSentence": "我们一起去吧。 (Chúng ta cùng đi nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009y8dm61bcuhml7",
+      "chinese": "听",
+      "pinyin": "/tīng/",
+      "meaning": "nghe",
+      "exampleSentence": "我喜欢听音乐。 (Tôi thích nghe nhạc.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a18dm61d1pgqii",
+      "chinese": "听写",
+      "pinyin": "/tīngxiě/",
+      "meaning": "Nghe viết (chính tả)",
+      "exampleSentence": "我们今天有听写考试。 (Hôm nay chúng tôi có bài kiểm tra chính tả.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009z8dm6ubez5sdr",
+      "chinese": "听到",
+      "pinyin": "/tīngdào/",
+      "meaning": "Nghe thấy",
+      "exampleSentence": "我听到了你的声音。 (Tôi đã nghe thấy giọng của bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a08dm64vl03sso",
+      "chinese": "听见",
+      "pinyin": "/tīngjiàn/",
+      "meaning": "nghe thấy",
+      "exampleSentence": "我听见你的声音了。 (Tôi nghe thấy giọng của bạn rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900388dm6iai602gv",
+      "chinese": "告诉",
+      "pinyin": "/gàosu/",
+      "meaning": "nói, kể, bảo",
+      "exampleSentence": "老师告诉我们。 (Thầy giáo nói với chúng tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007e8dm6zniea1gd",
+      "chinese": "呢",
+      "pinyin": "/ne/",
+      "meaning": "à, còn",
+      "exampleSentence": "你呢？ (Còn bạn thì sao?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00408dm6pmzysqz2",
+      "chinese": "和",
+      "pinyin": "/hé/",
+      "meaning": "và, với",
+      "exampleSentence": "我和他去学校。 (Tôi và anh ấy đi học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e48dm6xxke6zjc",
+      "chinese": "哥哥",
+      "pinyin": "gēge",
+      "meaning": "anh trai",
+      "exampleSentence": "我哥哥很高。 (Anh trai tôi rất cao.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900398dm6udgzp96t",
+      "chinese": "哥哥  | 哥",
+      "pinyin": "/gēge/  |  /gē/",
+      "meaning": "Anh trai",
+      "exampleSentence": "我的哥哥比我大五岁。 (Anh trai tôi lớn hơn tôi năm tuổi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb006w8dm6uudlh0gn",
+      "chinese": "哪",
+      "pinyin": "/nǎ/",
+      "meaning": "Nào, đâu",
+      "exampleSentence": "你是哪国人？ (Bạn là người nước nào?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00eg8dm6izxvfupm",
+      "chinese": "哪个",
+      "pinyin": "nǎ gè",
+      "meaning": "Cái nào",
+      "exampleSentence": "你要哪个？ (Bạn muốn cái nào?)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb006z8dm687h96i1h",
+      "chinese": "哪些",
+      "pinyin": "/nǎxiē/",
+      "meaning": "Những cái nào",
+      "exampleSentence": "你喜欢哪些书？ (Bạn thích những quyển sách nào?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb006y8dm647t8gqg8",
+      "chinese": "哪儿",
+      "pinyin": "/nǎr/",
+      "meaning": "Ở đâu",
+      "exampleSentence": "你家在哪儿？ (Nhà bạn ở đâu?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb006x8dm6plyqp9r4",
+      "chinese": "哪里",
+      "pinyin": "/nǎ lǐ/",
+      "meaning": "Ở đâu",
+      "exampleSentence": "厕所在哪里？ (Nhà vệ sinh ở đâu?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900148dm6t83pi5zy",
+      "chinese": "唱",
+      "pinyin": "/chàng/",
+      "meaning": "hát",
+      "exampleSentence": "她喜欢唱歌。 (Cô ấy thích hát.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900158dm6ptpgpb4r",
+      "chinese": "唱歌",
+      "pinyin": "/chànggē/",
+      "meaning": "Hát; ca hát",
+      "exampleSentence": "我家邻居昨天一直不停地唱歌。 (Ngày hôm qua hàng xóm của tôi ca hát không ngừng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008m8dm6m05d42wn",
+      "chinese": "商场",
+      "pinyin": "/shāngchǎng/",
+      "meaning": "trung tâm thương mại",
+      "exampleSentence": "我要去商场。 (Tôi muốn đi trung tâm thương mại.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008n8dm6kihfhmzs",
+      "chinese": "商店",
+      "pinyin": "/shāngdiàn/",
+      "meaning": "Cửa hàng",
+      "exampleSentence": "我去商店买东西。 (Tôi đi cửa hàng mua đồ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00er8dm6h3s3q63t",
+      "chinese": "喂",
+      "pinyin": "wèi",
+      "meaning": "alo, này",
+      "exampleSentence": "喂，你在听吗？ (Alo, bạn đang nghe không?)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ap8dm631m553kp",
+      "chinese": "喜欢",
+      "pinyin": "/xǐhuan/",
+      "meaning": "thích",
+      "exampleSentence": "我喜欢学中文。 (Tôi thích học tiếng Trung.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003z8dm6vkotfs09",
+      "chinese": "喝",
+      "pinyin": "/hē/",
+      "meaning": "uống",
+      "exampleSentence": "我喜欢喝水。 (Tôi thích uống nước.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009o8dm675sz2onb",
+      "chinese": "四",
+      "pinyin": "/sì/",
+      "meaning": "bốn",
+      "exampleSentence": "我有四本书。 (Tôi có bốn quyển sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00488dm6b3aen61y",
+      "chinese": "回",
+      "pinyin": "/huí/",
+      "meaning": "về, lần",
+      "exampleSentence": "我今天回家。 (Hôm nay tôi về nhà.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004a8dm6n0yav4a9",
+      "chinese": "回到",
+      "pinyin": "/huídào/",
+      "meaning": "Về đến; trở về",
+      "exampleSentence": "他回到家了。 (Anh ấy đã về đến nhà rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004d8dm6ajqptbr8",
+      "chinese": "回去",
+      "pinyin": "/huí qù/",
+      "meaning": "quay về, về",
+      "exampleSentence": "你什么时候回去？ (Khi nào bạn quay về?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004b8dm68n0eu8cx",
+      "chinese": "回家",
+      "pinyin": "/huí jiā/",
+      "meaning": "Về nhà; đến nhà",
+      "exampleSentence": "朋友们都回家了。 (Các bạn tôi đều đã về nhà rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004c8dm6mcm5jrqi",
+      "chinese": "回来",
+      "pinyin": "/huí lái/",
+      "meaning": "trở lại, về",
+      "exampleSentence": "他明天会回来。 (Anh ấy sẽ quay lại vào ngày mai.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00498dm6yksddt89",
+      "chinese": "回答",
+      "pinyin": "/huídá/",
+      "meaning": "trả lời, đáp",
+      "exampleSentence": "请回答我的问题。 (Xin hãy trả lời câu hỏi của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003j8dm6blw7zp60",
+      "chinese": "国",
+      "pinyin": "/guó/",
+      "meaning": "nước, quốc gia",
+      "exampleSentence": "你是哪国人？ (Bạn là người nước nào?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003l8dm6rtgky11j",
+      "chinese": "国外",
+      "pinyin": "/guó wài/",
+      "meaning": "Nước ngoài",
+      "exampleSentence": "他在国外上大学。 (Anh ấy học đại học ở nước ngoài.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003k8dm6p198gbv5",
+      "chinese": "国家",
+      "pinyin": "/guó jiā/",
+      "meaning": "Đất nước, quốc gia",
+      "exampleSentence": "我们的国家越来越强大了。 (Đất nước của chúng ta ngày càng mạnh mẽ hơn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a38dm6zj5oepzt",
+      "chinese": "图书馆",
+      "pinyin": "/túshūguǎn/",
+      "meaning": "Thư viện",
+      "exampleSentence": "我经常去图书馆看书。 (Tôi thường xuyên đến thư viện đọc sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ck8dm6qiiurgfx",
+      "chinese": "在",
+      "pinyin": "/zài/",
+      "meaning": "ở, đang, tại",
+      "exampleSentence": "我在家。 (Tôi ở nhà.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cl8dm6570j1gcj",
+      "chinese": "在家",
+      "pinyin": "/zàijiā/",
+      "meaning": "Ở nhà",
+      "exampleSentence": "周末我一般在家休息。 (Cuối tuần tôi thường ở nhà nghỉ ngơi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001u8dm621u8qci0",
+      "chinese": "地",
+      "pinyin": "/de/",
+      "meaning": "(trợ từ)",
+      "exampleSentence": "她高兴地笑了。 (Cô ấy vui vẻ cười.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001x8dm61sx61ue7",
+      "chinese": "地",
+      "pinyin": "/dì/",
+      "meaning": "(trợ từ)",
+      "exampleSentence": "她高兴地笑了。 (Cô ấy vui vẻ cười.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900208dm6yolmu6ll",
+      "chinese": "地上",
+      "pinyin": "/dìshàng/",
+      "meaning": "Mặt đất; dưới đất",
+      "exampleSentence": "地上有很多树叶。 (Dưới đất có rất nhiều lá cây.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900218dm6rom26qqh",
+      "chinese": "地图",
+      "pinyin": "/dìtú/",
+      "meaning": "Bản đồ",
+      "exampleSentence": "请问，你有上海的地图吗？ (Xin hỏi, bạn có bản đồ Thượng Hải không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001z8dm6ldnzbcsf",
+      "chinese": "地方",
+      "pinyin": "/dìfāng/",
+      "meaning": "Nơi, địa điểm",
+      "exampleSentence": "这个地方很安静，适合读书。 (Nơi này rất yên tĩnh, thích hợp để đọc sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001y8dm6sw5k3g1e",
+      "chinese": "地点",
+      "pinyin": "/dìdiǎn/",
+      "meaning": "Địa điểm, vị trí",
+      "exampleSentence": "见面地点是图书馆。 (Địa điểm gặp mặt là thư viện.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00468dm6crn8826k",
+      "chinese": "坏",
+      "pinyin": "/huài/",
+      "meaning": "xấu, hỏng",
+      "exampleSentence": "我的手机坏了。 (Điện thoại của tôi bị hỏng rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dr8dm6cdt4egjo",
+      "chinese": "坐",
+      "pinyin": "/zuò/",
+      "meaning": "ngồi, đi (xe)",
+      "exampleSentence": "请坐在这里。 (Xin mời ngồi ở đây.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ds8dm6cyhd6ozi",
+      "chinese": "坐下",
+      "pinyin": "/zuòxia/",
+      "meaning": "Ngồi xuống",
+      "exampleSentence": "咱们坐下谈吧。 (Chúng ta ngồi xuống nói chuyện.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005m8dm6ya0cg0bj",
+      "chinese": "块",
+      "pinyin": "/kuài/",
+      "meaning": "miếng, khối, đồng",
+      "exampleSentence": "这块蛋糕很好吃。 (Miếng bánh này rất ngon.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a48dm6ajko2rmw",
+      "chinese": "外",
+      "pinyin": "/wài/",
+      "meaning": "ngoài, bên ngoài",
+      "exampleSentence": "门外有人。 (Ngoài cửa có người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a68dm6knrcbs34",
+      "chinese": "外国",
+      "pinyin": "/wàiguó/",
+      "meaning": "ngoài, bên ngoài",
+      "exampleSentence": "他去过外国。 (Anh ấy đã từng đi nước ngoài.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a78dm6r9ne0lil",
+      "chinese": "外语",
+      "pinyin": "/wàiyǔ/",
+      "meaning": "Ngoại ngữ",
+      "exampleSentence": "他外语说得非常好。 (Anh ấy nói ngoại ngữ rất tốt.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a58dm6ibn19kod",
+      "chinese": "外边",
+      "pinyin": "/wàibian/",
+      "meaning": "bên ngoài",
+      "exampleSentence": "外边很冷。 (Bên ngoài rất lạnh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002l8dm630rln3yh",
+      "chinese": "多",
+      "pinyin": "/duō/",
+      "meaning": "nhiều, bao nhiêu",
+      "exampleSentence": "他有很多钱。 (Anh ấy có rất nhiều tiền.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002m8dm6xa3l1lz7",
+      "chinese": "多少",
+      "pinyin": "/duōshǎo/",
+      "meaning": "bao nhiêu",
+      "exampleSentence": "这本书多少钱？ (Cuốn sách này giá bao nhiêu?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001p8dm6elrniags",
+      "chinese": "大",
+      "pinyin": "/dà/",
+      "meaning": "lớn, to",
+      "exampleSentence": "这个苹果很大。 (Quả táo này rất lớn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001q8dm6eupigok6",
+      "chinese": "大学",
+      "pinyin": "/dàxué/",
+      "meaning": "đại học",
+      "exampleSentence": "他想上大学。 (Anh ấy muốn vào đại học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001r8dm61kkvod1f",
+      "chinese": "大学生",
+      "pinyin": "/dàxuéshēng/",
+      "meaning": "sinh viên",
+      "exampleSentence": "我是一个大学生。 (Tôi là một sinh viên đại học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dz8dm61vl18h5l",
+      "chinese": "大家",
+      "pinyin": "dà jiā",
+      "meaning": "mọi người",
+      "exampleSentence": "大家都很喜欢他。 (Mọi người đều rất thích anh ấy.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009w8dm66jg03d66",
+      "chinese": "天",
+      "pinyin": "/tiān/",
+      "meaning": "trời, ngày",
+      "exampleSentence": "今天天气很好。 (Thời tiết hôm nay rất đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009x8dm6awxasl2p",
+      "chinese": "天气",
+      "pinyin": "/tiānqì/",
+      "meaning": "thời tiết",
+      "exampleSentence": "今天天气很好。 (Thời tiết hôm nay rất đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009v8dm61f4pl09n",
+      "chinese": "太",
+      "pinyin": "/tài/",
+      "meaning": "quá, rất",
+      "exampleSentence": "这个太贵了。 (Cái này đắt quá.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007l8dm6x9fun2kg",
+      "chinese": "女",
+      "pinyin": "/nǚ/",
+      "meaning": "nữ, cái",
+      "exampleSentence": "她是一个女老师。 (Cô ấy là một giáo viên nữ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007p8dm6xypv5s9x",
+      "chinese": "女人",
+      "pinyin": "/nǚrén/",
+      "meaning": "phụ nữ, đàn bà",
+      "exampleSentence": "他喜欢和聪明的女人聊天。 (Anh ấy thích trò chuyện với những người phụ nữ thông minh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007m8dm6s2m404l5",
+      "chinese": "女儿",
+      "pinyin": "/nǚ’ér/",
+      "meaning": "con gái",
+      "exampleSentence": "我有一个女儿。 (Tôi có một cô con gái.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ek8dm6w7p9bmof",
+      "chinese": "女士",
+      "pinyin": "nǚ shì",
+      "meaning": "quý cô, bà",
+      "exampleSentence": "王女士，您好。 (Chào cô Vương.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007n8dm6fom0j1rc",
+      "chinese": "女孩儿",
+      "pinyin": "/nǚháir/",
+      "meaning": "bé gái, con gái",
+      "exampleSentence": "那个女孩儿很漂亮。 (Cô bé đó rất xinh đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007o8dm6gmcnstmj",
+      "chinese": "女朋友",
+      "pinyin": "/nǚpéngyou/",
+      "meaning": "bạn gái",
+      "exampleSentence": "他有女朋友了。 (Anh ấy đã có bạn gái rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007q8dm60z87elu1",
+      "chinese": "女生",
+      "pinyin": "/nǚshēng/",
+      "meaning": "nữ sinh, cô gái",
+      "exampleSentence": "我们班有很多女生。 (Lớp chúng tôi có rất nhiều bạn nữ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00758dm658tnvg8r",
+      "chinese": "奶奶 | 奶",
+      "pinyin": "/nǎinai | nǎi/",
+      "meaning": "Bà nội",
+      "exampleSentence": "我奶奶今年八十岁。 (Bà nội tôi năm nay 80 tuổi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009t8dm6j89inhhj",
+      "chinese": "她",
+      "pinyin": "/tā/",
+      "meaning": "cô ấy, bà ấy",
+      "exampleSentence": "她是我妈妈。 (Cô ấy là mẹ của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009u8dm6txyvssrd",
+      "chinese": "她们",
+      "pinyin": "/tāmen/",
+      "meaning": "họ (nữ)",
+      "exampleSentence": "她们是朋友。 (Họ là bạn bè.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003t8dm6slxs1uz2",
+      "chinese": "好",
+      "pinyin": "/hǎo/",
+      "meaning": "tốt, được, khỏe",
+      "exampleSentence": "他是一个好学生。 (Anh ấy là một học sinh giỏi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003u8dm62o499clw",
+      "chinese": "好吃",
+      "pinyin": "/hǎo chī/",
+      "meaning": "ngon",
+      "exampleSentence": "这个饭很好吃。 (Món ăn này rất ngon.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003w8dm6ag7qz9y1",
+      "chinese": "好听",
+      "pinyin": "/hǎotīng/",
+      "meaning": "hay, dễ nghe",
+      "exampleSentence": "这个音乐很好听。 (Bài nhạc này rất hay.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003x8dm62yj3nmzs",
+      "chinese": "好玩儿",
+      "pinyin": "/hǎowánr/",
+      "meaning": "vui, thú vị",
+      "exampleSentence": "这个地方很好玩儿。 (Nơi này rất vui.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003v8dm6cme5azje",
+      "chinese": "好看",
+      "pinyin": "/hǎo kàn/",
+      "meaning": "đẹp, hay",
+      "exampleSentence": "这本书很好看。 (Cuốn sách này rất hay.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00eb8dm6lazrt4lw",
+      "chinese": "妈妈",
+      "pinyin": "māma",
+      "meaning": "mẹ",
+      "exampleSentence": "我爱我的妈妈。 (Tôi yêu mẹ của tôi.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00668dm6lcefojd5",
+      "chinese": "妈妈 | 妈",
+      "pinyin": "/māma | mā/",
+      "meaning": "Mẹ, má",
+      "exampleSentence": "我妈妈做饭很好吃。 (Mẹ tôi nấu ăn rất ngon.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ef8dm6xhkueky0",
+      "chinese": "妹妹",
+      "pinyin": "mèimei",
+      "meaning": "Em gái",
+      "exampleSentence": "我有一个妹妹。 (Tôi có một em gái.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006j8dm6yn9q2t28",
+      "chinese": "妹妹 | 妹",
+      "pinyin": "/mèimei | mèi/",
+      "meaning": "Em gái",
+      "exampleSentence": "我有一个妹妹。 (Tôi có một người em gái.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004w8dm6y0smhfii",
+      "chinese": "姐姐",
+      "pinyin": "/jiějie/",
+      "meaning": "chị gái",
+      "exampleSentence": "我的姐姐很漂亮。 (Chị gái của tôi rất đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00di8dm6plbfmv2e",
+      "chinese": "子（桌子）",
+      "pinyin": "/zi (zhuōzi)/",
+      "meaning": "hậu tố",
+      "exampleSentence": "我的孩子今年五岁了。 (Con của tôi năm nay năm tuổi rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dh8dm6adeabfxt",
+      "chinese": "字",
+      "pinyin": "/zì/",
+      "meaning": "chữ, từ",
+      "exampleSentence": "这个字很难。 (Chữ này rất khó.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bj8dm6a5s3z5ep",
+      "chinese": "学",
+      "pinyin": "/xué/",
+      "meaning": "học",
+      "exampleSentence": "我想学中文。 (Tôi muốn học tiếng Trung.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bl8dm63jjyluvx",
+      "chinese": "学习",
+      "pinyin": "/xuéxí/",
+      "meaning": "học tập",
+      "exampleSentence": "他很努力学习。 (Anh ấy học rất chăm chỉ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bm8dm6k9ujcokd",
+      "chinese": "学校",
+      "pinyin": "/xuéxiào/",
+      "meaning": "trường học",
+      "exampleSentence": "我的学校很漂亮。 (Trường của tôi rất đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bk8dm6plv87fat",
+      "chinese": "学生",
+      "pinyin": "/xuéshēng/",
+      "meaning": "học sinh",
+      "exampleSentence": "我是一个好学生。 (Tôi là một học sinh giỏi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bn8dm6mzvqmeeh",
+      "chinese": "学院",
+      "pinyin": "/xuéyuàn/",
+      "meaning": "Học viện, trường",
+      "exampleSentence": "他现在是这所艺术学院的学生。 (Anh ấy hiện là sinh viên của học viện nghệ thuật này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003q8dm6pao2tawg",
+      "chinese": "孩子",
+      "pinyin": "/hái zi/",
+      "meaning": "trẻ con, con cái",
+      "exampleSentence": "她有两个孩子。 (Cô ấy có hai đứa con.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00eo8dm6hjatv2tq",
+      "chinese": "它",
+      "pinyin": "tā",
+      "meaning": "nó",
+      "exampleSentence": "它是一只猫。 (Nó là một con mèo.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ep8dm62wdcs391",
+      "chinese": "它们",
+      "pinyin": "tā men",
+      "meaning": "chúng nó",
+      "exampleSentence": "它们很可爱。 (Chúng rất dễ thương.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004n8dm656efotj9",
+      "chinese": "家",
+      "pinyin": "/jiā/",
+      "meaning": "nhà, gia đình",
+      "exampleSentence": "我家有三口人。 (Nhà tôi có ba người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004p8dm66me0ymlq",
+      "chinese": "家人",
+      "pinyin": "/jiārén/",
+      "meaning": "người nhà",
+      "exampleSentence": "我爱我的家人。 (Tôi yêu gia đình tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004o8dm68muapuwc",
+      "chinese": "家里",
+      "pinyin": "/jiā lǐ/",
+      "meaning": "Trong nhà",
+      "exampleSentence": "我家里有很多书。 (Trong nhà tôi có rất nhiều sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002j8dm6bepah3kk",
+      "chinese": "对",
+      "pinyin": "/duì/",
+      "meaning": "đúng, đối với",
+      "exampleSentence": "你说得对。 (Bạn nói đúng rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002k8dm6mdr0dyr5",
+      "chinese": "对不起",
+      "pinyin": "/duìbuqǐ/",
+      "meaning": "xin lỗi",
+      "exampleSentence": "对不起，我迟到了。 (Xin lỗi, tôi đến muộn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b28dm6dcvyxxah",
+      "chinese": "小",
+      "pinyin": "/xiǎo/",
+      "meaning": "nhỏ, bé",
+      "exampleSentence": "我的狗很小。 (Con chó của tôi rất nhỏ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b48dm6d4k6whxc",
+      "chinese": "小姐",
+      "pinyin": "/xiǎojiě/",
+      "meaning": "cô, quý cô",
+      "exampleSentence": "请问，那位小姐有什么需要帮助的吗？ (Xin hỏi, cô gái đó có cần giúp đỡ gì không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b78dm6geuy4j00",
+      "chinese": "小学",
+      "pinyin": "/xiǎoxué/",
+      "meaning": "trường tiểu học",
+      "exampleSentence": "他在小学读书。 (Anh ấy học ở trường tiểu học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00b88dm6jcvhcg5p",
+      "chinese": "小学生",
+      "pinyin": "/xiǎoxuéshēng/",
+      "meaning": "học sinh tiểu học",
+      "exampleSentence": "他是一个小学生。 (Cậu bé là một học sinh tiểu học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b38dm60v1o0mwb",
+      "chinese": "小孩儿",
+      "pinyin": "/xiǎoháir/",
+      "meaning": "trẻ con, em bé",
+      "exampleSentence": "他有一个小孩儿。 (Anh ấy có một đứa trẻ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b68dm6mfpd8dm2",
+      "chinese": "小时",
+      "pinyin": "/xiǎoshí/",
+      "meaning": "giờ",
+      "exampleSentence": "我们等了一个小时。 (Chúng tôi đã đợi một tiếng đồng hồ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b58dm63z1gx9ha",
+      "chinese": "小朋友",
+      "pinyin": "/xiǎopéngyǒu/",
+      "meaning": "trẻ em, bé",
+      "exampleSentence": "他是一个小朋友。 (Cậu bé là một đứa trẻ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008x8dm6kyhivpjv",
+      "chinese": "少",
+      "pinyin": "/shǎo/",
+      "meaning": "Ít",
+      "exampleSentence": "这里人很少。 (Ở đây có rất ít người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900138dm6nh9qx1kl",
+      "chinese": "尝尝",
+      "pinyin": "/cháng cháng/",
+      "meaning": "Nếm; thử (ăn, uống)",
+      "exampleSentence": "你尝尝这个菜。 (Bạn hãy nếm thử món ăn này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00548dm65to8yrvw",
+      "chinese": "就",
+      "pinyin": "/jiù/",
+      "meaning": "thì, liền, chính",
+      "exampleSentence": "我八点就来了。 (Tôi đã đến lúc tám giờ rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008l8dm69v0aqgv1",
+      "chinese": "山",
+      "pinyin": "/shān/",
+      "meaning": "Núi, đồi",
+      "exampleSentence": "我们周末去爬山吧。 (Cuối tuần này chúng ta đi leo núi nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009q8dm6wrzjlbt3",
+      "chinese": "岁",
+      "pinyin": "/suì/",
+      "meaning": "tuổi",
+      "exampleSentence": "我四岁了。 (Tôi bốn tuổi rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003e8dm6781ca4vn",
+      "chinese": "工人",
+      "pinyin": "/gōngrén/",
+      "meaning": "Công nhân, người lao động",
+      "exampleSentence": "这些工人不但技术好，而且很负责。 (Những công nhân này không những có kỹ thuật tốt mà còn rất có trách nhiệm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003f8dm6b2l0w8m9",
+      "chinese": "工作",
+      "pinyin": "/gōngzuò/",
+      "meaning": "làm việc, công việc",
+      "exampleSentence": "你今天工作吗？ (Hôm nay bạn có làm việc không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dp8dm6a81nvd20",
+      "chinese": "左",
+      "pinyin": "/zuǒ/",
+      "meaning": "trái",
+      "exampleSentence": "请往左走。 (Xin hãy rẽ trái.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dq8dm6x6brfbnh",
+      "chinese": "左边",
+      "pinyin": "/zuǒbian/",
+      "meaning": "bên trái",
+      "exampleSentence": "书在左边。 (Sách ở bên trái.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900118dm68kxewddw",
+      "chinese": "差",
+      "pinyin": "/chà/",
+      "meaning": "Kém, thiếu",
+      "exampleSentence": "他的表现太差了。 (Biểu hiện của anh ấy quá tệ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000d8dm6npuqkek3",
+      "chinese": "帮",
+      "pinyin": "/bāng/",
+      "meaning": "giúp, giúp đỡ",
+      "exampleSentence": "请你帮我一下。 (Xin bạn giúp tôi một chút.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000e8dm6d8pjo51s",
+      "chinese": "帮忙",
+      "pinyin": "/bāngmáng/",
+      "meaning": "giúp đỡ",
+      "exampleSentence": "我可以帮你忙吗？ (Tôi có thể giúp bạn không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900128dm6lll92ea9",
+      "chinese": "常",
+      "pinyin": "/cháng/",
+      "meaning": "Thường, hay",
+      "exampleSentence": "他常来我家玩。 (Anh ấy thường đến nhà tôi chơi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900328dm6ysh6t6yl",
+      "chinese": "干",
+      "pinyin": "/gān/",
+      "meaning": "làm, thực hiện",
+      "exampleSentence": "你喜欢干什么工作？ (Bạn thích làm công việc gì?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900348dm6jildwfau",
+      "chinese": "干",
+      "pinyin": "/gàn/",
+      "meaning": "làm, thực hiện",
+      "exampleSentence": "你喜欢干什么工作？ (Bạn thích làm công việc gì?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900358dm6bri7g57m",
+      "chinese": "干什么",
+      "pinyin": "/gàn shénme/",
+      "meaning": "Làm gì thế; tại sao",
+      "exampleSentence": "你干什么不早说呀? (Tại sao bạn không nói sớm?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900338dm6hyb5t3j7",
+      "chinese": "干净",
+      "pinyin": "/gānjìng/",
+      "meaning": "sạch sẽ, gọn gàng",
+      "exampleSentence": "我把房间打扫得很干净。 (Tôi đã dọn dẹp phòng rất sạch sẽ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ej8dm6g37n9xiy",
+      "chinese": "年",
+      "pinyin": "nián",
+      "meaning": "năm",
+      "exampleSentence": "我今年二十岁。 (Năm nay tôi hai mươi tuổi.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007i8dm6uv2tyt6i",
+      "chinese": "年级",
+      "pinyin": "/niánjí/",
+      "meaning": "Lớp, khối lớp",
+      "exampleSentence": "我妹妹上小学三年级。 (Em gái tôi học lớp ba tiểu học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001g8dm6eqrfdtnn",
+      "chinese": "床",
+      "pinyin": "/chuáng/",
+      "meaning": "giường",
+      "exampleSentence": "他在床上睡觉。 (Anh ấy đang ngủ trên giường.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e18dm6t4rc6977",
+      "chinese": "店",
+      "pinyin": "diàn",
+      "meaning": "cửa hàng",
+      "exampleSentence": "这家店很好。 (Cửa hàng này rất tốt.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00568dm6s6pgzivu",
+      "chinese": "开",
+      "pinyin": "/kāi/",
+      "meaning": "mở, lái, bật",
+      "exampleSentence": "商店十点开门。 (Cửa hàng mở cửa lúc mười giờ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00588dm60svp37nk",
+      "chinese": "开会",
+      "pinyin": "/kāi huì/",
+      "meaning": "Họp, hội nghị",
+      "exampleSentence": "经理正在开会，请等一下。 (Giám đốc đang họp, xin vui lòng đợi một chút.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00598dm6b8nyeozp",
+      "chinese": "开玩笑",
+      "pinyin": "/kāi wánxiào/",
+      "meaning": "Đùa giỡn, nói đùa",
+      "exampleSentence": "他喜欢开玩笑，但有时会让人误解。 (Anh ấy thích đùa giỡn, nhưng đôi khi sẽ khiến người khác hiểu lầm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00578dm6pg71lwn8",
+      "chinese": "开车",
+      "pinyin": "/kāi chē/",
+      "meaning": "lái xe",
+      "exampleSentence": "爸爸喜欢开车。 (Bố tôi thích lái xe.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e08dm607mlz1p1",
+      "chinese": "弟弟",
+      "pinyin": "dìdi",
+      "meaning": "em trai",
+      "exampleSentence": "我有一个弟弟。 (Tôi có một người em trai.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900228dm6ntpt07my",
+      "chinese": "弟弟 |  弟",
+      "pinyin": "/dìdi | dì/",
+      "meaning": "Em trai",
+      "exampleSentence": "我有一个弟弟。 (Tôi có một người em trai.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00418dm64xeuj9g8",
+      "chinese": "很",
+      "pinyin": "/hěn/",
+      "meaning": "rất",
+      "exampleSentence": "这个苹果很好吃。 (Quả táo này rất ngon.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001t8dm6k53efrmp",
+      "chinese": "得到",
+      "pinyin": "/dédào/",
+      "meaning": "Nhận được, đạt được",
+      "exampleSentence": "他得到了大家的帮助。 (Anh ấy đã nhận được sự giúp đỡ của mọi người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ae8dm6adr67k4w",
+      "chinese": "忘",
+      "pinyin": "/wàng/",
+      "meaning": "quên",
+      "exampleSentence": "我忘了他的名字。 (Tôi quên tên anh ấy rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00af8dm6vf9r0s2h",
+      "chinese": "忘记",
+      "pinyin": "/wàngjì/",
+      "meaning": "Quên",
+      "exampleSentence": "我太忙了，所以忘记了这件事。 (Tôi quá bận nên đã quên mất chuyện này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006c8dm663v90gds",
+      "chinese": "忙",
+      "pinyin": "/máng/",
+      "meaning": "bận, bận rộn",
+      "exampleSentence": "我今天很忙。 (Hôm nay tôi rất bận.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005l8dm6hljbg4bz",
+      "chinese": "快",
+      "pinyin": "/kuài/",
+      "meaning": "nhanh, mau",
+      "exampleSentence": "他跑得很快。 (Anh ấy chạy rất nhanh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cp8dm6j81pbv1m",
+      "chinese": "怎么",
+      "pinyin": "/zěnme/",
+      "meaning": "thế nào, sao",
+      "exampleSentence": "你怎么去学校？ (Bạn đi học bằng cách nào?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ey8dm6xwjj8428",
+      "chinese": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "meaning": "thế nào, ra sao",
+      "exampleSentence": "这个菜怎么样？ (Món ăn này thế nào?)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007j8dm6i8jv2hzy",
+      "chinese": "您",
+      "pinyin": "/nín/",
+      "meaning": "ông, bà",
+      "exampleSentence": "您好，请进。 (Chào ông/bà, mời vào.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b18dm6hxeqp5u6",
+      "chinese": "想",
+      "pinyin": "/xiǎng/",
+      "meaning": "muốn, nhớ",
+      "exampleSentence": "我想吃米饭。 (Tôi muốn ăn cơm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006b8dm6bbly24ry",
+      "chinese": "慢",
+      "pinyin": "/màn/",
+      "meaning": "chậm",
+      "exampleSentence": "他比我慢。 (Anh ấy chậm hơn tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ah8dm66l6yl15q",
+      "chinese": "我",
+      "pinyin": "/wǒ/",
+      "meaning": "tôi, mình",
+      "exampleSentence": "我是一个学生。 (Tôi là một học sinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ai8dm6t33g2y4z",
+      "chinese": "我们",
+      "pinyin": "/wǒmen/",
+      "meaning": "chúng tôi, chúng ta",
+      "exampleSentence": "我们是朋友。 (Chúng tôi là bạn bè.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002t8dm67msiazw0",
+      "chinese": "房子",
+      "pinyin": "/fángzi/",
+      "meaning": "Nhà, căn nhà",
+      "exampleSentence": "我家附近有很多新房子。 (Gần nhà tôi có rất nhiều nhà mới.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002s8dm6mmzm4fpd",
+      "chinese": "房间",
+      "pinyin": "/fángjiān/",
+      "meaning": "phòng",
+      "exampleSentence": "这个房间很干净。 (Căn phòng này rất sạch sẽ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009c8dm6zgt7hda9",
+      "chinese": "手",
+      "pinyin": "/shǒu/",
+      "meaning": "tay",
+      "exampleSentence": "我的手很冷。 (Tay của tôi rất lạnh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009d8dm64omyunlj",
+      "chinese": "手机",
+      "pinyin": "/shǒujī/",
+      "meaning": "điện thoại",
+      "exampleSentence": "这是我的手机。 (Đây là điện thoại di động của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001k8dm6twuubeal",
+      "chinese": "打",
+      "pinyin": "/dǎ/",
+      "meaning": "đánh, đập",
+      "exampleSentence": "我喜欢打篮球。 (Tôi thích chơi bóng rổ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001n8dm63tvkay1z",
+      "chinese": "打开",
+      "pinyin": "/dǎkāi/",
+      "meaning": "mở ra",
+      "exampleSentence": "请打开门。 (Xin hãy mở cửa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001o8dm63tcl6xla",
+      "chinese": "打球",
+      "pinyin": "/dǎqiú/",
+      "meaning": "Đánh bóng; chơi bóng",
+      "exampleSentence": "他们很喜欢打球。 (Cậu ấy thích chơi bóng rổ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001m8dm6ozx40f3p",
+      "chinese": "打电话",
+      "pinyin": "/dǎ diànhuà/",
+      "meaning": "gọi điện",
+      "exampleSentence": "我给他打电话。 (Tôi gọi điện cho anh ấy.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001l8dm6gqe2iota",
+      "chinese": "打车",
+      "pinyin": "/dǎchē/",
+      "meaning": "gọi taxi",
+      "exampleSentence": "我们打车去吧。 (Chúng ta đi taxi đi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cr8dm6ummencsq",
+      "chinese": "找",
+      "pinyin": "/zhǎo/",
+      "meaning": "tìm, kiếm",
+      "exampleSentence": "我在找你。 (Tôi đang tìm bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cs8dm6em5l7766",
+      "chinese": "找到",
+      "pinyin": "/zhǎodào/",
+      "meaning": "Tìm thấy",
+      "exampleSentence": "我找到钥匙了。 (Tôi tìm thấy chìa khóa rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb006v8dm6u48h9r2t",
+      "chinese": "拿",
+      "pinyin": "/ná/",
+      "meaning": "cầm, lấy",
+      "exampleSentence": "请拿这本书。 (Xin hãy cầm cuốn sách này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002u8dm6giqi7zgm",
+      "chinese": "放",
+      "pinyin": "/fàng/",
+      "meaning": "Đặt, để, thả",
+      "exampleSentence": "请把你的书放在桌子上。 (Xin hãy đặt sách của bạn lên bàn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002v8dm6mojo5chg",
+      "chinese": "放假",
+      "pinyin": "/fàngjià/",
+      "meaning": "Nghỉ lễ, nghỉ phép",
+      "exampleSentence": "我们下周要放假了。 (Chúng tôi sẽ được nghỉ vào tuần tới.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002w8dm63sh3h6rp",
+      "chinese": "放学",
+      "pinyin": "/fàngxué/",
+      "meaning": "Tan học, ra về",
+      "exampleSentence": "孩子们放学回家了。 (Bọn trẻ tan học về nhà rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004t8dm6xn5idm3b",
+      "chinese": "教",
+      "pinyin": "/jiāo/",
+      "meaning": "dạy, giảng dạy",
+      "exampleSentence": "老师教我写字。 (Giáo viên dạy tôi viết chữ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004v8dm61fzlx3i1",
+      "chinese": "教学楼",
+      "pinyin": "/jiàoxuélóu/",
+      "meaning": "Tòa nhà giảng đường",
+      "exampleSentence": "教学楼在图书馆东边。 (Tòa nhà giảng dạy nằm ở phía đông của thư viện.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bc8dm6wvqzakgr",
+      "chinese": "新",
+      "pinyin": "/xīn/",
+      "meaning": "mới",
+      "exampleSentence": "这是我的新手机。 (Đây là điện thoại mới của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bd8dm6ldmbqcdz",
+      "chinese": "新年",
+      "pinyin": "/xīnnián/",
+      "meaning": "Năm mới",
+      "exampleSentence": "祝大家新年快乐，身体健康！ (Chúc mọi người năm mới vui vẻ và dồi dào sức khỏe!)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007r8dm63sju08my",
+      "chinese": "旁边",
+      "pinyin": "/pángbiān/",
+      "meaning": "bên cạnh",
+      "exampleSentence": "商店在我家旁边。 (Cửa hàng ở bên cạnh nhà tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008h8dm6bgxbextr",
+      "chinese": "日",
+      "pinyin": "/rì/",
+      "meaning": "Ngày, mặt trời",
+      "exampleSentence": "今天是三月一日。 (Hôm nay là ngày 1 tháng 3.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008i8dm6nlrird79",
+      "chinese": "日期",
+      "pinyin": "/rìqī/",
+      "meaning": "ngày, ngày tháng",
+      "exampleSentence": "请问，会议的日期定了吗？ (Xin hỏi, ngày họp đã được ấn định chưa?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cm8dm68jgbzd3d",
+      "chinese": "早",
+      "pinyin": "/zǎo/",
+      "meaning": "sớm",
+      "exampleSentence": "你来得真早。 (Bạn đến sớm thật đấy.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00co8dm67uf7qjv2",
+      "chinese": "早上",
+      "pinyin": "/zǎoshang/",
+      "meaning": "buổi sáng",
+      "exampleSentence": "我早上跑步。 (Tôi chạy bộ vào buổi sáng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cn8dm6zo9gu5bb",
+      "chinese": "早饭",
+      "pinyin": "/zǎofàn/",
+      "meaning": "bữa sáng",
+      "exampleSentence": "我吃早饭了。 (Tôi đã ăn sáng rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00968dm6zzhxmba2",
+      "chinese": "时候",
+      "pinyin": "/shíhou/",
+      "meaning": "lúc, khi",
+      "exampleSentence": "你什么时候来？ (Khi nào bạn đến?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00978dm6w94cbmep",
+      "chinese": "时间",
+      "pinyin": "/shíjiān/",
+      "meaning": "thời gian",
+      "exampleSentence": "我没有时间。 (Tôi không có thời gian.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb006u8dm68mp2soz9",
+      "chinese": "明天",
+      "pinyin": "/míngtiān/",
+      "meaning": "Ngày mai",
+      "exampleSentence": "我们明天见面。 (Ngày mai chúng ta gặp nhau.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006t8dm6n7ss7hbi",
+      "chinese": "明年",
+      "pinyin": "/míngnián/",
+      "meaning": "Năm sau",
+      "exampleSentence": "我明年去中国。 (Năm sau tôi đi Trung Quốc.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006s8dm6q1iy3vxl",
+      "chinese": "明白",
+      "pinyin": "/míngbai/",
+      "meaning": "Hiểu, rõ ràng",
+      "exampleSentence": "你明白我的意思吗？ (Bạn có hiểu ý tôi không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00be8dm6uy047lwa",
+      "chinese": "星期",
+      "pinyin": "/xīngqī/",
+      "meaning": "tuần",
+      "exampleSentence": "一个星期有七天。 (Một tuần có bảy ngày.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bg8dm6xuyzvfw1",
+      "chinese": "星期天",
+      "pinyin": "/xīngqītiān/",
+      "meaning": "Chủ Nhật",
+      "exampleSentence": "星期天我去看电影。 (Chủ nhật tôi đi xem phim.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bf8dm6g3efcudf",
+      "chinese": "星期日",
+      "pinyin": "/xīngqīrì/",
+      "meaning": "Chủ Nhật",
+      "exampleSentence": "星期日是休息日。 (Chủ nhật là ngày nghỉ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00do8dm60mx48enk",
+      "chinese": "昨天",
+      "pinyin": "/zuótiān/",
+      "meaning": "hôm qua",
+      "exampleSentence": "我昨天去学校了。 (Hôm qua tôi đã đi học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009a8dm6dml9l0vp",
+      "chinese": "是",
+      "pinyin": "/shì/",
+      "meaning": "là, thì là",
+      "exampleSentence": "我是中国人。 (Tôi là người Trung Quốc.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009b8dm6u6wnlg5z",
+      "chinese": "是不是",
+      "pinyin": "/shì bùshì/",
+      "meaning": "Có phải không?",
+      "exampleSentence": "这件事是不是你做的？ (Việc này có phải cậu làm không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a98dm6ulvemg7m",
+      "chinese": "晚",
+      "pinyin": "/wǎn/",
+      "meaning": "muộn, tối",
+      "exampleSentence": "你今天来晚了。 (Hôm nay bạn đến muộn rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ab8dm63lv88tfy",
+      "chinese": "晚上",
+      "pinyin": "/wǎnshàng/",
+      "meaning": "buổi tối",
+      "exampleSentence": "我晚上学习汉语。 (Buổi tối tôi học tiếng Hán.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00aa8dm6bvvckb5l",
+      "chinese": "晚饭",
+      "pinyin": "/wǎnfàn/",
+      "meaning": "bữa tối",
+      "exampleSentence": "我们吃晚饭吧。 (Chúng ta ăn tối đi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dl8dm6hsn748gu",
+      "chinese": "最",
+      "pinyin": "/zuì/",
+      "meaning": "nhất",
+      "exampleSentence": "他最高。 (Anh ấy cao nhất.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dn8dm6dip9n8z7",
+      "chinese": "最后",
+      "pinyin": "/zuìhòu/",
+      "meaning": "Cuối cùng, sau cùng",
+      "exampleSentence": "最后，我们决定去北京旅游。 (Cuối cùng, chúng tôi quyết định đi du lịch Bắc Kinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dm8dm6i8vswpor",
+      "chinese": "最好",
+      "pinyin": "/zuìhǎo/",
+      "meaning": "Tốt nhất, nên",
+      "exampleSentence": "你最好现在就去休息。 (Bạn tốt nhất nên đi nghỉ ngơi ngay bây giờ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ch8dm6b45jjxuv",
+      "chinese": "月",
+      "pinyin": "/yuè/",
+      "meaning": "tháng, mặt trăng",
+      "exampleSentence": "今天是五月。 (Hôm nay là tháng năm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c68dm6acacakan",
+      "chinese": "有",
+      "pinyin": "/yǒu/",
+      "meaning": "có",
+      "exampleSentence": "我有一本书。 (Tôi có một cuốn sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c88dm60b5wp6d8",
+      "chinese": "有名",
+      "pinyin": "/yǒumíng/",
+      "meaning": "Nổi tiếng",
+      "exampleSentence": "这个地方很有名。 (Nơi này rất nổi tiếng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c98dm68bg20jsb",
+      "chinese": "有时候 | 有时",
+      "pinyin": "/yǒu shíhòu |yǒu shí/",
+      "meaning": "Đôi khi, có lúc",
+      "exampleSentence": "我有时候去图书馆学习。 (Đôi khi tôi đến thư viện học.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ex8dm6s7edl79r",
+      "chinese": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "meaning": "hơi, có chút",
+      "exampleSentence": "我有点儿累。 (Tôi hơi mệt.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cb8dm6pfl9i086",
+      "chinese": "有用",
+      "pinyin": "/yǒuyòng/",
+      "meaning": "Hữu ích",
+      "exampleSentence": "这本书很有用。 (Cuốn sách này rất hữu ích.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c78dm6ctzn213s",
+      "chinese": "有的",
+      "pinyin": "/yǒude/",
+      "meaning": "có cái, một số",
+      "exampleSentence": "有的喜欢茶，有的喜欢咖啡。 (Một số người thích trà, một số người thích cà phê.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ca8dm62uxm87bm",
+      "chinese": "有（一）些",
+      "pinyin": "/yǒu (yì) xiē/",
+      "meaning": "một vài, hơi",
+      "exampleSentence": "有些人来了。 (Một vài người đã đến.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007t8dm601eu1i46",
+      "chinese": "朋友",
+      "pinyin": "/péngyou/",
+      "meaning": "bạn bè",
+      "exampleSentence": "他是我朋友。 (Anh ấy là bạn của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000m8dm6mddrsjhn",
+      "chinese": "本",
+      "pinyin": "/běn/",
+      "meaning": "quyển, cuốn",
+      "exampleSentence": "我有一本书。 (Tôi có một cuốn sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000n8dm66axve8c0",
+      "chinese": "本子",
+      "pinyin": "/běnzǐ/",
+      "meaning": "vở, sổ",
+      "exampleSentence": "我的本子是新的。 (Quyển vở của tôi là mới.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004g8dm6tr9snru6",
+      "chinese": "机场",
+      "pinyin": "/jīchǎng/",
+      "meaning": "sân bay",
+      "exampleSentence": "我在机场等你。 (Tôi đợi bạn ở sân bay.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004h8dm6wjhyl0n1",
+      "chinese": "机票",
+      "pinyin": "/jīpiào/",
+      "meaning": "vé máy bay",
+      "exampleSentence": "我没有机票。 (Tôi không có vé máy bay.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005n8dm6hsdpmemv",
+      "chinese": "来",
+      "pinyin": "/lái/",
+      "meaning": "đến, lại",
+      "exampleSentence": "你来我家吗？ (Bạn đến nhà tôi không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005o8dm6e3q4q1re",
+      "chinese": "来到",
+      "pinyin": "/láidào/",
+      "meaning": "Đến, đi đến",
+      "exampleSentence": "他来到公司了。 (Anh ấy đến công ty rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000h8dm6fbmnct4y",
+      "chinese": "杯",
+      "pinyin": "/bēi/",
+      "meaning": "Ly; cốc\n\ncúp (giải thưởng)",
+      "exampleSentence": "我喝了一杯奶茶。 (Tôi đã uống 1 ly trà sữa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000i8dm67go6wbvc",
+      "chinese": "杯子",
+      "pinyin": "/bēizi/",
+      "meaning": "cốc, chén",
+      "exampleSentence": "这个杯子很漂亮。 (Cái cốc này rất đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009h8dm622m3apzk",
+      "chinese": "树",
+      "pinyin": "/shù/",
+      "meaning": "cây, cây cối",
+      "exampleSentence": "公园里有很多树。 (Trong công viên có rất nhiều cây.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dg8dm6vdapud7r",
+      "chinese": "桌子",
+      "pinyin": "/zhuōzi/",
+      "meaning": "cái bàn",
+      "exampleSentence": "桌子上有一本书。 (Trên bàn có một quyển sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ew8dm6q1uo3j7y",
+      "chinese": "椅子",
+      "pinyin": "yǐzi",
+      "meaning": "ghế",
+      "exampleSentence": "这是我的椅子。 (Đây là ghế của tôi.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00608dm6sbu0trc2",
+      "chinese": "楼",
+      "pinyin": "/lóu/",
+      "meaning": "tòa nhà, lầu",
+      "exampleSentence": "我家在二楼。 (Nhà tôi ở tầng hai.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00618dm6u2dipk7a",
+      "chinese": "楼上",
+      "pinyin": "/lóu shàng/",
+      "meaning": "Tầng trên",
+      "exampleSentence": "我哥哥在楼上睡觉。 (Anh trai tôi đang ngủ trên tầng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00628dm6w4ihp7d2",
+      "chinese": "楼下",
+      "pinyin": "/lóu xià/",
+      "meaning": "Tầng dưới",
+      "exampleSentence": "我在楼下等你。 (Tôi đang đợi bạn ở tầng dưới.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001h8dm6asgpx3ir",
+      "chinese": "次",
+      "pinyin": "/cì/",
+      "meaning": "lần, lượt",
+      "exampleSentence": "我来过中国一次。 (Tôi đã đến Trung Quốc một lần rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9003a8dm6j5wfprso",
+      "chinese": "歌",
+      "pinyin": "/gē/",
+      "meaning": "bài hát",
+      "exampleSentence": "她唱了一首歌。 (Cô ấy đã hát một bài hát.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d18dm6k5cbdsge",
+      "chinese": "正",
+      "pinyin": "/zhèng/",
+      "meaning": "đang, chính",
+      "exampleSentence": "我正吃饭呢。 (Tôi đang ăn cơm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d28dm67wcllspe",
+      "chinese": "正在",
+      "pinyin": "/zhèngzài/",
+      "meaning": "đang, hiện đang",
+      "exampleSentence": "我正在吃饭。 (Tôi đang ăn cơm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000o8dm6q0ijpsuk",
+      "chinese": "比",
+      "pinyin": "/bǐ/",
+      "meaning": "so sánh, hơn",
+      "exampleSentence": "他比我大两岁。 (Anh ấy hơn tôi hai tuổi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006d8dm6hnd88oqh",
+      "chinese": "毛",
+      "pinyin": "/máo/",
+      "meaning": "Hào, lông",
+      "exampleSentence": "这件衣服三块五毛钱。 (Bộ quần áo này ba tệ năm hào.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009i8dm6g02ogzs7",
+      "chinese": "水",
+      "pinyin": "/shuǐ/",
+      "meaning": "nước",
+      "exampleSentence": "我想喝点水。 (Tôi muốn uống chút nước.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009j8dm666sf3111",
+      "chinese": "水果",
+      "pinyin": "/shuǐguǒ/",
+      "meaning": "hoa quả, trái cây",
+      "exampleSentence": "我喜欢吃水果。 (Tôi thích ăn trái cây.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003s8dm6tujnrdpv",
+      "chinese": "汉字",
+      "pinyin": "/Hàn zì/",
+      "meaning": "chữ Hán",
+      "exampleSentence": "我喜欢写汉字。 (Tôi thích viết chữ Hán.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003r8dm6qwc9qjae",
+      "chinese": "汉语",
+      "pinyin": "/Hàn yǔ/",
+      "meaning": "tiếng Hán, tiếng Trung",
+      "exampleSentence": "他会说汉语。 (Anh ấy biết nói tiếng Hán.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007z8dm63rsfldnf",
+      "chinese": "汽车",
+      "pinyin": "/qìchē/",
+      "meaning": "Ô tô, xe hơi",
+      "exampleSentence": "他把汽车停在路边。 (Anh ấy đậu xe bên lề đường.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006e8dm6z03ostww",
+      "chinese": "没",
+      "pinyin": "/méi/",
+      "meaning": "Không có, chưa",
+      "exampleSentence": "我今天没时间。 (Hôm nay tôi không có thời gian (không rảnh).)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ee8dm67ihj5pih",
+      "chinese": "没事",
+      "pinyin": "méi shì",
+      "meaning": "Không sao, ổn",
+      "exampleSentence": "我没事，谢谢。 (Tôi không sao, cảm ơn.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006h8dm6u36jyhfx",
+      "chinese": "没事儿",
+      "pinyin": "/méi shìr/",
+      "meaning": "Không có chuyện gì, không sao đâu",
+      "exampleSentence": "没事儿，我帮你。 (Không sao đâu, tôi giúp bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006g8dm6bsfwn1ho",
+      "chinese": "没什么",
+      "pinyin": "/méi shénme/",
+      "meaning": "Không có gì",
+      "exampleSentence": "没什么好担心的。 (Không có gì đáng lo lắng cả.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006f8dm65ml9g3pw",
+      "chinese": "没关系",
+      "pinyin": "/méi guānxi/",
+      "meaning": "không sao, đừng lo",
+      "exampleSentence": "没关系，谢谢你。 (Không sao đâu, cảm ơn bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006i8dm67guif7li",
+      "chinese": "没有",
+      "pinyin": "/méi yǒu/",
+      "meaning": "Không có, chưa",
+      "exampleSentence": "我没有钱。 (Tôi không có tiền.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00an8dm6xocn8z4k",
+      "chinese": "洗",
+      "pinyin": "/xǐ/",
+      "meaning": "giặt, rửa",
+      "exampleSentence": "我在洗衣服呢。 (Tôi đang giặt quần áo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ao8dm6hka1r6u1",
+      "chinese": "洗手间",
+      "pinyin": "/xǐshǒujiān/",
+      "meaning": "nhà vệ sinh",
+      "exampleSentence": "洗手间在哪里？ (Nhà vệ sinh ở đâu?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005g8dm67tw66w4j",
+      "chinese": "渴",
+      "pinyin": "/kě/",
+      "meaning": "Khát",
+      "exampleSentence": "我有点渴了，想喝水。 (Tôi hơi khát rồi, muốn uống nước.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007u8dm6sk76aqv6",
+      "chinese": "漂亮",
+      "pinyin": "/piàoliang/",
+      "meaning": "đẹp",
+      "exampleSentence": "她长得很漂亮。 (Cô ấy rất xinh đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004f8dm6tljah128",
+      "chinese": "火车",
+      "pinyin": "/huǒchē/",
+      "meaning": "xe lửa",
+      "exampleSentence": "我坐火车去北京。 (Tôi đi tàu hỏa đến Bắc Kinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900248dm6z58s13lw",
+      "chinese": "点",
+      "pinyin": "/diǎn/",
+      "meaning": "điểm, giờ",
+      "exampleSentence": "现在三点。 (Bây giờ là ba giờ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008d8dm6htejwc3r",
+      "chinese": "热",
+      "pinyin": "/rè/",
+      "meaning": "Nóng",
+      "exampleSentence": "今天很热。 (Hôm nay trời rất nóng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800018dm6gw49s2s3",
+      "chinese": "爱",
+      "pinyin": "/ài/",
+      "meaning": "yêu, thích",
+      "exampleSentence": "我爱我的家人。 (Tôi yêu gia đình của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800028dm604uzykjw",
+      "chinese": "爱好",
+      "pinyin": "/àihào/",
+      "meaning": "sở thích, thích",
+      "exampleSentence": "你的爱好是什么？ (Sở thích của bạn là gì?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bp8dm6zqllxkvx",
+      "chinese": "爷爷",
+      "pinyin": "/yéye/",
+      "meaning": "ông nội",
+      "exampleSentence": "我爷爷很高兴。 (Ông tôi rất vui.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00du8dm6d21xr6ko",
+      "chinese": "爸爸",
+      "pinyin": "bàba",
+      "meaning": "bố, ba",
+      "exampleSentence": "我爸爸是医生。 (Bố tôi là bác sĩ.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800048dm6n61vrm59",
+      "chinese": "爸爸 | 爸",
+      "pinyin": "/bàba/",
+      "meaning": "Bố; ba",
+      "exampleSentence": "他是我的爸爸。 (Ông ấy là ba của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007k8dm6k4iqt99g",
+      "chinese": "牛奶",
+      "pinyin": "/niúnǎi/",
+      "meaning": "sữa bò",
+      "exampleSentence": "我喜欢喝牛奶。 (Tôi thích uống sữa bò.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e68dm6j5vyin3a",
+      "chinese": "狗",
+      "pinyin": "gǒu",
+      "meaning": "chó",
+      "exampleSentence": "我喜欢小狗。 (Tôi thích chó con.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ed8dm6jqr5y0os",
+      "chinese": "猫",
+      "pinyin": "māo",
+      "meaning": "mèo",
+      "exampleSentence": "我有一只猫。 (Tôi có một con mèo.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00eq8dm6w5913pgi",
+      "chinese": "玩",
+      "pinyin": "wán",
+      "meaning": "chơi, giải trí",
+      "exampleSentence": "我们一起玩吧！ (Chúng ta cùng chơi đi!)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00a88dm661lfvb5x",
+      "chinese": "玩儿",
+      "pinyin": "/wánr/",
+      "meaning": "Chơi",
+      "exampleSentence": "孩子们喜欢玩儿游戏。 (Bọn trẻ thích chơi trò chơi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00b08dm62tbtnpk8",
+      "chinese": "现在",
+      "pinyin": "/xiànzài/",
+      "meaning": "bây giờ",
+      "exampleSentence": "你现在有空吗？ (Bây giờ bạn có rảnh không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800098dm6w03ozokb",
+      "chinese": "班",
+      "pinyin": "/bān/",
+      "meaning": "lớp, ca",
+      "exampleSentence": "我们班有很多人。 (Lớp chúng tôi có rất nhiều người.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008a8dm683j75rtj",
+      "chinese": "球",
+      "pinyin": "/qiú/",
+      "meaning": "quả bóng, hình cầu",
+      "exampleSentence": "我喜欢踢球。 (Tôi thích đá bóng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00948dm65y5jw2fb",
+      "chinese": "生日",
+      "pinyin": "/shēngrì/",
+      "meaning": "sinh nhật",
+      "exampleSentence": "我的生日是明天。 (Sinh nhật của tôi là ngày mai.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00938dm6cuvfaurz",
+      "chinese": "生气",
+      "pinyin": "/shēng qì/",
+      "meaning": "Tức giận, giận dỗi",
+      "exampleSentence": "别生气，这没什么大不了的。 (Đừng giận, chuyện này không có gì to tát cả.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00928dm60omc016n",
+      "chinese": "生病",
+      "pinyin": "/shēng bìng/",
+      "meaning": "ốm, bị bệnh",
+      "exampleSentence": "妈妈生病了。 (Mẹ bị ốm rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00c58dm6g4j47og6",
+      "chinese": "用",
+      "pinyin": "/yòng/",
+      "meaning": "Dùng, sử dụng",
+      "exampleSentence": "我可以用你的笔吗？ (Tôi có thể dùng bút của bạn không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900258dm6itrafqm1",
+      "chinese": "电",
+      "pinyin": "/diàn/",
+      "meaning": "Điện, gọi điện",
+      "exampleSentence": "手机没电了，我得充电。 (Điện thoại hết pin rồi, tôi phải sạc pin.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900298dm6sf2jeh1a",
+      "chinese": "电影",
+      "pinyin": "/diànyǐng/",
+      "meaning": "phim, điện ảnh",
+      "exampleSentence": "我喜欢看电影。 (Tôi thích xem phim.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002a8dm6q5sscw0p",
+      "chinese": "电影院",
+      "pinyin": "/diànyǐngyuàn/",
+      "meaning": "rạp chiếu phim",
+      "exampleSentence": "我们去电影院。 (Chúng ta đi rạp chiếu phim.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900278dm65v4knr1y",
+      "chinese": "电脑",
+      "pinyin": "/diànnǎo/",
+      "meaning": "máy tính",
+      "exampleSentence": "我没有电脑。 (Tôi không có máy tính.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e28dm6wlvxhpid",
+      "chinese": "电视",
+      "pinyin": "diàn shì",
+      "meaning": "ti vi, truyền hình",
+      "exampleSentence": "我喜欢看电视。 (Tôi thích xem TV.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900288dm651mqzg7w",
+      "chinese": "电视 | 电视机",
+      "pinyin": "/diànshì | diànshì jī/",
+      "meaning": "Tivi",
+      "exampleSentence": "爸爸在看电视。 (Bố đang xem tivi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900268dm6jrzo564m",
+      "chinese": "电话",
+      "pinyin": "/diànhuà/",
+      "meaning": "điện thoại",
+      "exampleSentence": "我有一个电话。 (Tôi có một cái điện thoại.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00768dm6serwox05",
+      "chinese": "男",
+      "pinyin": "/nán/",
+      "meaning": "nam, đàn ông",
+      "exampleSentence": "他是一个男老师。 (Anh ấy là một giáo viên nam.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00798dm6zlg2n4yx",
+      "chinese": "男人",
+      "pinyin": "/nánrén/",
+      "meaning": "Đàn ông",
+      "exampleSentence": "那个男人是我哥哥。 (Người đàn ông đó là anh trai tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00778dm6z9vhlco9",
+      "chinese": "男孩儿",
+      "pinyin": "/nánháir/",
+      "meaning": "bé trai, con trai",
+      "exampleSentence": "那个男孩儿很高。 (Cậu bé đó rất cao.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00788dm6o71r2cnq",
+      "chinese": "男朋友",
+      "pinyin": "/nánpéngyou/",
+      "meaning": "bạn trai",
+      "exampleSentence": "她有男朋友了。 (Cô ấy có bạn trai rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007a8dm6j2h3zom0",
+      "chinese": "男生",
+      "pinyin": "/nánshēng/",
+      "meaning": "Học sinh nam",
+      "exampleSentence": "我们班有很多男生。 (Lớp chúng tôi có rất nhiều bạn nam.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000s8dm60upo381t",
+      "chinese": "病",
+      "pinyin": "/bìng/",
+      "meaning": "bệnh, ốm",
+      "exampleSentence": "我生病了，要休息。 (Tôi bị ốm rồi, cần nghỉ ngơi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000t8dm64vll2dk5",
+      "chinese": "病人",
+      "pinyin": "/bìngrén/",
+      "meaning": "Bệnh nhân",
+      "exampleSentence": "医生正在给病人看病。 (Bác sĩ đang khám bệnh cho bệnh nhân.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800068dm6sxalva1o",
+      "chinese": "白",
+      "pinyin": "/bái/",
+      "meaning": "trắng, vô ích",
+      "exampleSentence": "若不认真准备，此前努力便都白费。 (Nếu không chuẩn bị kỹ lưỡng, mọi nỗ lực trước đó sẽ trở nên vô ích.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800078dm6ffdfb5sn",
+      "chinese": "白天",
+      "pinyin": "/báitiān/",
+      "meaning": "ban ngày",
+      "exampleSentence": "我白天工作。 (Tôi làm việc vào ban ngày.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e800088dm638tdhjqa",
+      "chinese": "百",
+      "pinyin": "/bǎi/",
+      "meaning": "trăm",
+      "exampleSentence": "这里有一百本书。 (Ở đây có một trăm cuốn sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001v8dm6q4ztwg5p",
+      "chinese": "的",
+      "pinyin": "/de/",
+      "meaning": "của, trợ từ",
+      "exampleSentence": "这是我的书。 (Đây là sách của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005a8dm60b2pr87c",
+      "chinese": "看",
+      "pinyin": "/kàn/",
+      "meaning": "nhìn, xem, đọc",
+      "exampleSentence": "我喜欢看书。 (Tôi thích đọc sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005c8dm646aomyiz",
+      "chinese": "看到",
+      "pinyin": "/kàndào/",
+      "meaning": "Nhìn thấy",
+      "exampleSentence": "我在街上看到一只小猫。 (Tôi nhìn thấy một con mèo nhỏ trên đường.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005b8dm6dani41mq",
+      "chinese": "看病",
+      "pinyin": "/kàn bìng/",
+      "meaning": "khám bệnh",
+      "exampleSentence": "我去看病了。 (Tôi đã đi khám bệnh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005d8dm6d2doi45u",
+      "chinese": "看见",
+      "pinyin": "/kànjiàn/",
+      "meaning": "nhìn thấy",
+      "exampleSentence": "我看见他了。 (Tôi đã nhìn thấy anh ấy.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cz8dm6eguggr9c",
+      "chinese": "真",
+      "pinyin": "/zhēn/",
+      "meaning": "thật, thật sự",
+      "exampleSentence": "今天真热。 (Hôm nay nóng thật.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d08dm6m2pcni0f",
+      "chinese": "真的",
+      "pinyin": "/zhēn de/",
+      "meaning": "Thật sự, thực sự",
+      "exampleSentence": "你真的要去吗？ (Bạn thật sự muốn đi à?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cy8dm6klfhaqxa",
+      "chinese": "着",
+      "pinyin": "/zhe/",
+      "meaning": "đang, -ing",
+      "exampleSentence": "门开着呢。 (Cửa đang mở.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009k8dm6ucuoui6g",
+      "chinese": "睡",
+      "pinyin": "/shuì/",
+      "meaning": "ngủ",
+      "exampleSentence": "我想去睡了。 (Tôi muốn đi ngủ rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009l8dm6898skfcl",
+      "chinese": "睡觉",
+      "pinyin": "/shuìjiào/",
+      "meaning": "ngủ",
+      "exampleSentence": "他喜欢睡觉。 (Anh ấy thích ngủ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d48dm6dd3c3oap",
+      "chinese": "知识",
+      "pinyin": "/zhīshi/",
+      "meaning": "Kiến thức, tri thức",
+      "exampleSentence": "学习新知识是很重要的。 (Học hỏi kiến thức mới là rất quan trọng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00d38dm6dbm8a3mw",
+      "chinese": "知道",
+      "pinyin": "/zhī dào/",
+      "meaning": "biết, hiểu",
+      "exampleSentence": "你知道他吗？ (Bạn có biết anh ấy không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001f8dm6g7o3niat",
+      "chinese": "穿",
+      "pinyin": "/chuān/",
+      "meaning": "mặc, đi",
+      "exampleSentence": "她喜欢穿裙子。 (Cô ấy thích mặc váy.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cq8dm6qmomdfk2",
+      "chinese": "站",
+      "pinyin": "/zhàn/",
+      "meaning": "ga, trạm",
+      "exampleSentence": "这是哪一站？ (Đây là ga nào?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00b98dm66lh3kkrk",
+      "chinese": "笑",
+      "pinyin": "/xiào/",
+      "meaning": "cười",
+      "exampleSentence": "他笑得很开心。 (Anh ấy cười rất vui vẻ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900238dm6o1x4bnct",
+      "chinese": "第 （第二）",
+      "pinyin": "/dì (dì èr)/",
+      "meaning": "tiền tố số thứ tự",
+      "exampleSentence": "这是第一个。 (Đây là cái đầu tiên.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001w8dm64sj4xhaf",
+      "chinese": "等",
+      "pinyin": "/děng/",
+      "meaning": "đợi, vân vân",
+      "exampleSentence": "我在等你吃饭。 (Tôi đang đợi bạn ăn cơm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006o8dm6s2pwl0w5",
+      "chinese": "米饭",
+      "pinyin": "/mǐfàn/",
+      "meaning": "Cơm trắng",
+      "exampleSentence": "我喜欢吃米饭。 (Tôi thích ăn cơm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005t8dm6n0o9n4ec",
+      "chinese": "累",
+      "pinyin": "/lèi/",
+      "meaning": "mệt, mệt mỏi",
+      "exampleSentence": "我今天很累。 (Hôm nay tôi rất mệt.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003c8dm63a56sqia",
+      "chinese": "给",
+      "pinyin": "/gěi/",
+      "meaning": "cho, đưa, vì",
+      "exampleSentence": "我给你打电话。 (Tôi sẽ gọi điện cho bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ac8dm61bmh72je",
+      "chinese": "网上",
+      "pinyin": "/wǎngshàng/",
+      "meaning": "trực tuyến, trên mạng",
+      "exampleSentence": "我在网上买东西。 (Tôi mua đồ trên mạng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ad8dm6a6xvnvq7",
+      "chinese": "网友",
+      "pinyin": "/wǎngyǒu/",
+      "meaning": "Bạn mạng, cư dân mạng",
+      "exampleSentence": "我的网友不但聪明而且很善良。 (Bạn trên mạng của tôi không những thông minh mà còn rất tốt bụng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005p8dm619a8jq2t",
+      "chinese": "老",
+      "pinyin": "/lǎo/",
+      "meaning": "Già, cũ",
+      "exampleSentence": "他老是忘记我的名字。 (Anh ấy luôn quên tên tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005q8dm6evremcvn",
+      "chinese": "老人",
+      "pinyin": "/lǎorén/",
+      "meaning": "Người già",
+      "exampleSentence": "公园里有很多老人散步。 (Trong công viên có rất nhiều người già đi dạo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005r8dm61nxxx5eo",
+      "chinese": "老师",
+      "pinyin": "/lǎoshī/",
+      "meaning": "giáo viên",
+      "exampleSentence": "他是我的老师。 (Anh ấy là giáo viên của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005e8dm653jodj0e",
+      "chinese": "考",
+      "pinyin": "/kǎo/",
+      "meaning": "thi, kiểm tra",
+      "exampleSentence": "我要考汉语。 (Tôi muốn thi tiếng Hán.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005f8dm6kzq15ipm",
+      "chinese": "考试",
+      "pinyin": "/kǎoshì/",
+      "meaning": "thi, kiểm tra",
+      "exampleSentence": "她正在认真准备考试。 (Cô ấy đang nghiêm túc chuẩn bị cho kỳ thi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008j8dm6jqrc4cyf",
+      "chinese": "肉",
+      "pinyin": "/ròu/",
+      "meaning": "thịt",
+      "exampleSentence": "今天的肉很好吃。 (Thịt hôm nay rất ngon.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007f8dm6tlpr9mp8",
+      "chinese": "能",
+      "pinyin": "/néng/",
+      "meaning": "có thể",
+      "exampleSentence": "我能说汉语。 (Tôi có thể nói tiếng Trung.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00448dm6sk1wrncz",
+      "chinese": "花",
+      "pinyin": "/huā/",
+      "meaning": "tiêu, dùng",
+      "exampleSentence": "我花钱买书。 (Tôi tiêu tiền mua sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00em8dm6cq99a4w9",
+      "chinese": "苹果",
+      "pinyin": "píngguǒ",
+      "meaning": "táo",
+      "exampleSentence": "我想吃苹果。 (Tôi muốn ăn táo.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900108dm61wkju5kb",
+      "chinese": "茶",
+      "pinyin": "/chá/",
+      "meaning": "trà, chè",
+      "exampleSentence": "你想喝茶吗？ (Bạn có muốn uống trà không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9000z8dm65gfgu9bn",
+      "chinese": "菜",
+      "pinyin": "/cài/",
+      "meaning": "món ăn, rau",
+      "exampleSentence": "我喜欢吃中国菜。 (Tôi thích ăn món ăn Trung Quốc.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bh8dm6nzkswtk0",
+      "chinese": "行",
+      "pinyin": "/xíng/",
+      "meaning": "Đi, được",
+      "exampleSentence": "这个计划应该行得通。 (Kế hoạch này chắc chắn sẽ thành công.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bt8dm6e8hgyigk",
+      "chinese": "衣服",
+      "pinyin": "/yīfu/",
+      "meaning": "quần áo",
+      "exampleSentence": "这件衣服很漂亮。 (Chiếc áo này rất đẹp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00al8dm6tfr638ko",
+      "chinese": "西",
+      "pinyin": "/xī/",
+      "meaning": "Tây",
+      "exampleSentence": "火车站的西边有一个公园。 (Phía tây nhà ga có một công viên.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00am8dm6swhti4yi",
+      "chinese": "西边",
+      "pinyin": "/xībiān/",
+      "meaning": "",
+      "exampleSentence": "",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bo8dm6zq2n54a2",
+      "chinese": "要（动）",
+      "pinyin": "/yào/",
+      "meaning": "muốn, cần",
+      "exampleSentence": "我要去中国。 (Tôi muốn đi Trung Quốc.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004r8dm6leo03w49",
+      "chinese": "见",
+      "pinyin": "/jiàn/",
+      "meaning": "thấy, gặp",
+      "exampleSentence": "我们明天见。 (Chúng ta ngày mai gặp.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004s8dm6g5x2qqei",
+      "chinese": "见面",
+      "pinyin": "/jiànmiàn/",
+      "meaning": "Gặp mặt, gặp gỡ",
+      "exampleSentence": "我想跟你见面聊聊。 (Tôi muốn gặp bạn để nói chuyện.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00558dm6cy3u9eo7",
+      "chinese": "觉得",
+      "pinyin": "/juéde/",
+      "meaning": "cảm thấy, nghĩ",
+      "exampleSentence": "我觉得很好。 (Tôi cảm thấy rất tốt.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008g8dm6msc252bb",
+      "chinese": "认真",
+      "pinyin": "/rènzhēn/",
+      "meaning": "Nghiêm túc, chăm chỉ",
+      "exampleSentence": "他认真地听老师讲课。 (Anh ấy chăm chú nghe giáo viên giảng bài.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008f8dm6pqm0b0yb",
+      "chinese": "认识",
+      "pinyin": "/rènshi/",
+      "meaning": "Biết, quen",
+      "exampleSentence": "很高兴认识你。 (Rất vui được làm quen với bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004k8dm6hdxk72uq",
+      "chinese": "记",
+      "pinyin": "/jì/",
+      "meaning": "nhớ, ghi",
+      "exampleSentence": "请记住我说的话。 (Xin hãy nhớ những gì tôi đã nói.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004m8dm6akz0j7bh",
+      "chinese": "记住",
+      "pinyin": "/jìzhù/",
+      "meaning": "Nhớ; ghi nhớ",
+      "exampleSentence": "请记住这个电话号码。 (Hãy nhớ số điện thoại này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004l8dm67x1omkqg",
+      "chinese": "记得",
+      "pinyin": "/jìde/",
+      "meaning": "nhớ, ghi nhớ",
+      "exampleSentence": "你记得我的名字吗？ (Bạn có nhớ tên tôi không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00998dm6c97ze5jq",
+      "chinese": "试",
+      "pinyin": "/shì/",
+      "meaning": "thử, kiểm tra",
+      "exampleSentence": "我想试一下这件衣服。 (Tôi muốn thử bộ quần áo này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00458dm6ouydlmfq",
+      "chinese": "话",
+      "pinyin": "/huà/",
+      "meaning": "Lời nói; ngôn từ",
+      "exampleSentence": "她的话让我很高兴。 (Lời của cô ấy làm tôi rất vui.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009m8dm6zrfbr0ak",
+      "chinese": "说",
+      "pinyin": "/shuō/",
+      "meaning": "nói, kể",
+      "exampleSentence": "我说汉语。 (Tôi nói tiếng Trung.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009n8dm62v7m2sqs",
+      "chinese": "说话",
+      "pinyin": "/shuōhuà/",
+      "meaning": "nói chuyện",
+      "exampleSentence": "请不要说话。 (Xin đừng nói chuyện.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00858dm6au22inmr",
+      "chinese": "请",
+      "pinyin": "/qǐng/",
+      "meaning": "xin mời, làm ơn",
+      "exampleSentence": "请你帮我。 (Xin hãy giúp tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00868dm6qsq1tv0g",
+      "chinese": "请假",
+      "pinyin": "/qǐngjià/",
+      "meaning": "Xin nghỉ phép",
+      "exampleSentence": "他生病了，所以请假了。 (Anh ấy bị ốm nên đã xin nghỉ phép.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00898dm623hy8xn3",
+      "chinese": "请坐",
+      "pinyin": "/qǐng zuò/",
+      "meaning": "Mời ngồi",
+      "exampleSentence": "欢迎光临，请坐。 (Chào mừng quý khách, mời ngồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00878dm616ldsqa8",
+      "chinese": "请进",
+      "pinyin": "/qǐng jìn/",
+      "meaning": "Mời vào",
+      "exampleSentence": "请进，大家都在等你。 (Mời vào, mọi người đang chờ bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00888dm6texbjbrd",
+      "chinese": "请问",
+      "pinyin": "/qǐngwèn/",
+      "meaning": "Xin hỏi",
+      "exampleSentence": "请问，洗手间在哪里？ (Xin hỏi, nhà vệ sinh ở đâu?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002h8dm68w9wgic3",
+      "chinese": "读",
+      "pinyin": "/dú/",
+      "meaning": "đọc, học",
+      "exampleSentence": "我读一本书。 (Tôi đọc một cuốn sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002i8dm6c1bw9stc",
+      "chinese": "读书",
+      "pinyin": "/dúshū/",
+      "meaning": "đọc sách, học",
+      "exampleSentence": "我喜欢读书。 (Tôi thích đọc sách.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005h8dm6e7ibr3s9",
+      "chinese": "课",
+      "pinyin": "/kè/",
+      "meaning": "bài học, tiết học",
+      "exampleSentence": "今天有中文课。 (Hôm nay có tiết học tiếng Trung.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005j8dm68d8v0x2u",
+      "chinese": "课文",
+      "pinyin": "/kèwén/",
+      "meaning": "Bài khóa, văn bản bài học",
+      "exampleSentence": "这篇课文有点难。 (Bài khóa này hơi khó.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005i8dm61my1gzxx",
+      "chinese": "课本",
+      "pinyin": "/kèběn/",
+      "meaning": "Sách giáo khoa",
+      "exampleSentence": "请把你的课本打开。 (Xin hãy mở sách giáo khoa của bạn ra.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008y8dm6vz4079wz",
+      "chinese": "谁",
+      "pinyin": "/shéi/",
+      "meaning": "ai",
+      "exampleSentence": "谁是你的老师？ (Ai là giáo viên của bạn?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00bb8dm6vvsa2uko",
+      "chinese": "谢谢",
+      "pinyin": "/xièxie/",
+      "meaning": "cảm ơn",
+      "exampleSentence": "谢谢你的帮助。 (Cảm ơn sự giúp đỡ của bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003i8dm69jdv2gyo",
+      "chinese": "贵",
+      "pinyin": "/guì/",
+      "meaning": "đắt, quý",
+      "exampleSentence": "这个手机很贵。 (Chiếc điện thoại này rất đắt.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dj8dm62n44h984",
+      "chinese": "走",
+      "pinyin": "/zǒu/",
+      "meaning": "đi, bước",
+      "exampleSentence": "我们一起走吧。 (Chúng ta cùng đi đi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dk8dm6x3hxqch8",
+      "chinese": "走路",
+      "pinyin": "/zǒu lù/",
+      "meaning": "đi bộ",
+      "exampleSentence": "我喜欢走路。 (Tôi thích đi bộ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007w8dm674eoj1b9",
+      "chinese": "起",
+      "pinyin": "/qǐ/",
+      "meaning": "Dậy, bắt đầu, vụ",
+      "exampleSentence": "我每天早上六点半起。 (Tôi thức dậy lúc sáu giờ rưỡi mỗi sáng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007x8dm6juk0hudb",
+      "chinese": "起床",
+      "pinyin": "/qǐchuáng/",
+      "meaning": "thức dậy",
+      "exampleSentence": "我七点起床。 (Tôi thức dậy lúc bảy giờ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007y8dm67d8vbh9n",
+      "chinese": "起来",
+      "pinyin": "/qǐlái/",
+      "meaning": "đứng dậy, lên",
+      "exampleSentence": "请你站起来。 (Xin mời bạn đứng dậy.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dx8dm6xmzy9fxg",
+      "chinese": "超市",
+      "pinyin": "chāo shì",
+      "meaning": "siêu thị",
+      "exampleSentence": "我去超市买菜。 (Tôi đi siêu thị mua rau.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007s8dm620lnowia",
+      "chinese": "跑",
+      "pinyin": "/pǎo/",
+      "meaning": "chạy",
+      "exampleSentence": "小狗跑走了。 (Chú chó con đã chạy đi mất rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003d8dm6snmmtxl4",
+      "chinese": "跟",
+      "pinyin": "/gēn/",
+      "meaning": "với, và, theo",
+      "exampleSentence": "我跟他一起去。 (Tôi đi cùng anh ấy.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00638dm6ypn4sfdf",
+      "chinese": "路",
+      "pinyin": "/lù/",
+      "meaning": "đường, lộ",
+      "exampleSentence": "这条路很长。 (Con đường này rất dài.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00658dm6u0nzptv8",
+      "chinese": "路上",
+      "pinyin": "/lùshàng/",
+      "meaning": "trên đường",
+      "exampleSentence": "路上车很多。 (Trên đường có rất nhiều xe.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00648dm6a6dpeadn",
+      "chinese": "路口",
+      "pinyin": "/lùkǒu/",
+      "meaning": "Ngã tư, giao lộ",
+      "exampleSentence": "请在下一个路口左转。 (Xin hãy rẽ trái ở ngã tư tiếp theo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb008z8dm6d6ir5fy7",
+      "chinese": "身上",
+      "pinyin": "/shēnshang/",
+      "meaning": "Trên người",
+      "exampleSentence": "你身上有钱吗？ (Bạn có tiền trong người không?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00908dm6dzhok03e",
+      "chinese": "身体",
+      "pinyin": "/shēntǐ/",
+      "meaning": "cơ thể, sức khỏe",
+      "exampleSentence": "他的身体很好。 (Sức khỏe của anh ấy rất tốt.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900168dm6yekd3rl9",
+      "chinese": "车",
+      "pinyin": "/chē/",
+      "meaning": "xe",
+      "exampleSentence": "我有一辆车。 (Tôi có một chiếc xe hơi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900188dm69jnbze1s",
+      "chinese": "车上",
+      "pinyin": "/chē shàng/",
+      "meaning": "Trên xe",
+      "exampleSentence": "她在车上学英语。 (Cô ấy học tiếng Anh trên xe.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900178dm6issv95fi",
+      "chinese": "车票",
+      "pinyin": "/chēpiào/",
+      "meaning": "Vé xe",
+      "exampleSentence": "快过年了，你买火车票了吗？ (Tết sắp đến rồi, bạn đã mua vé tàu về nhà chưa?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900198dm657pgvt3r",
+      "chinese": "车站",
+      "pinyin": "/chēzhàn/",
+      "meaning": "bến xe, nhà ga",
+      "exampleSentence": "车站就在前面。 (Bến xe ở ngay phía trước.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dv8dm697nnaxa5",
+      "chinese": "边",
+      "pinyin": "biān",
+      "meaning": "bên, phía",
+      "exampleSentence": "我家在河边。 (Nhà tôi ở ven sông.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003m8dm6rpfr4cjf",
+      "chinese": "过",
+      "pinyin": "/guò/",
+      "meaning": "qua, đi qua",
+      "exampleSentence": "我要过马路。 (Tôi muốn băng qua đường.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003n8dm6dyn5jekc",
+      "chinese": "还",
+      "pinyin": "/hái/",
+      "meaning": "vẫn, còn, cũng",
+      "exampleSentence": "我还会说汉语。 (Tôi còn biết nói tiếng Hán.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00478dm6fc6v586o",
+      "chinese": "还",
+      "pinyin": "/huán/",
+      "meaning": "vẫn, còn, cũng",
+      "exampleSentence": "我还会说汉语。 (Tôi còn biết nói tiếng Hán.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003o8dm645ujyl2d",
+      "chinese": "还是",
+      "pinyin": "/hái shì/",
+      "meaning": "hay là, vẫn",
+      "exampleSentence": "你喝咖啡还是茶？ (Bạn uống cà phê hay trà?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea003p8dm6keycx762",
+      "chinese": "还有",
+      "pinyin": "/hái yǒu/",
+      "meaning": "Vẫn; còn; vẫn còn",
+      "exampleSentence": "我家里还有两只猫。 (Nhà tôi còn có hai con mèo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ct8dm6riejnris",
+      "chinese": "这",
+      "pinyin": "/zhè/",
+      "meaning": "này, đây",
+      "exampleSentence": "这是我的老师。 (Đây là giáo viên của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ez8dm6k82fc3vl",
+      "chinese": "这个",
+      "pinyin": "zhège",
+      "meaning": "cái này",
+      "exampleSentence": "这个多少钱？ (Cái này bao nhiêu tiền?)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cx8dm6cfzom8hd",
+      "chinese": "这些",
+      "pinyin": "/zhèxiē/",
+      "meaning": "những cái này",
+      "exampleSentence": "这些是我的朋友。 (Đây là những người bạn của tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cw8dm6pfa1g8oc",
+      "chinese": "这儿",
+      "pinyin": "/zhèr/",
+      "meaning": "ở đây, chỗ này",
+      "exampleSentence": "我在这儿等你。 (Tôi đợi bạn ở đây.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cu8dm6zxc7astg",
+      "chinese": "这边",
+      "pinyin": "/zhèbiān/",
+      "meaning": "bên này, đây",
+      "exampleSentence": "请来这边。 (Xin mời sang bên này.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cv8dm68rn8522x",
+      "chinese": "这里",
+      "pinyin": "/zhè lǐ/",
+      "meaning": "ở đây, chỗ này",
+      "exampleSentence": "我在这里工作。 (Tôi làm việc ở đây.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00508dm6vpqn1u4w",
+      "chinese": "进",
+      "pinyin": "/jìn/",
+      "meaning": "vào, đi vào",
+      "exampleSentence": "他进了商店。 (Anh ấy đã vào cửa hàng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00528dm6z88kko9z",
+      "chinese": "进去",
+      "pinyin": "/jìn qù/",
+      "meaning": "vào đó, đi vào",
+      "exampleSentence": "我们一起进去。 (Chúng ta cùng vào đi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00518dm6fhgjuu6r",
+      "chinese": "进来",
+      "pinyin": "/jìn lái/",
+      "meaning": "vào đây, đi vào",
+      "exampleSentence": "请你快进来。 (Mời bạn mau vào.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00cg8dm6qr1yof2u",
+      "chinese": "远",
+      "pinyin": "/yuǎn/",
+      "meaning": "xa",
+      "exampleSentence": "我家很远。 (Nhà tôi rất xa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb009p8dm6q4dbj8n8",
+      "chinese": "送",
+      "pinyin": "/sòng/",
+      "meaning": "tặng, gửi, đưa",
+      "exampleSentence": "我送他一个礼物。 (Tôi tặng anh ấy một món quà.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00708dm68r785itv",
+      "chinese": "那",
+      "pinyin": "/nà/",
+      "meaning": "đó, vậy",
+      "exampleSentence": "那是什么？ (Đó là gì?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00eh8dm6rn5sswi2",
+      "chinese": "那个",
+      "pinyin": "nàge",
+      "meaning": "cái đó",
+      "exampleSentence": "我喜欢那个。 (Tôi thích cái đó.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00748dm6dd3urdk3",
+      "chinese": "那些",
+      "pinyin": "/nàxiē/",
+      "meaning": "những đó",
+      "exampleSentence": "那些书很旧。 (Những cuốn sách đó rất cũ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00738dm6iipl3wfq",
+      "chinese": "那儿",
+      "pinyin": "/nàr/",
+      "meaning": "ở đó",
+      "exampleSentence": "我住在那儿。 (Tôi sống ở đó.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00718dm6k4hgm73u",
+      "chinese": "那边",
+      "pinyin": "/nàbiān/",
+      "meaning": "bên đó",
+      "exampleSentence": "书在那边。 (Sách ở đằng kia.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00728dm6wrb8ycye",
+      "chinese": "那里",
+      "pinyin": "/nà lǐ/",
+      "meaning": "ở đó",
+      "exampleSentence": "他在那里工作。 (Anh ấy làm việc ở đó.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002g8dm61k0jvgta",
+      "chinese": "都",
+      "pinyin": "/dōu/",
+      "meaning": "đều, tất cả",
+      "exampleSentence": "我们都是学生。 (Chúng tôi đều là học sinh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005v8dm6qhj4671q",
+      "chinese": "里",
+      "pinyin": "/lǐ/",
+      "meaning": "trong, bên trong",
+      "exampleSentence": "书在包里。 (Sách ở trong túi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005w8dm6a14racfs",
+      "chinese": "里边",
+      "pinyin": "/lǐbian/",
+      "meaning": "Bên trong",
+      "exampleSentence": "你在里边等我。 (Bạn đợi tôi ở bên trong nhé.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dc8dm6uhd8vkmb",
+      "chinese": "重",
+      "pinyin": "/zhòng/",
+      "meaning": "Coi trọng, nghiêm trọng",
+      "exampleSentence": "我们应该重视环境保护。 (Chúng ta nên coi trọng việc bảo vệ môi trường.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00dd8dm6ml8kafk5",
+      "chinese": "重要",
+      "pinyin": "/zhòngyào/",
+      "meaning": "quan trọng",
+      "exampleSentence": "学习中文很重要。 (Học tiếng Trung rất quan trọng.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00838dm69ysm2xea",
+      "chinese": "钱",
+      "pinyin": "/qián/",
+      "meaning": "tiền",
+      "exampleSentence": "我没有钱。 (Tôi không có tiền.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00848dm6pm3mm6k2",
+      "chinese": "钱包",
+      "pinyin": "/qiánbāo/",
+      "meaning": "Ví tiền, bóp tiền",
+      "exampleSentence": "我的钱包不见了。 (Ví tiền của tôi bị mất rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9001j8dm6berviivo",
+      "chinese": "错",
+      "pinyin": "/cuò/",
+      "meaning": "sai, nhầm",
+      "exampleSentence": "这个字写错了。 (Chữ này viết sai rồi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006k8dm6ivf9uhn9",
+      "chinese": "门",
+      "pinyin": "/mén/",
+      "meaning": "cửa, cổng",
+      "exampleSentence": "门在左边。 (Cửa ở bên trái.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006l8dm6bxu0awk9",
+      "chinese": "门口",
+      "pinyin": "/ménkǒu/",
+      "meaning": "cửa ra vào",
+      "exampleSentence": "我在门口等你。 (Tôi đợi bạn ở cửa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006m8dm6gj2l2gol",
+      "chinese": "门票",
+      "pinyin": "/ménpiào/",
+      "meaning": "vé vào cửa",
+      "exampleSentence": "门票多少钱？ (Vé vào cửa bao nhiêu tiền?)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb00ag8dm66celg4b0",
+      "chinese": "问",
+      "pinyin": "/wèn/",
+      "meaning": "hỏi",
+      "exampleSentence": "我问一个问题。 (Tôi hỏi một câu hỏi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00es8dm6x1iogoqc",
+      "chinese": "问题",
+      "pinyin": "wèn tí",
+      "meaning": "câu hỏi, vấn đề",
+      "exampleSentence": "我没有问题。 (Tôi không có vấn đề gì.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004q8dm6ofg6ly1a",
+      "chinese": "间",
+      "pinyin": "/jiān/",
+      "meaning": "gian, phòng (lượng từ)",
+      "exampleSentence": "这间屋子很小。 (Căn phòng này rất nhỏ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88eb007d8dm6j7dnekso",
+      "chinese": "难",
+      "pinyin": "/nán/",
+      "meaning": "Khó, khó khăn",
+      "exampleSentence": "这个问题太难了，我不会。 (Vấn đề này khó quá, tôi không biết làm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00ce8dm61aduyqkk",
+      "chinese": "雨",
+      "pinyin": "/yǔ/",
+      "meaning": "mưa",
+      "exampleSentence": "明天会下雨。 (Ngày mai trời sẽ mưa.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00eu8dm6xw9tfg0i",
+      "chinese": "雪",
+      "pinyin": "xuě",
+      "meaning": "tuyết",
+      "exampleSentence": "外面有很多雪。 (Bên ngoài có rất nhiều tuyết.)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea005y8dm6bwm3psu2",
+      "chinese": "零",
+      "pinyin": "/líng/",
+      "meaning": "không",
+      "exampleSentence": "现在是零度。 (Bây giờ là không độ.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002z8dm6s62pqyca",
+      "chinese": "非常",
+      "pinyin": "/fēicháng/",
+      "meaning": "rất, vô cùng",
+      "exampleSentence": "他非常高兴。 (Anh ấy rất vui.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006p8dm68av41ig8",
+      "chinese": "面包",
+      "pinyin": "/miànbāo/",
+      "meaning": "Bánh mì",
+      "exampleSentence": "我买了面包。 (Tôi đã mua bánh mì.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea006q8dm6vc4z24bb",
+      "chinese": "面条儿",
+      "pinyin": "/miàntiáor/",
+      "meaning": "Mì sợi",
+      "exampleSentence": "我喜欢吃面条儿。 (Tôi thích ăn mì.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00br8dm6x46odyua",
+      "chinese": "页",
+      "pinyin": "/yè/",
+      "meaning": "trang (lượng từ)",
+      "exampleSentence": "请翻到下一页。 (Xin hãy lật sang trang tiếp theo.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900318dm6jjdaifia",
+      "chinese": "风",
+      "pinyin": "/fēng/",
+      "meaning": "Gió",
+      "exampleSentence": "窗户被风吹开了。 (Cửa sổ bị gió thổi mở ra.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002x8dm6aaj9xlvk",
+      "chinese": "飞",
+      "pinyin": "/fēi/",
+      "meaning": "bay",
+      "exampleSentence": "飞机飞得很快。 (Máy bay bay rất nhanh.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002y8dm6d4m8v4ct",
+      "chinese": "飞机",
+      "pinyin": "/fēijī/",
+      "meaning": "máy bay",
+      "exampleSentence": "我喜欢坐飞机。 (Tôi thích đi máy bay.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002q8dm68jj4uwqp",
+      "chinese": "饭",
+      "pinyin": "/fàn/",
+      "meaning": "cơm, bữa ăn",
+      "exampleSentence": "我们吃饭吧。 (Chúng ta ăn cơm thôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002r8dm62vv3jtf4",
+      "chinese": "饭店",
+      "pinyin": "/fàndiàn/",
+      "meaning": "nhà hàng, khách sạn",
+      "exampleSentence": "我们去饭店吃饭。 (Chúng ta đi nhà hàng ăn cơm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ec00e98dm60k0iz8nu",
+      "chinese": "饺子",
+      "pinyin": "jiǎo zǐ",
+      "meaning": "há cảo",
+      "exampleSentence": "我很喜欢吃饺子。 (Tôi rất thích ăn há cảo)",
+      "notes": "Cấp 1"
+    },
+    {
+      "id": "cmqvh88e9002n8dm6im2zxiet",
+      "chinese": "饿",
+      "pinyin": "/è/",
+      "meaning": "Đói",
+      "exampleSentence": "我有点饿了，想吃饭。 (Tôi hơi đói rồi, muốn ăn cơm.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00688dm60bypjem8",
+      "chinese": "马上",
+      "pinyin": "/mǎshàng/",
+      "meaning": "Ngay lập tức",
+      "exampleSentence": "请你马上告诉我。 (Xin hãy nói cho tôi biết ngay lập tức.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea00678dm6qqfwznbp",
+      "chinese": "马路",
+      "pinyin": "/mǎlù/",
+      "meaning": "Đường, đường phố",
+      "exampleSentence": "请小心地过马路。 (Xin hãy cẩn thận khi qua đường.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900368dm6n3detllw",
+      "chinese": "高",
+      "pinyin": "/gāo/",
+      "meaning": "cao",
+      "exampleSentence": "他比我高。 (Anh ấy cao hơn tôi.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88e900378dm6j9s87yf5",
+      "chinese": "高兴",
+      "pinyin": "/gāoxìng/",
+      "meaning": "vui vẻ, hạnh phúc",
+      "exampleSentence": "我很高兴认识你。 (Tôi rất vui được làm quen với bạn.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    },
+    {
+      "id": "cmqvh88ea004i8dm6wkmizkij",
+      "chinese": "鸡蛋",
+      "pinyin": "/jīdàn/",
+      "meaning": "trứng gà",
+      "exampleSentence": "我喜欢吃鸡蛋。 (Tôi thích ăn trứng gà.)",
+      "notes": "HSK 3.0 - Cấp 1"
+    }
+  ]
+}

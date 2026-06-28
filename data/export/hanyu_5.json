@@ -1,0 +1,4512 @@
+{
+  "name": "Giáo trình Hán ngữ - Quyển 5",
+  "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+  "hskLevel": null,
+  "cardCount": 563,
+  "cards": [
+    {
+      "id": "cmqvh89v90g5x8dm6t7gafgry",
+      "chinese": "一时",
+      "pinyin": "yīshí",
+      "meaning": "một lúc, tạm thời",
+      "exampleSentence": "这个问题过于复杂，我一时难以回答。 (Vấn đề này quá phức tạp, tôi nhất thời khó mà trả lời được.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g608dm6k08kaoxm",
+      "chinese": "一辈子",
+      "pinyin": "yībèizi",
+      "meaning": "cả đời",
+      "exampleSentence": "这段经历我一辈子都不会忘记。 (Tôi sẽ không bao giờ quên trải nghiệm này suốt đời.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80g068dm6af59an7r",
+      "chinese": "一连",
+      "pinyin": "yìlián",
+      "meaning": "liên tiếp, liền",
+      "exampleSentence": "他一连几天加班，终于完成了任务。 (Anh ấy đã làm thêm liên tục mấy ngày, cuối cùng cũng hoàn thành nhiệm vụ.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fyf8dm6q13mwpk5",
+      "chinese": "一齐",
+      "pinyin": "yìqí",
+      "meaning": "đồng loạt, cùng lúc",
+      "exampleSentence": "听到这个好消息，大家一齐欢呼起来。 (Nghe được tin tốt này, mọi người đồng loạt reo hò.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fxw8dm6ghgioife",
+      "chinese": "丈夫",
+      "pinyin": "zhàngfu",
+      "meaning": "chồng",
+      "exampleSentence": "她丈夫对她的事业一直给予全力支持。 (Chồng cô ấy luôn hết lòng ủng hộ sự nghiệp của cô.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70fs68dm6gymq4o3w",
+      "chinese": "上",
+      "pinyin": "shàng",
+      "meaning": "trước, trước đó",
+      "exampleSentence": "如上所述，该计划需进一步完善。 (Như đã đề cập ở trên, kế hoạch này cần được hoàn thiện thêm.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fx88dm6l0std46w",
+      "chinese": "不料",
+      "pinyin": "bùliào",
+      "meaning": "không ngờ",
+      "exampleSentence": "他本以为会成功，不料最终却以失败告终。 (Anh ta cứ nghĩ sẽ thành công, không ngờ cuối cùng lại thất bại.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80g008dm6iepxdo27",
+      "chinese": "不知不觉",
+      "pinyin": "bù zhī bù jué",
+      "meaning": "vô thức, không hay biết",
+      "exampleSentence": "不知不觉中，他已成为公司骨干。 (Trong vô thức, anh ấy đã trở thành trụ cột của công ty.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fza8dm6yrpqfuhv",
+      "chinese": "不管",
+      "pinyin": "bùguǎn",
+      "meaning": "bất kể, dù",
+      "exampleSentence": "不管面对何种困境，我们都应保持乐观心态。 (Dù đối mặt với bất kỳ khó khăn nào, chúng ta cũng nên giữ thái độ lạc quan.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g3c8dm629jknus5",
+      "chinese": "不约而同",
+      "pinyin": "bù yuē ér tóng",
+      "meaning": "không hẹn mà gặp",
+      "exampleSentence": "大家不约而同地鼓起掌来，表示赞同。 (Mọi người đồng loạt vỗ tay để bày tỏ sự tán thành.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fyj8dm66lu06a3j",
+      "chinese": "专",
+      "pinyin": "zhuān",
+      "meaning": "chuyên, chỉ",
+      "exampleSentence": "他专心研究古代历史，取得了显著成果。 (Anh ấy chuyên tâm nghiên cứu lịch sử cổ đại và đã đạt được những thành tựu đáng kể.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fup8dm6tmn5nfq2",
+      "chinese": "专业",
+      "pinyin": "zhuānyè",
+      "meaning": "chuyên ngành",
+      "exampleSentence": "他在计算机专业领域取得了杰出成就。 (Anh ấy đã đạt được những thành tựu xuất sắc trong lĩnh vực chuyên ngành máy tính.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g5k8dm6ckoobugm",
+      "chinese": "专栏",
+      "pinyin": "zhuānlán",
+      "meaning": "chuyên mục",
+      "exampleSentence": "本杂志的专栏内容既丰富又具有深度。 (Nội dung chuyên mục của tạp chí này vừa phong phú vừa có chiều sâu.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fyk8dm6eeo2819i",
+      "chinese": "丢",
+      "pinyin": "diū",
+      "meaning": "mất, vứt",
+      "exampleSentence": "他因为大意，把重要文件丢了。 (Anh ấy vì bất cẩn mà làm mất tài liệu quan trọng.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80g0q8dm66har83s0",
+      "chinese": "个人",
+      "pinyin": "gèrén",
+      "meaning": "cá nhân, riêng",
+      "exampleSentence": "保护个人隐私是每个公民的基本权利。 (Bảo vệ quyền riêng tư cá nhân là quyền cơ bản của mỗi công dân.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fsk8dm6hanrftfn",
+      "chinese": "个子",
+      "pinyin": "gèzi",
+      "meaning": "chiều cao",
+      "exampleSentence": "她的个子虽然不高，但气场却很强大。 (Dù cô ấy không cao, nhưng khí chất lại rất mạnh mẽ.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fx18dm64g9ctvtm",
+      "chinese": "中国民航",
+      "pinyin": "Zhōngguó Mínháng",
+      "meaning": "Hàng không Trung Quốc",
+      "exampleSentence": "中国民航致力于提升飞行安全与服务质量。 (Hàng không dân dụng Trung Quốc cam kết nâng cao an toàn bay và chất lượng dịch vụ.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g6h8dm64lgh0goc",
+      "chinese": "中央",
+      "pinyin": "zhōngyāng",
+      "meaning": "trung ương, trung tâm",
+      "exampleSentence": "广场中央的雕塑吸引了众多游客。 (Bức tượng ở trung tâm quảng trường đã thu hút rất nhiều du khách.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fut8dm6oipchyjs",
+      "chinese": "中文系",
+      "pinyin": "Zhōngwénxì",
+      "meaning": "Khoa Ngữ văn Trung",
+      "exampleSentence": "他是北京大学中文系的优秀毕业生。 (Anh ấy là một sinh viên tốt nghiệp xuất sắc của Khoa Ngôn ngữ Trung Quốc tại Đại học Bắc Kinh.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fxe8dm683anuwag",
+      "chinese": "串",
+      "pinyin": "chuàn",
+      "meaning": "chuỗi, chùm",
+      "exampleSentence": "树上挂着一串串晶莹剔透的葡萄。 (Trên cây treo từng chùm nho trong suốt lấp lánh.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70frr8dm6wkva6l9r",
+      "chinese": "临",
+      "pinyin": "lín",
+      "meaning": "sắp, đến",
+      "exampleSentence": "临行前，他再三叮嘱家人。 (Trước khi lên đường, anh ấy đã dặn dò gia đình nhiều lần.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fwb8dm6o68skf94",
+      "chinese": "临了",
+      "pinyin": "línliǎo",
+      "meaning": "cuối cùng, rốt cuộc",
+      "exampleSentence": "经过漫长谈判，临了双方终于签署了协议。 (Sau cuộc đàm phán kéo dài, cuối cùng hai bên đã ký kết thỏa thuận.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g658dm64i76v3zs",
+      "chinese": "为难",
+      "pinyin": "wéinán",
+      "meaning": "khó xử, làm khó",
+      "exampleSentence": "这突发情况让他感到非常为难。 (Tình huống bất ngờ này khiến anh ấy cảm thấy rất khó xử.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fwo8dm6gm2r23zq",
+      "chinese": "主动",
+      "pinyin": "zhǔdòng",
+      "meaning": "chủ động",
+      "exampleSentence": "无论遇到何种挑战，他都主动寻求解决方案。 (Dù gặp phải thử thách nào, anh ấy cũng chủ động tìm kiếm giải pháp.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fz38dm62aa8anve",
+      "chinese": "举",
+      "pinyin": "jǔ",
+      "meaning": "giơ, nâng",
+      "exampleSentence": "面对如此困境，他毅然举起了反抗的旗帜。 (Đối mặt với tình cảnh khó khăn như vậy, anh ấy kiên quyết giương cao ngọn cờ phản kháng.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g6r8dm664bzjjlb",
+      "chinese": "之",
+      "pinyin": "zhī",
+      "meaning": "của, trợ từ",
+      "exampleSentence": "科技发展乃时代进步之标志。 (Sự phát triển của khoa học công nghệ là biểu tượng của sự tiến bộ thời đại.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fwa8dm6kai40w2l",
+      "chinese": "之后",
+      "pinyin": "zhīhòu",
+      "meaning": "sau đó, về sau",
+      "exampleSentence": "会议讨论之后，大家达成了一致意见。 (Sau khi thảo luận tại cuộc họp, mọi người đã đạt được sự đồng thuận.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fyb8dm6axf420gl",
+      "chinese": "乐器",
+      "pinyin": "yuèqì",
+      "meaning": "nhạc cụ",
+      "exampleSentence": "学习乐器可以培养一个人的气质。 (Học nhạc cụ có thể rèn luyện khí chất của một người.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fym8dm6i05tavea",
+      "chinese": "乐队",
+      "pinyin": "yuèduì",
+      "meaning": "ban nhạc, dàn nhạc",
+      "exampleSentence": "这个乐队的演奏风格独具特色。 (Phong cách biểu diễn của ban nhạc này rất độc đáo.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80g1j8dm6cjd5ie4v",
+      "chinese": "书包",
+      "pinyin": "shūbāo",
+      "meaning": "cặp sách, ba lô",
+      "exampleSentence": "每天清晨，孩子们都背着书包去上学。 (Mỗi sáng sớm, những đứa trẻ đều đeo cặp sách đến trường.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fsx8dm6771p8db2",
+      "chinese": "书画",
+      "pinyin": "shūhuà",
+      "meaning": "thư họa",
+      "exampleSentence": "无论书画，中国传统艺术都博大精深。 (Dù là thư pháp hay hội họa, nghệ thuật truyền thống Trung Quốc đều uyên thâm và sâu sắc.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fro8dm6o702xhq7",
+      "chinese": "事情",
+      "pinyin": "shìqing",
+      "meaning": "việc, chuyện",
+      "exampleSentence": "无论遇到什么事情，他都保持冷静。 (Dù gặp phải chuyện gì, anh ấy vẫn luôn giữ bình tĩnh.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70ft78dm6mmj13ljp",
+      "chinese": "亚洲",
+      "pinyin": "Yàzhōu",
+      "meaning": "châu Á",
+      "exampleSentence": "亚洲拥有悠久的历史和多元的文化。 (Châu Á có lịch sử lâu đời và nền văn hóa đa dạng.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fs98dm6n1yqdpjo",
+      "chinese": "交",
+      "pinyin": "jiāo",
+      "meaning": "kết giao, làm quen",
+      "exampleSentence": "他把重要文件交给了负责人保管。 (Anh ấy đã giao các tài liệu quan trọng cho người phụ trách bảo quản.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fv18dm66k30yr69",
+      "chinese": "交谈",
+      "pinyin": "jiāotán",
+      "meaning": "trò chuyện, đàm thoại",
+      "exampleSentence": "深入的交谈有助于增进彼此的了解。 (Trò chuyện sâu sắc giúp tăng cường sự hiểu biết lẫn nhau.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fvf8dm60rsygo27",
+      "chinese": "亲人",
+      "pinyin": "qīnrén",
+      "meaning": "người thân",
+      "exampleSentence": "无论身在何处，我们都心系亲人。 (Dù ở bất cứ đâu, chúng ta đều luôn nhớ về người thân.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fzu8dm691e1wrww",
+      "chinese": "亲切",
+      "pinyin": "qīnqiè",
+      "meaning": "thân thiết, gần gũi",
+      "exampleSentence": "老师总是以亲切的笑容和学生交流。 (Giáo viên luôn giao tiếp với học sinh bằng nụ cười thân thiện.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70fui8dm6gr526wdq",
+      "chinese": "亲爱",
+      "pinyin": "qīn'ài",
+      "meaning": "thân yêu",
+      "exampleSentence": "亲爱的朋友，我由衷地感谢你的帮助。 (Người bạn thân mến, tôi chân thành cảm ơn sự giúp đỡ của bạn.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fvm8dm6392yo7s8",
+      "chinese": "人生",
+      "pinyin": "rénshēng",
+      "meaning": "cuộc đời",
+      "exampleSentence": "人生之路漫漫，我们既要努力也要享受。 (Con đường đời dài rộng, chúng ta vừa phải nỗ lực vừa phải tận hưởng.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v70frn8dm6zpw0wx3p",
+      "chinese": "今后",
+      "pinyin": "jīnhòu",
+      "meaning": "từ nay, về sau",
+      "exampleSentence": "今后，我们应更加关注环境保护。 (Từ nay về sau, chúng ta nên quan tâm hơn đến bảo vệ môi trường.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80g0h8dm6hciwb6kr",
+      "chinese": "仍然",
+      "pinyin": "réngrán",
+      "meaning": "vẫn, vẫn còn",
+      "exampleSentence": "尽管情况发生了变化，他仍然坚持自己的原则。 (Mặc dù tình hình đã thay đổi, anh ấy vẫn kiên trì với nguyên tắc của mình.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fva8dm69on0b9zy",
+      "chinese": "从",
+      "pinyin": "cóng",
+      "meaning": "từng, từ",
+      "exampleSentence": "他从不抱怨工作的辛苦，总是积极面对。 (Anh ấy không bao giờ than phiền về sự vất vả của công việc, luôn tích cực đối mặt.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fyy8dm6q38aosrl",
+      "chinese": "从前",
+      "pinyin": "cóngqián",
+      "meaning": "trước đây, ngày xưa",
+      "exampleSentence": "从前，这里曾是繁华的商业中心。 (Ngày xưa, nơi đây từng là một trung tâm thương mại sầm uất.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g2c8dm6gn6anlot",
+      "chinese": "从此",
+      "pinyin": "cóngcǐ",
+      "meaning": "từ đó",
+      "exampleSentence": "经过那次失败，他从此变得更加努力。 (Sau thất bại đó, anh ấy từ đó trở nên nỗ lực hơn.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fwe8dm6azisa5ea",
+      "chinese": "付",
+      "pinyin": "fù",
+      "meaning": "trả, thanh toán",
+      "exampleSentence": "客户已同意付清所有款项，合同即将生效。 (Khách hàng đã đồng ý thanh toán tất cả các khoản tiền, hợp đồng sắp có hiệu lực.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fvu8dm6re0a25k2",
+      "chinese": "付出",
+      "pinyin": "fùchū",
+      "meaning": "trả giá, bỏ ra",
+      "exampleSentence": "成功的背后，是无数艰辛的付出。 (Đằng sau thành công là vô số sự cống hiến gian khổ.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g328dm6niz1lvev",
+      "chinese": "仙境",
+      "pinyin": "xiānjìng",
+      "meaning": "tiên cảnh",
+      "exampleSentence": "庐山云雾缭绕，宛如人间仙境。 (Núi Lư Sơn mây mù bao phủ, tựa như chốn bồng lai tiên cảnh.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g4v8dm6hhvzxc26",
+      "chinese": "以为",
+      "pinyin": "yǐwéi",
+      "meaning": "cho rằng, tưởng",
+      "exampleSentence": "我原以为这很容易，没想到其中困难重重。 (Tôi cứ nghĩ điều này rất dễ, không ngờ lại gặp vô vàn khó khăn.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fwd8dm6lkw70d5a",
+      "chinese": "价钱",
+      "pinyin": "jiàqian",
+      "meaning": "giá cả, giá tiền",
+      "exampleSentence": "无论价钱高低，产品的质量都应得到保证。 (Dù giá cả cao hay thấp, chất lượng sản phẩm đều phải được đảm bảo.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fzj8dm6x7rwuiib",
+      "chinese": "任何",
+      "pinyin": "rènhé",
+      "meaning": "bất kỳ",
+      "exampleSentence": "无论遇到任何困难，我们都应保持乐观。 (Dù gặp bất kỳ khó khăn nào, chúng ta cũng nên giữ thái độ lạc quan.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70fsn8dm6g8r4bmlj",
+      "chinese": "优美",
+      "pinyin": "yōuměi",
+      "meaning": "đẹp đẽ, duyên dáng",
+      "exampleSentence": "民族舞蹈动作优美，富有独特的艺术魅力。 (Các động tác múa dân tộc uyển chuyển, mang vẻ đẹp nghệ thuật độc đáo.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fy18dm6r2g1pf23",
+      "chinese": "传",
+      "pinyin": "chuán",
+      "meaning": "truyền, lan truyền",
+      "exampleSentence": "这种技术已在全球范围内广泛传播开来。 (Công nghệ này đã được truyền bá rộng rãi trên toàn cầu.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g6l8dm6vmososi6",
+      "chinese": "伤心",
+      "pinyin": "shāngxīn",
+      "meaning": "buồn, đau lòng",
+      "exampleSentence": "听到这个不幸的消息，大家都感到十分伤心。 (Nghe tin không may này, mọi người đều cảm thấy vô cùng đau lòng.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fxr8dm6ehdnxnsu",
+      "chinese": "低",
+      "pinyin": "dī",
+      "meaning": "thấp",
+      "exampleSentence": "无论遇到何种挑战，他都从未低头。 (Dù gặp phải thử thách nào, anh ấy cũng chưa bao giờ cúi đầu.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fxq8dm683hk7ode",
+      "chinese": "低声",
+      "pinyin": "dīshēng",
+      "meaning": "nói nhỏ, thì thầm",
+      "exampleSentence": "会议室里，他低声与同事交换意见。 (Trong phòng họp, anh ấy thì thầm trao đổi ý kiến với đồng nghiệp.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70fsq8dm6yqu0j261",
+      "chinese": "体质",
+      "pinyin": "tǐzhì",
+      "meaning": "thể chất",
+      "exampleSentence": "长期坚持锻炼有助于改善体质，延年益寿。 (Kiên trì tập luyện lâu dài giúp cải thiện thể chất, kéo dài tuổi thọ.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80g0j8dm6v2gutcc2",
+      "chinese": "余辉",
+      "pinyin": "Yú Huī",
+      "meaning": "Dư Huy (tên người)",
+      "exampleSentence": "余辉在项目管理方面具有丰富的经验。 (Dư Huy có kinh nghiệm phong phú trong lĩnh vực quản lý dự án.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g358dm6mu52ups2",
+      "chinese": "作家",
+      "pinyin": "zuòjiā",
+      "meaning": "nhà văn",
+      "exampleSentence": "一位优秀的作家往往能洞察人性。 (Một nhà văn xuất sắc thường có thể thấu hiểu bản chất con người.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fst8dm6we6kil4v",
+      "chinese": "作用",
+      "pinyin": "zuòyòng",
+      "meaning": "tác dụng, vai trò",
+      "exampleSentence": "科技创新对经济发展具有举足轻重的作用。 (Đổi mới công nghệ có vai trò cực kỳ quan trọng đối với sự phát triển kinh tế.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fvj8dm6kjveu8qh",
+      "chinese": "信心",
+      "pinyin": "xìnxīn",
+      "meaning": "niềm tin, tự tin",
+      "exampleSentence": "他之所以能成功，是因为从未失去信心。 (Lý do anh ấy thành công là vì chưa bao giờ mất đi sự tự tin.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g258dm61tghcxsn",
+      "chinese": "修理",
+      "pinyin": "xiūlǐ",
+      "meaning": "sửa chữa",
+      "exampleSentence": "他不仅会操作，甚至能修理复杂的机器。 (Anh ấy không chỉ biết vận hành mà thậm chí còn có thể sửa chữa những cỗ máy phức tạp.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70ft68dm6aiodxnkz",
+      "chinese": "健康",
+      "pinyin": "jiànkāng",
+      "meaning": "khỏe mạnh",
+      "exampleSentence": "他之所以如此健康，是因为他坚持锻炼。 (Sở dĩ anh ấy khỏe mạnh như vậy là vì anh ấy kiên trì tập luyện.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v90g2h8dm6oq6ieex1",
+      "chinese": "偶然",
+      "pinyin": "ǒurán",
+      "meaning": "ngẫu nhiên, tình cờ",
+      "exampleSentence": "他的成功并非偶然，而是长期努力的结果。 (Thành công của anh ấy không phải là ngẫu nhiên, mà là kết quả của sự nỗ lực lâu dài.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g3t8dm626lkggjh",
+      "chinese": "傻瓜",
+      "pinyin": "shǎguā",
+      "meaning": "kẻ ngốc, đồ ngốc",
+      "exampleSentence": "只有傻瓜才会重复同样的错误。 (Chỉ có kẻ ngốc mới lặp lại cùng một sai lầm.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80g0n8dm6g4o62u0x",
+      "chinese": "儿女",
+      "pinyin": "érnǚ",
+      "meaning": "con cái",
+      "exampleSentence": "父母对儿女的爱是无私的，不求回报。 (Tình yêu của cha mẹ dành cho con cái là vô tư, không đòi hỏi báo đáp.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fyq8dm6zidr0u5c",
+      "chinese": "儿子",
+      "pinyin": "érzi",
+      "meaning": "con trai",
+      "exampleSentence": "他的儿子既聪明又懂事，是全家的骄傲。 (Con trai anh ấy vừa thông minh vừa hiểu chuyện, là niềm tự hào của cả gia đình.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v70ftn8dm6bzx7qp28",
+      "chinese": "充满",
+      "pinyin": "chōngmǎn",
+      "meaning": "tràn đầy, đầy",
+      "exampleSentence": "他的演讲充满了激情和感染力。 (Bài diễn thuyết của anh ấy tràn đầy nhiệt huyết và sức lôi cuốn.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g3l8dm6v5m8mmdp",
+      "chinese": "光亮",
+      "pinyin": "guāngliàng",
+      "meaning": "ánh sáng",
+      "exampleSentence": "他的眼神中闪烁着智慧的光亮。 (Ánh mắt anh ấy lấp lánh sự sáng suốt của trí tuệ.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g3g8dm62oabler9",
+      "chinese": "光束",
+      "pinyin": "guāngshù",
+      "meaning": "chùm sáng",
+      "exampleSentence": "激光笔射出了一道细长的光束。 (Bút laser đã bắn ra một chùm sáng mảnh và dài.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g4u8dm69ngmsi7h",
+      "chinese": "免得",
+      "pinyin": "miǎnde",
+      "meaning": "để khỏi, tránh",
+      "exampleSentence": "出门前请检查门窗，免得招来不必要的麻烦。 (Trước khi ra ngoài, hãy kiểm tra cửa nẻo, tránh gây ra rắc rối không đáng có.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g298dm6gzfk8p2q",
+      "chinese": "免费",
+      "pinyin": "miǎn fèi",
+      "meaning": "miễn phí",
+      "exampleSentence": "图书馆提供免费的无线网络服务。 (Thư viện cung cấp dịch vụ mạng không dây miễn phí.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fyg8dm6j20t9su8",
+      "chinese": "入迷",
+      "pinyin": "rù mí",
+      "meaning": "say mê, mê mẩn",
+      "exampleSentence": "他看书看得入迷，以至于忘了时间。 (Anh ấy đọc sách say mê đến nỗi quên cả thời gian.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80g0d8dm68d0u1945",
+      "chinese": "公开",
+      "pinyin": "gōngkāi",
+      "meaning": "công khai, công bố",
+      "exampleSentence": "他的所有研究成果都将向社会公开。 (Tất cả các kết quả nghiên cứu của anh ấy sẽ được công khai cho xã hội.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70fsg8dm689wb4szl",
+      "chinese": "关心",
+      "pinyin": "guānxīn",
+      "meaning": "quan tâm",
+      "exampleSentence": "他总是关心社会弱势群体的生活。 (Anh ấy luôn quan tâm đến cuộc sống của các nhóm yếu thế trong xã hội.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fzb8dm68omdp85z",
+      "chinese": "其中",
+      "pinyin": "qízhōng",
+      "meaning": "trong đó",
+      "exampleSentence": "讨论的议题很多，其中最重要的是经济发展。 (Có nhiều vấn đề được thảo luận, trong đó quan trọng nhất là phát triển kinh tế.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fw08dm6hj760rlj",
+      "chinese": "其实",
+      "pinyin": "qíshí",
+      "meaning": "thực ra, thật ra",
+      "exampleSentence": "他看起来很严肃，其实内心很热情。 (Anh ấy trông rất nghiêm túc, nhưng thực ra bên trong rất nhiệt tình.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g5u8dm644nrpr2x",
+      "chinese": "兼",
+      "pinyin": "jiān",
+      "meaning": "kiêm, kiêm nhiệm",
+      "exampleSentence": "他既是老师，又兼任班主任一职。 (Anh ấy vừa là giáo viên, vừa kiêm nhiệm chức vụ chủ nhiệm lớp.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g6d8dm6eojjhdv3",
+      "chinese": "内",
+      "pinyin": "nèi",
+      "meaning": "trong, bên trong",
+      "exampleSentence": "请务必在三天内完成这份报告。 (Xin vui lòng hoàn thành báo cáo này trong vòng ba ngày.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fvy8dm6nx6fh2or",
+      "chinese": "再说",
+      "pinyin": "zàishuō",
+      "meaning": "nói sau, để sau",
+      "exampleSentence": "我们先完成手头工作，其他的事情再说。 (Chúng ta hãy hoàn thành công việc đang làm trước, những việc khác tính sau.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70ftg8dm6icmijlvq",
+      "chinese": "冬衣",
+      "pinyin": "dōngyī",
+      "meaning": "quần áo mùa đông",
+      "exampleSentence": "天气转暖，人们纷纷脱下冬衣。 (Thời tiết ấm lên, mọi người lần lượt cởi bỏ áo khoác mùa đông.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g3z8dm64lr2fiwm",
+      "chinese": "冲",
+      "pinyin": "chōng",
+      "meaning": "lao, xông tới",
+      "exampleSentence": "运动员们冲刺终点，展现了拼搏精神。 (Các vận động viên lao về đích, thể hiện tinh thần chiến đấu.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fty8dm6gy1x2ubu",
+      "chinese": "冻",
+      "pinyin": "dòng",
+      "meaning": "đóng băng, lạnh cóng",
+      "exampleSentence": "寒冷的冬天，许多人会冻得手脚冰凉。 (Vào mùa đông lạnh giá, nhiều người bị lạnh cóng tay chân.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fw68dm6cqdgnnm2",
+      "chinese": "几乎",
+      "pinyin": "jīhū",
+      "meaning": "hầu như, gần như",
+      "exampleSentence": "经过长时间的努力，项目几乎成功了。 (Sau nhiều nỗ lực dài, dự án gần như đã thành công.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g688dm6sioqatk6",
+      "chinese": "出事",
+      "pinyin": "chū shì",
+      "meaning": "gặp chuyện, xảy ra sự cố",
+      "exampleSentence": "开车时一定要小心，别出事。 (Khi lái xe nhất định phải cẩn thận, đừng để xảy ra chuyện gì.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g2a8dm6ono8y1j5",
+      "chinese": "出气",
+      "pinyin": "chū qì",
+      "meaning": "trút giận",
+      "exampleSentence": "把怒气发泄在无辜者身上，只是在出气。 (Trút giận lên người vô tội chỉ là để xả tức.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fxh8dm6iuxd43pb",
+      "chinese": "分享",
+      "pinyin": "fēnxiǎng",
+      "meaning": "chia sẻ",
+      "exampleSentence": "无论结果如何，他都乐于分享经验。 (Dù kết quả thế nào, anh ấy vẫn sẵn lòng chia sẻ kinh nghiệm.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70fsa8dm6a9gieaza",
+      "chinese": "分别",
+      "pinyin": "fēnbié",
+      "meaning": "riêng biệt, lần lượt",
+      "exampleSentence": "两位专家就此问题分别发表了看法。 (Hai chuyên gia đã lần lượt đưa ra ý kiến về vấn đề này.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fv48dm6xwi2nr74",
+      "chinese": "分别",
+      "pinyin": "fēnbié",
+      "meaning": "chia tay, từ biệt",
+      "exampleSentence": "毕业后，我们不得不各奔东西，从此分别。 (Sau khi tốt nghiệp, chúng tôi đành phải mỗi người một ngả, từ đó chia tay.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v70ftl8dm6k03g08gu",
+      "chinese": "划",
+      "pinyin": "huá",
+      "meaning": "chèo",
+      "exampleSentence": "他不小心把桌子划了一道口子。 (Anh ấy vô tình làm xước một vết trên bàn.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70ftk8dm66oieq29h",
+      "chinese": "划船",
+      "pinyin": "huá chuán",
+      "meaning": "chèo thuyền",
+      "exampleSentence": "周末我们去湖上划船，既放松又惬意。 (Cuối tuần chúng tôi đi chèo thuyền trên hồ, vừa thư giãn vừa thoải mái.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g6a8dm6v8zff2pb",
+      "chinese": "初中",
+      "pinyin": "chūzhōng",
+      "meaning": "trung học cơ sở",
+      "exampleSentence": "他从初中起就立志成为一名医生。 (Anh ấy đã quyết tâm trở thành bác sĩ từ khi còn học cấp hai.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g2i8dm69gvcoi8b",
+      "chinese": "刮目相看",
+      "pinyin": "guā mù xiāng kàn",
+      "meaning": "nhìn nhận lại",
+      "exampleSentence": "他出色的表现让所有人都对他刮目相看。 (Màn trình diễn xuất sắc của anh ấy khiến mọi người phải nhìn anh ấy bằng con mắt khác.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80g0k8dm6o5c5jjda",
+      "chinese": "到底",
+      "pinyin": "dàodǐ",
+      "meaning": "rốt cuộc, cuối cùng",
+      "exampleSentence": "经过反复讨论，他们到底能否达成共识？ (Sau nhiều lần thảo luận, cuối cùng họ có đạt được sự đồng thuận không?)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fz68dm6h6gw5kuy",
+      "chinese": "刺",
+      "pinyin": "cì",
+      "meaning": "đâm, chích",
+      "exampleSentence": "尖锐的批评像针一样刺痛了他的心。 (Những lời chỉ trích gay gắt như kim châm vào tim anh ấy.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g2d8dm6zfhl8dk5",
+      "chinese": "刻苦",
+      "pinyin": "kèkǔ",
+      "meaning": "chăm chỉ, cần cù",
+      "exampleSentence": "唯有刻苦钻研，方能在学术上有所突破。 (Chỉ có nghiên cứu chuyên sâu và chăm chỉ mới có thể đạt được đột phá trong học thuật.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fyn8dm6i0if2o7c",
+      "chinese": "副",
+      "pinyin": "fù",
+      "meaning": "bộ, cặp",
+      "exampleSentence": "他戴着一副新眼镜，显得很精神。 (Anh ấy đeo một cặp kính mới, trông rất tỉnh táo.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g5v8dm6ug6tkq8j",
+      "chinese": "副业",
+      "pinyin": "fùyè",
+      "meaning": "nghề phụ",
+      "exampleSentence": "发展副业已成为许多年轻人的选择。 (Phát triển nghề tay trái đã trở thành lựa chọn của nhiều người trẻ.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fzx8dm64jyhgdtd",
+      "chinese": "加",
+      "pinyin": "jiā",
+      "meaning": "thêm, cộng",
+      "exampleSentence": "为项目成功，我们必须加大投入。 (Để dự án thành công, chúng ta phải tăng cường đầu tư.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g2f8dm6z2c1nqj0",
+      "chinese": "加班",
+      "pinyin": "jiā bān",
+      "meaning": "làm thêm giờ",
+      "exampleSentence": "为了完成项目，许多员工不得不经常加班。 (Để hoàn thành dự án, nhiều nhân viên thường xuyên phải tăng ca.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fue8dm6zz5yijmb",
+      "chinese": "勤劳",
+      "pinyin": "qínláo",
+      "meaning": "cần cù, siêng năng",
+      "exampleSentence": "他之所以成功，是因为他既勤劳又聪明。 (Sở dĩ anh ấy thành công là vì anh ấy vừa cần cù lại vừa thông minh.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70ful8dm63287zneb",
+      "chinese": "北海",
+      "pinyin": "Běihǎi",
+      "meaning": "Bắc Hải",
+      "exampleSentence": "北海公园是北京著名的皇家园林。 (Công viên Bắc Hải là một khu vườn hoàng gia nổi tiếng ở Bắc Kinh.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fun8dm69ldlwyyi",
+      "chinese": "十三陵",
+      "pinyin": "Shísānlíng",
+      "meaning": "Thập Tam Lăng",
+      "exampleSentence": "参观十三陵有助于了解明朝的历史文化。 (Tham quan Thập Tam Lăng giúp hiểu rõ hơn về lịch sử và văn hóa triều Minh.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g2l8dm62xxndowo",
+      "chinese": "升职",
+      "pinyin": "shēng zhí",
+      "meaning": "thăng chức",
+      "exampleSentence": "经过多年的努力，他终于获得了升职的机会。 (Sau nhiều năm nỗ lực, cuối cùng anh ấy cũng có cơ hội được thăng chức.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fx78dm6cb9jyr8i",
+      "chinese": "半死不活",
+      "pinyin": "bàn sǐ bù huó",
+      "meaning": "nửa chết nửa sống",
+      "exampleSentence": "经济危机导致许多小企业半死不活。 (Khủng hoảng kinh tế khiến nhiều doanh nghiệp nhỏ rơi vào tình trạng nửa sống nửa chết.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g648dm6cwvlckqh",
+      "chinese": "单亲",
+      "pinyin": "dānqīn",
+      "meaning": "đơn thân",
+      "exampleSentence": "单亲家庭在社会中面临独特挑战。 (Gia đình đơn thân đối mặt với những thách thức đặc thù trong xã hội.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g4t8dm61fbino4p",
+      "chinese": "单身",
+      "pinyin": "dānshēn",
+      "meaning": "độc thân",
+      "exampleSentence": "随着社会发展，选择单身生活的人群日益增多。 (Cùng với sự phát triển của xã hội, số lượng người chọn cuộc sống độc thân ngày càng tăng.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fvw8dm6rv67f3ri",
+      "chinese": "南京",
+      "pinyin": "Nánjīng",
+      "meaning": "Nam Kinh",
+      "exampleSentence": "南京既是历史名城，又是现代都市。 (Nam Kinh vừa là một thành phố lịch sử nổi tiếng, vừa là một đô thị hiện đại.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fzd8dm62i1ng4jo",
+      "chinese": "南郭先生",
+      "pinyin": "Nánguō xiānsheng",
+      "meaning": "Ông Nam Quách",
+      "exampleSentence": "真正的专家不会像南郭先生一样滥竽充数。 (Chuyên gia thực thụ sẽ không như ông Nam Quách mà giả vờ có tài để lấp chỗ trống.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g598dm6hirvtn8c",
+      "chinese": "压",
+      "pinyin": "yā",
+      "meaning": "ép, nén",
+      "exampleSentence": "他用力向下压气筒手柄，给车胎充气。 (Anh ấy dùng sức ấn mạnh tay cầm bơm xuống, bơm hơi vào lốp xe.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g6i8dm6u3npno1b",
+      "chinese": "去世",
+      "pinyin": "qùshì",
+      "meaning": "qua đời, mất",
+      "exampleSentence": "他的祖父在去年春天不幸去世了。 (Ông nội của anh ấy đã không may qua đời vào mùa xuân năm ngoái.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g2v8dm6rm8jxxh9",
+      "chinese": "县",
+      "pinyin": "xiàn",
+      "meaning": "huyện",
+      "exampleSentence": "他在山区的一个小县担任县长。 (Ông ấy làm huyện trưởng ở một huyện nhỏ trong vùng núi.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fuh8dm6nxdwjszp",
+      "chinese": "友好",
+      "pinyin": "yǒuhǎo",
+      "meaning": "thân thiện, hữu nghị",
+      "exampleSentence": "保持友好关系，对国际合作至关重要。 (Duy trì quan hệ hữu nghị là vô cùng quan trọng đối với hợp tác quốc tế.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g4h8dm61azkdc6u",
+      "chinese": "双",
+      "pinyin": "shuāng",
+      "meaning": "đôi, cặp",
+      "exampleSentence": "她买了一双新鞋，准备周末穿。 (Cô ấy đã mua một đôi giày mới, chuẩn bị mang vào cuối tuần.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g4r8dm6t6o0qxua",
+      "chinese": "双职工",
+      "pinyin": "shuāngzhígōng",
+      "meaning": "vợ chồng cùng làm",
+      "exampleSentence": "作为双职工家庭，他们既要忙事业，又要顾孩子。 (Là một gia đình có cả hai vợ chồng đi làm, họ vừa phải bận rộn với sự nghiệp, vừa phải chăm sóc con cái.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g5m8dm6sqkrughr",
+      "chinese": "反映",
+      "pinyin": "fǎnyìng",
+      "meaning": "phản ánh",
+      "exampleSentence": "他的作品真实地反映了当时的社会现实。 (Tác phẩm của ông đã phản ánh chân thực hiện thực xã hội lúc bấy giờ.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g6k8dm64d59oid1",
+      "chinese": "反而",
+      "pinyin": "fǎn'ér",
+      "meaning": "ngược lại, trái lại",
+      "exampleSentence": "压力过大，反而会影响工作效率。 (Áp lực quá lớn, ngược lại sẽ ảnh hưởng đến hiệu quả công việc.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80g1w8dm6wk7i1u68",
+      "chinese": "反问",
+      "pinyin": "fǎnwèn",
+      "meaning": "hỏi ngược lại",
+      "exampleSentence": "面对质疑，他没有直接回答，而是反问对方。 (Đối mặt với sự nghi ngờ, anh ấy không trả lời trực tiếp mà hỏi ngược lại đối phương.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g3p8dm6nd9mxjlo",
+      "chinese": "发亮",
+      "pinyin": "fā liàng",
+      "meaning": "phát sáng",
+      "exampleSentence": "经过反复打磨，金属表面开始发亮。 (Sau khi được đánh bóng nhiều lần, bề mặt kim loại bắt đầu phát sáng.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fwu8dm62eruu5tl",
+      "chinese": "发动",
+      "pinyin": "fādòng",
+      "meaning": "khởi động, phát động",
+      "exampleSentence": "政府发动了一场全国范围的环保运动。 (Chính phủ đã phát động một phong trào bảo vệ môi trường trên toàn quốc.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fvo8dm66rzvnnwd",
+      "chinese": "取得",
+      "pinyin": "qǔdé",
+      "meaning": "đạt được",
+      "exampleSentence": "通过努力，他最终取得了令人瞩目的成就。 (Thông qua nỗ lực, cuối cùng anh ấy đã đạt được những thành tựu đáng nể.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fvz8dm671hik0nv",
+      "chinese": "口头语",
+      "pinyin": "kǒutóuyǔ",
+      "meaning": "câu cửa miệng",
+      "exampleSentence": "他的口头语是‘没问题’，听起来很乐观。 (Câu cửa miệng của anh ấy là 'không vấn đề gì', nghe rất lạc quan.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70frh8dm6g6r6scvf",
+      "chinese": "古老",
+      "pinyin": "gǔlǎo",
+      "meaning": "cổ xưa, lâu đời",
+      "exampleSentence": "这座城市保留了许多古老的建筑和传统。 (Thành phố này vẫn giữ được nhiều kiến trúc và truyền thống cổ kính.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80g0w8dm6qsclyq4m",
+      "chinese": "只要",
+      "pinyin": "zhǐyào",
+      "meaning": "chỉ cần",
+      "exampleSentence": "只要坚持不懈，无论多大的困难都能克服。 (Chỉ cần kiên trì không ngừng, dù khó khăn lớn đến mấy cũng có thể vượt qua.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v90g3e8dm63ixb8ygo",
+      "chinese": "只见",
+      "pinyin": "zhǐjiàn",
+      "meaning": "chỉ thấy",
+      "exampleSentence": "他推开门，只见屋内一片狼藉。 (Anh ấy đẩy cửa ra, chỉ thấy bên trong căn phòng một đống lộn xộn.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fz18dm619qucv3a",
+      "chinese": "叫卖",
+      "pinyin": "jiàomài",
+      "meaning": "rao bán",
+      "exampleSentence": "他沿着街道叫卖，希望有顾客光临。 (Anh ấy đi dọc theo đường phố rao bán, hy vọng có khách hàng ghé thăm.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fvs8dm66dl5s74y",
+      "chinese": "可笑",
+      "pinyin": "kěxiào",
+      "meaning": "buồn cười, lố bịch",
+      "exampleSentence": "他那种不切实际的想法真是可笑。 (Ý tưởng không thực tế của anh ấy thật là nực cười.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fxb8dm6fbkg9shb",
+      "chinese": "叶子",
+      "pinyin": "yèzi",
+      "meaning": "lá cây",
+      "exampleSentence": "秋天的叶子呈现出金黄与火红的色彩。 (Lá cây mùa thu khoe sắc vàng óng và đỏ rực.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g4c8dm60vezcg7e",
+      "chinese": "吃力",
+      "pinyin": "chī lì",
+      "meaning": "vất vả",
+      "exampleSentence": "搬运这些重物，对他而言十分吃力。 (Việc vận chuyển những vật nặng này rất tốn sức đối với anh ấy.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g4b8dm6skimt3dc",
+      "chinese": "吃力不讨好",
+      "pinyin": "chīlì bù tǎohǎo",
+      "meaning": "làm ơn mắc oán",
+      "exampleSentence": "这种吃力不讨好的工作，没人愿意做。 (Không ai muốn làm công việc vừa khó khăn vừa không được lòng này.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fye8dm6z86sa6av",
+      "chinese": "合奏",
+      "pinyin": "hézòu",
+      "meaning": "hòa tấu, hợp tấu",
+      "exampleSentence": "他们的器乐合奏真是精彩绝伦。 (Phần hợp tấu nhạc cụ của họ thật sự tuyệt vời.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g6p8dm6fjm4dqx8",
+      "chinese": "同事",
+      "pinyin": "tóngshì",
+      "meaning": "đồng nghiệp",
+      "exampleSentence": "无论遇到什么困难，同事们都会互相帮助。 (Dù gặp phải khó khăn gì, các đồng nghiệp cũng sẽ giúp đỡ lẫn nhau.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fw78dm6lnyvykfk",
+      "chinese": "同时",
+      "pinyin": "tóngshí",
+      "meaning": "đồng thời, cùng lúc",
+      "exampleSentence": "他既是优秀的学者，同时也是一位出色的作家。 (Anh ấy vừa là một học giả xuất sắc, đồng thời cũng là một nhà văn tài năng.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fw58dm6suj00ecz",
+      "chinese": "名片",
+      "pinyin": "míngpiàn",
+      "meaning": "danh thiếp",
+      "exampleSentence": "会议结束后，大家互相交换了名片。 (Sau cuộc họp, mọi người đã trao đổi danh thiếp cho nhau.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70fsv8dm63hezquaw",
+      "chinese": "后",
+      "pinyin": "hòu",
+      "meaning": "sau, phía sau",
+      "exampleSentence": "她之所以能成为皇后，是因为她的智慧。 (Sở dĩ cô ấy có thể trở thành hoàng hậu là vì trí tuệ của cô ấy.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70ftt8dm6xrrvdqes",
+      "chinese": "向往",
+      "pinyin": "xiàngwǎng",
+      "meaning": "khao khát, mong mỏi",
+      "exampleSentence": "人们普遍向往和平、安宁的生活。 (Mọi người đều khao khát một cuộc sống hòa bình và yên tĩnh.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fys8dm6h61ihts8",
+      "chinese": "吓",
+      "pinyin": "xià",
+      "meaning": "làm sợ, dọa",
+      "exampleSentence": "突如其来的巨响，着实吓了我一跳。 (Tiếng động lớn bất ngờ thực sự đã làm tôi giật mình.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80g1x8dm6nyenub1y",
+      "chinese": "君子",
+      "pinyin": "jūnzǐ",
+      "meaning": "quân tử",
+      "exampleSentence": "真正的君子，无论何时何地都光明磊落。 (Một người quân tử thực sự, dù ở bất cứ lúc nào, bất cứ nơi đâu cũng luôn quang minh lỗi lạc.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g2b8dm687p05fde",
+      "chinese": "听从",
+      "pinyin": "tīngcóng",
+      "meaning": "vâng lời, tuân theo",
+      "exampleSentence": "听从专业人士的指导，能有效避免风险。 (Nghe theo hướng dẫn của chuyên gia có thể tránh rủi ro một cách hiệu quả.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g6c8dm6pag3hup9",
+      "chinese": "听话",
+      "pinyin": "tīnghuà",
+      "meaning": "ngoan ngoãn, nghe lời",
+      "exampleSentence": "这个孩子既聪明又听话，深得老师喜爱。 (Đứa trẻ này vừa thông minh vừa ngoan ngoãn, rất được thầy cô yêu mến.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fy28dm69xg2nq0g",
+      "chinese": "吵架",
+      "pinyin": "chǎo jià",
+      "meaning": "cãi nhau",
+      "exampleSentence": "夫妻之间偶尔吵架，有助于增进相互理解。 (Vợ chồng thỉnh thoảng cãi vã giúp tăng cường sự hiểu biết lẫn nhau.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fyz8dm6uo29ufhm",
+      "chinese": "吸引",
+      "pinyin": "xīyǐn",
+      "meaning": "thu hút",
+      "exampleSentence": "这项创新技术吸引了众多投资者关注。 (Công nghệ đổi mới này đã thu hút sự chú ý của nhiều nhà đầu tư.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fyc8dm6ics2dopq",
+      "chinese": "吹",
+      "pinyin": "chuī",
+      "meaning": "thổi, chơi",
+      "exampleSentence": "他既会吹笛子，又会吹箫。 (Anh ấy vừa biết thổi sáo, vừa biết thổi tiêu.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fyh8dm6usivegbo",
+      "chinese": "吹牛",
+      "pinyin": "chuī niú",
+      "meaning": "khoác lác, khoe khoang",
+      "exampleSentence": "他经常吹牛，却很少兑现承诺。 (Anh ấy thường xuyên khoác lác, nhưng hiếm khi thực hiện lời hứa.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g4j8dm6745k6tfb",
+      "chinese": "吼",
+      "pinyin": "hǒu",
+      "meaning": "gầm, quát",
+      "exampleSentence": "他大吼一声，吓得大家都不敢出声。 (Anh ấy gầm lên một tiếng lớn, khiến mọi người sợ hãi không dám lên tiếng.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g2y8dm6akp9r5ai",
+      "chinese": "味道",
+      "pinyin": "wèidao",
+      "meaning": "mùi vị",
+      "exampleSentence": "这道菜的味道独特，令人回味无穷。 (Món ăn này có hương vị độc đáo, khiến người ta nhớ mãi không quên.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fs48dm6018b7in7",
+      "chinese": "哈哈大笑",
+      "pinyin": "hāhā dàxiào",
+      "meaning": "cười lớn, cười ha hả",
+      "exampleSentence": "他的滑稽表演让观众们哈哈大笑。 (Màn trình diễn hài hước của anh ấy khiến khán giả cười phá lên.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v90g678dm6heyqwga4",
+      "chinese": "哪怕",
+      "pinyin": "nǎpà",
+      "meaning": "dù cho, cho dù",
+      "exampleSentence": "哪怕失败多次，他也不会放弃。 (Dù thất bại nhiều lần, anh ấy cũng sẽ không từ bỏ.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v70ftc8dm6yy7yesnv",
+      "chinese": "唐",
+      "pinyin": "Táng",
+      "meaning": "nhà Đường",
+      "exampleSentence": "唐诗是中国文学的瑰宝。 (Thơ Đường là báu vật của văn học Trung Quốc.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fuf8dm6eo53mc8t",
+      "chinese": "善良",
+      "pinyin": "shànliáng",
+      "meaning": "lương thiện, tốt bụng",
+      "exampleSentence": "她的善良品格，赢得了所有人的尊重。 (Phẩm chất lương thiện của cô ấy đã giành được sự tôn trọng của tất cả mọi người.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fz78dm6gh6l2bbm",
+      "chinese": "喊",
+      "pinyin": "hǎn",
+      "meaning": "hét, kêu",
+      "exampleSentence": "群众的抗议声震耳欲聋，他们高声喊着口号。 (Tiếng phản đối của quần chúng vang trời, họ hô vang khẩu hiệu.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fxj8dm606k6578d",
+      "chinese": "喜悦",
+      "pinyin": "xǐyuè",
+      "meaning": "vui mừng, hân hoan",
+      "exampleSentence": "成功的喜悦激励着他继续前进。 (Niềm vui của thành công đã thúc đẩy anh ấy tiếp tục tiến lên.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g5c8dm6fw2hxh31",
+      "chinese": "嘣",
+      "pinyin": "pēng",
+      "meaning": "bùm, đoàng",
+      "exampleSentence": "他用力过猛，只听“嘣”的一声，气球爆了。 (Anh ấy dùng sức quá mạnh, chỉ nghe thấy tiếng \"bùm\" một cái, quả bóng bay đã nổ.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v70frz8dm6gj3w87gm",
+      "chinese": "嘱咐",
+      "pinyin": "zhǔfù",
+      "meaning": "dặn dò, căn dặn",
+      "exampleSentence": "母亲再三嘱咐她注意安全。 (Mẹ cô ấy đã dặn dò nhiều lần rằng cô phải chú ý an toàn.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fxn8dm6yqelpp3q",
+      "chinese": "嘴",
+      "pinyin": "zuǐ",
+      "meaning": "miệng",
+      "exampleSentence": "他的嘴唇紧抿，脸上没有任何表情。 (Môi anh ấy mím chặt, trên mặt không có bất kỳ biểu cảm nào.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fvx8dm641vrdxhp",
+      "chinese": "回头",
+      "pinyin": "huítóu",
+      "meaning": "lát nữa, sau đó",
+      "exampleSentence": "关于此事，我们回头再详细商议。 (Về vấn đề này, chúng ta sẽ bàn bạc chi tiết hơn sau.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80g108dm6r2ua1nu7",
+      "chinese": "回忆",
+      "pinyin": "huíyì",
+      "meaning": "hồi ức, nhớ lại",
+      "exampleSentence": "回忆过去，既能总结经验又能展望未来。 (Hồi tưởng quá khứ, vừa có thể tổng kết kinh nghiệm vừa có thể nhìn về tương lai.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80g158dm6yrmqnjpf",
+      "chinese": "回报",
+      "pinyin": "huíbào",
+      "meaning": "báo đáp, đền đáp",
+      "exampleSentence": "他希望通过自己的努力来回报社会。 (Anh ấy hy vọng sẽ đền đáp xã hội thông qua những nỗ lực của bản thân.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fw48dm6z3mzuunh",
+      "chinese": "回答",
+      "pinyin": "huídá",
+      "meaning": "trả lời",
+      "exampleSentence": "他巧妙地回答了记者提出的尖锐问题。 (Anh ấy đã khéo léo trả lời những câu hỏi sắc bén mà phóng viên đặt ra.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70frd8dm6r6v4fga7",
+      "chinese": "因此",
+      "pinyin": "yīncǐ",
+      "meaning": "vì thế, do đó",
+      "exampleSentence": "他工作非常努力，因此获得了晋升的机会。 (Anh ấy làm việc rất chăm chỉ, vì vậy đã có cơ hội thăng tiến.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70fsh8dm6uypib0rk",
+      "chinese": "团结",
+      "pinyin": "tuánjié",
+      "meaning": "đoàn kết",
+      "exampleSentence": "只有团结一致，我们才能克服重重困难。 (Chỉ khi đoàn kết một lòng, chúng ta mới có thể vượt qua mọi khó khăn.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fts8dm62kl6v82m",
+      "chinese": "围",
+      "pinyin": "wéi",
+      "meaning": "bao quanh, vây",
+      "exampleSentence": "大家围着篝火唱歌跳舞，气氛热烈。 (Mọi người vây quanh đống lửa trại hát hò nhảy múa, không khí rất sôi nổi.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70fub8dm6xkwkohzl",
+      "chinese": "国庆节",
+      "pinyin": "Guóqìng Jié",
+      "meaning": "Quốc khánh",
+      "exampleSentence": "国庆节期间，全国人民都在欢庆节日。 (Trong dịp Quốc khánh, toàn dân cả nước đều đang hân hoan chào đón ngày lễ.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fyd8dm6nhfud8uh",
+      "chinese": "国王",
+      "pinyin": "guówáng",
+      "meaning": "vua, quốc vương",
+      "exampleSentence": "国王决定提拔这位有才华的年轻人。 (Nhà vua quyết định thăng chức cho người trẻ tài năng này.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g5t8dm6deqjdomt",
+      "chinese": "地",
+      "pinyin": "dì",
+      "meaning": "đất, ruộng",
+      "exampleSentence": "随着城市化进程，可耕种的地越来越少。 (Cùng với quá trình đô thị hóa, đất canh tác ngày càng ít đi.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v70fte8dm6vqmnhz1u",
+      "chinese": "地区",
+      "pinyin": "dìqū",
+      "meaning": "khu vực, vùng",
+      "exampleSentence": "这个地区的人们生活水平很高。 (Người dân ở khu vực này có mức sống cao.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fux8dm66gmlz7ww",
+      "chinese": "地图",
+      "pinyin": "dìtú",
+      "meaning": "bản đồ",
+      "exampleSentence": "无论去哪里，地图都是不可或缺的工具。 (Dù đi đâu, bản đồ cũng là một công cụ không thể thiếu.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fw38dm6fssfvzyp",
+      "chinese": "地道",
+      "pinyin": "dìdao",
+      "meaning": "chuẩn, thuần túy",
+      "exampleSentence": "他说的汉语很地道，口音纯正。 (Tiếng Hán anh ấy nói rất chuẩn, giọng điệu thuần khiết.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fwk8dm6m7uybcdf",
+      "chinese": "地面",
+      "pinyin": "dìmiàn",
+      "meaning": "mặt đất, nền đất",
+      "exampleSentence": "降雪导致地面湿滑，行人需注意安全。 (Tuyết rơi khiến mặt đất trơn trượt, người đi bộ cần chú ý an toàn.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70fu08dm6n4a7aoj9",
+      "chinese": "场",
+      "pinyin": "chǎng",
+      "meaning": "trận, buổi",
+      "exampleSentence": "这场精彩的演出赢得了观众的热烈掌声。 (Buổi biểu diễn tuyệt vời này đã nhận được tràng pháo tay nồng nhiệt từ khán giả.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fz48dm6awjk3xha",
+      "chinese": "坚固",
+      "pinyin": "jiāngù",
+      "meaning": "kiên cố, vững chắc",
+      "exampleSentence": "这座桥梁建造得非常坚固，能承受重载。 (Cây cầu này được xây dựng rất kiên cố, có thể chịu được tải trọng lớn.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fvt8dm62hl98y6e",
+      "chinese": "坚强",
+      "pinyin": "jiānqiáng",
+      "meaning": "kiên cường, mạnh mẽ",
+      "exampleSentence": "无论面对何种挑战，他都显得非常坚强。 (Dù đối mặt với bất kỳ thử thách nào, anh ấy đều tỏ ra rất kiên cường.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g2r8dm6ablbohm0",
+      "chinese": "埋怨",
+      "pinyin": "mányuàn",
+      "meaning": "than phiền, oán trách",
+      "exampleSentence": "与其埋怨现状，不如积极寻求解决之道。 (Thay vì than phiền về hiện trạng, tốt hơn hết là tích cực tìm kiếm giải pháp.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fs88dm6vjan90v6",
+      "chinese": "基本",
+      "pinyin": "jīběn",
+      "meaning": "cơ bản, căn bản",
+      "exampleSentence": "学习任何语言都应掌握其基本语法规则。 (Học bất kỳ ngôn ngữ nào cũng nên nắm vững các quy tắc ngữ pháp cơ bản của nó.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fs78dm6ztevlptr",
+      "chinese": "基本上",
+      "pinyin": "jīběn shàng",
+      "meaning": "về cơ bản",
+      "exampleSentence": "经过讨论，我们基本上达成了一致意见。 (Sau khi thảo luận, chúng tôi về cơ bản đã đạt được sự đồng thuận.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70ftv8dm6tsphzrqi",
+      "chinese": "堆",
+      "pinyin": "duī",
+      "meaning": "chất đống, chồng",
+      "exampleSentence": "他的书桌上堆满了各种文件和书籍。 (Bàn làm việc của anh ấy chất đầy các loại tài liệu và sách.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70ftu8dm6m1d4u1g5",
+      "chinese": "堆雪人",
+      "pinyin": "duī xuěrén",
+      "meaning": "nặn người tuyết",
+      "exampleSentence": "下雪天，孩子们最喜欢在院子里堆雪人。 (Vào ngày tuyết rơi, trẻ em thích nhất là đắp người tuyết trong sân.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70frt8dm60mxp3whr",
+      "chinese": "塞",
+      "pinyin": "sāi",
+      "meaning": "nhét, nhồi",
+      "exampleSentence": "他把信悄悄塞进了我手里。 (Anh ấy lén lút nhét lá thư vào tay tôi.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70fsp8dm6nbdtl6rj",
+      "chinese": "增强",
+      "pinyin": "zēngqiáng",
+      "meaning": "tăng cường",
+      "exampleSentence": "体育锻炼能有效增强体质，提高免疫力。 (Tập thể dục thể thao có thể tăng cường thể chất và nâng cao khả năng miễn dịch một cách hiệu quả.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fx48dm67m8djhs1",
+      "chinese": "复兴门",
+      "pinyin": "Fùxīng Mén",
+      "meaning": "Phục Hưng Môn",
+      "exampleSentence": "复兴门地区汇集了诸多金融机构。 (Khu vực Fuxingmen tập trung nhiều tổ chức tài chính.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g278dm6iyy36wva",
+      "chinese": "复印机",
+      "pinyin": "fùyìnjī",
+      "meaning": "máy photocopy",
+      "exampleSentence": "请熟练操作复印机，避免不必要的浪费。 (Vui lòng thao tác máy photocopy thành thạo để tránh lãng phí không cần thiết.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80g0b8dm6p7c7sbj0",
+      "chinese": "外交",
+      "pinyin": "wàijiāo",
+      "meaning": "ngoại giao",
+      "exampleSentence": "发展友好外交关系是国家重要战略。 (Phát triển quan hệ ngoại giao hữu nghị là một chiến lược quan trọng của quốc gia.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70fuc8dm6yxydlbm9",
+      "chinese": "多么",
+      "pinyin": "duōme",
+      "meaning": "thật là, biết bao",
+      "exampleSentence": "这里的自然风光多么迷人啊！ (Phong cảnh thiên nhiên nơi đây thật quyến rũ biết bao!)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70frc8dm6ab9afezb",
+      "chinese": "多半",
+      "pinyin": "duōbàn",
+      "meaning": "phần lớn, có lẽ",
+      "exampleSentence": "鉴于目前的情况，会议多半会推迟举行。 (Với tình hình hiện tại, cuộc họp nhiều khả năng sẽ bị hoãn.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fzg8dm6ao86172m",
+      "chinese": "大方",
+      "pinyin": "dàfāng",
+      "meaning": "tự nhiên, rộng rãi",
+      "exampleSentence": "她待人接物既真诚又大方，深得大家喜爱。 (Cô ấy đối xử với mọi người vừa chân thành vừa rộng lượng, rất được mọi người yêu mến.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70ftb8dm6rl4c03kn",
+      "chinese": "大洋洲",
+      "pinyin": "Dàyángzhōu",
+      "meaning": "châu Đại Dương",
+      "exampleSentence": "大洋洲的岛屿风光令人向往。 (Phong cảnh đảo của Châu Đại Dương thật đáng mơ ước.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fu38dm617mx8r92",
+      "chinese": "大街",
+      "pinyin": "dàjiē",
+      "meaning": "đại lộ, phố lớn",
+      "exampleSentence": "国庆节期间，大街上总是挂满了彩灯。 (Trong dịp Quốc khánh, trên các con phố lớn luôn treo đầy đèn lồng màu sắc.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g3d8dm6xidw8ybu",
+      "chinese": "天空",
+      "pinyin": "tiānkōng",
+      "meaning": "bầu trời",
+      "exampleSentence": "科学家们正在研究天空中的未知现象。 (Các nhà khoa học đang nghiên cứu các hiện tượng chưa biết trên bầu trời.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fw98dm6u9c7ynxs",
+      "chinese": "太太",
+      "pinyin": "tàitai",
+      "meaning": "vợ, bà",
+      "exampleSentence": "李太太在慈善事业方面做出了巨大贡献。 (Bà Lý đã có những đóng góp to lớn trong lĩnh vực từ thiện.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g348dm6m0baiytq",
+      "chinese": "太阳",
+      "pinyin": "tàiyáng",
+      "meaning": "mặt trời",
+      "exampleSentence": "太阳是地球上所有生命的能量来源。 (Mặt trời là nguồn năng lượng của mọi sự sống trên Trái Đất.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fvi8dm69o3dqnjg",
+      "chinese": "失去",
+      "pinyin": "shīqù",
+      "meaning": "mất đi",
+      "exampleSentence": "一旦失去健康，财富便毫无意义。 (Một khi mất đi sức khỏe, của cải sẽ trở nên vô nghĩa.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80g1h8dm6rrkq9e9x",
+      "chinese": "失学",
+      "pinyin": "shī xué",
+      "meaning": "thất học, mất học",
+      "exampleSentence": "贫困是导致许多儿童失学的主要原因。 (Nghèo đói là nguyên nhân chính khiến nhiều trẻ em phải bỏ học.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80g098dm6jeus51ob",
+      "chinese": "失恋",
+      "pinyin": "shī liàn",
+      "meaning": "thất tình",
+      "exampleSentence": "失恋的痛苦让他一度消沉。 (Nỗi đau thất tình đã khiến anh ấy suy sụp một thời gian.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fvh8dm6zlojleyl",
+      "chinese": "失败",
+      "pinyin": "shībài",
+      "meaning": "thất bại",
+      "exampleSentence": "面对失败，我们决不能失去信心。 (Đối mặt với thất bại, chúng ta tuyệt đối không được mất đi sự tự tin.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80g1r8dm6zjo44zif",
+      "chinese": "头儿",
+      "pinyin": "tóur",
+      "meaning": "sếp, thủ trưởng",
+      "exampleSentence": "我们头儿对这个项目提出了很多新要求。 (Sếp của chúng tôi đã đưa ra nhiều yêu cầu mới cho dự án này.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fvg8dm6wxyf250l",
+      "chinese": "女儿",
+      "pinyin": "nǚ'ér",
+      "meaning": "con gái",
+      "exampleSentence": "他的女儿既聪明又懂事，非常孝顺。 (Con gái anh ấy vừa thông minh vừa hiểu chuyện, rất hiếu thảo.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fzi8dm6ojuc0hfp",
+      "chinese": "女孩儿",
+      "pinyin": "nǚháir",
+      "meaning": "con gái",
+      "exampleSentence": "那个女孩儿既聪明又努力，前途不可限量。 (Cô bé đó vừa thông minh vừa chăm chỉ, tương lai vô hạn.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g508dm6acdwv18w",
+      "chinese": "好不",
+      "pinyin": "hǎobù",
+      "meaning": "vô cùng",
+      "exampleSentence": "他得知考试通过，心里好不激动。 (Anh ấy biết tin thi đậu, trong lòng vô cùng xúc động.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fuz8dm651ffdbr8",
+      "chinese": "好像",
+      "pinyin": "hǎoxiàng",
+      "meaning": "có vẻ, giống như",
+      "exampleSentence": "他最近总是沉默不语，好像有什么心事。 (Gần đây anh ấy luôn im lặng, hình như có chuyện gì đó trong lòng.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g6b8dm6d3ik0pkw",
+      "chinese": "好在",
+      "pinyin": "hǎozài",
+      "meaning": "may mắn là",
+      "exampleSentence": "尽管天气不好，好在会议如期举行。 (Mặc dù thời tiết không tốt, may mắn là cuộc họp vẫn diễn ra theo đúng lịch trình.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80g0z8dm6vefd9vb8",
+      "chinese": "好心",
+      "pinyin": "hǎoxīn",
+      "meaning": "lòng tốt",
+      "exampleSentence": "他之所以帮助我，完全是出于一片好心。 (Anh ấy giúp tôi hoàn toàn là vì lòng tốt.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70ft48dm6f7ie4hoz",
+      "chinese": "好玩儿",
+      "pinyin": "hǎowánr",
+      "meaning": "vui, thú vị",
+      "exampleSentence": "这款游戏既好玩儿又富有教育意义。 (Trò chơi này vừa vui vừa mang ý nghĩa giáo dục.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fud8dm637nmruqa",
+      "chinese": "如今",
+      "pinyin": "rújīn",
+      "meaning": "ngày nay, hiện nay",
+      "exampleSentence": "如今，科技发展日新月异，生活便利许多。 (Ngày nay, khoa học công nghệ phát triển nhanh chóng, cuộc sống tiện lợi hơn rất nhiều.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70fti8dm6hq0584va",
+      "chinese": "姑娘",
+      "pinyin": "gūniang",
+      "meaning": "cô gái",
+      "exampleSentence": "那位姑娘既聪明又善良，深得大家喜爱。 (Cô gái đó vừa thông minh vừa tốt bụng, được mọi người yêu mến sâu sắc.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g5o8dm6viayl4ug",
+      "chinese": "姓名",
+      "pinyin": "xìngmíng",
+      "meaning": "họ tên",
+      "exampleSentence": "申请者需提供真实的姓名和联系方式。 (Người đăng ký cần cung cấp họ tên và thông tin liên hệ chính xác.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g6s8dm6cxddtv13",
+      "chinese": "子",
+      "pinyin": "zǐ",
+      "meaning": "con trai",
+      "exampleSentence": "他是远近闻名的孝子，深受乡邻敬重。 (Anh ấy là một người con hiếu thảo nổi tiếng gần xa, được hàng xóm láng giềng rất mực kính trọng.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g6q8dm6vzopib83",
+      "chinese": "孝",
+      "pinyin": "xiào",
+      "meaning": "hiếu thảo",
+      "exampleSentence": "他对父母甚孝，赢得众人赞誉。 (Anh ấy rất hiếu thảo với cha mẹ, giành được sự khen ngợi của mọi người.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fus8dm6jfwdbbgt",
+      "chinese": "孩子",
+      "pinyin": "háizi",
+      "meaning": "trẻ con, con",
+      "exampleSentence": "这些孩子既聪明又活泼，深得老师喜爱。 (Những đứa trẻ này vừa thông minh vừa hiếu động, rất được thầy cô yêu mến.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g6j8dm6reso32sg",
+      "chinese": "安定",
+      "pinyin": "āndìng",
+      "meaning": "ổn định, yên ổn",
+      "exampleSentence": "唯有社会安定，经济才能持续发展。 (Chỉ khi xã hội ổn định, kinh tế mới có thể phát triển bền vững.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g4g8dm6b6bgvtyc",
+      "chinese": "安慰",
+      "pinyin": "ānwèi",
+      "meaning": "an ủi",
+      "exampleSentence": "面对失败，他主动给予队友安慰。 (Đối mặt với thất bại, anh ấy chủ động an ủi đồng đội.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g0p8dm6dhlg2pwg",
+      "chinese": "完全",
+      "pinyin": "wánquán",
+      "meaning": "hoàn toàn, toàn bộ",
+      "exampleSentence": "我完全同意你的看法，这确实是个好主意。 (Tôi hoàn toàn đồng ý với ý kiến của bạn, đây thực sự là một ý tưởng hay.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fw88dm6fb4km05r",
+      "chinese": "实在",
+      "pinyin": "shízài",
+      "meaning": "thực sự, thật sự",
+      "exampleSentence": "这项任务实在太复杂了，需要更多时间。 (Nhiệm vụ này thực sự quá phức tạp, cần thêm thời gian.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70fr88dm63ngh2wkx",
+      "chinese": "实现",
+      "pinyin": "shíxiàn",
+      "meaning": "thực hiện, đạt được",
+      "exampleSentence": "政府致力于实现经济的可持续发展。 (Chính phủ cam kết thực hiện phát triển kinh tế bền vững.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70frf8dm6g05fu0b4",
+      "chinese": "实话",
+      "pinyin": "shíhuà",
+      "meaning": "sự thật, lời thật",
+      "exampleSentence": "无论多么困难，我们都应该说实话。 (Dù khó khăn đến mấy, chúng ta cũng nên nói sự thật.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80g0g8dm6yqnynxmq",
+      "chinese": "家伙",
+      "pinyin": "jiāhuo",
+      "meaning": "gã, tên, đồ",
+      "exampleSentence": "那个家伙总是言行不一，让人难以信任。 (Tên đó luôn nói một đằng làm một nẻo, khiến người khác khó tin tưởng.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g668dm6ln4nht34",
+      "chinese": "家务",
+      "pinyin": "jiāwù",
+      "meaning": "việc nhà",
+      "exampleSentence": "家庭成员应该共同分担家务。 (Các thành viên trong gia đình nên cùng nhau chia sẻ việc nhà.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g698dm6x9kpcwd8",
+      "chinese": "家教",
+      "pinyin": "jiājiào",
+      "meaning": "gia sư",
+      "exampleSentence": "为了提升成绩，他请了专业的家教。 (Để cải thiện thành tích, anh ấy đã thuê một gia sư chuyên nghiệp.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80g1m8dm6ekmoulzc",
+      "chinese": "富强",
+      "pinyin": "fùqiáng",
+      "meaning": "giàu mạnh",
+      "exampleSentence": "实现祖国富强是每个公民的共同愿望。 (Thực hiện mục tiêu Tổ quốc giàu mạnh là nguyện vọng chung của mỗi công dân.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80g0x8dm6ejjxbo8s",
+      "chinese": "富翁",
+      "pinyin": "fùwēng",
+      "meaning": "người giàu",
+      "exampleSentence": "这位富翁既捐赠巨款又积极参与慈善活动。 (Vị phú ông này vừa quyên góp số tiền lớn vừa tích cực tham gia các hoạt động từ thiện.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70frg8dm6tve4fj5g",
+      "chinese": "对于",
+      "pinyin": "duìyú",
+      "meaning": "đối với, về",
+      "exampleSentence": "对于这个问题，专家们持有不同的看法。 (Đối với vấn đề này, các chuyên gia có những quan điểm khác nhau.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fuy8dm6piwqagyu",
+      "chinese": "对面",
+      "pinyin": "duìmiàn",
+      "meaning": "đối diện",
+      "exampleSentence": "大学对面那所建筑，正是我们所寻找的图书馆。 (Tòa nhà đối diện trường đại học chính là thư viện mà chúng tôi đang tìm kiếm.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g3a8dm60u5xm0yj",
+      "chinese": "寻常",
+      "pinyin": "xúncháng",
+      "meaning": "bình thường",
+      "exampleSentence": "这并非寻常之事，我们必须认真对待。 (Đây không phải là chuyện bình thường, chúng ta phải đối xử nghiêm túc.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fs58dm688pa1fk6",
+      "chinese": "封",
+      "pinyin": "fēng",
+      "meaning": "lượng từ thư",
+      "exampleSentence": "这封邮件的内容非常重要，请务必阅读。 (Nội dung email này rất quan trọng, xin vui lòng đọc kỹ.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fvq8dm6863koy55",
+      "chinese": "小孩子",
+      "pinyin": "xiǎoháizi",
+      "meaning": "trẻ con",
+      "exampleSentence": "小孩子天真烂漫，对世界充满好奇。 (Trẻ con ngây thơ trong sáng, tràn đầy sự tò mò về thế giới.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fxy8dm6h3tj0uoz",
+      "chinese": "尴尬",
+      "pinyin": "gāngà",
+      "meaning": "lúng túng, ngượng",
+      "exampleSentence": "他之所以感到尴尬，是因为忘记了对方的名字。 (Anh ấy cảm thấy xấu hổ là vì đã quên tên của đối phương.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g488dm6xsjj81vz",
+      "chinese": "尽管",
+      "pinyin": "jǐnguǎn",
+      "meaning": "mặc dù",
+      "exampleSentence": "尽管任务艰巨，我们仍会全力以赴。 (Mặc dù nhiệm vụ khó khăn, chúng tôi vẫn sẽ cố gắng hết sức.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fzp8dm6e739grrk",
+      "chinese": "尽量",
+      "pinyin": "jìnliàng",
+      "meaning": "cố gắng hết sức",
+      "exampleSentence": "我们应尽量避免不必要的冲突。 (Chúng ta nên cố gắng hết sức để tránh những xung đột không cần thiết.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70ft18dm64cd9a43k",
+      "chinese": "展出",
+      "pinyin": "zhǎnchū",
+      "meaning": "trưng bày, triển lãm",
+      "exampleSentence": "此次画展将展出多位艺术家的作品。 (Triển lãm tranh lần này sẽ trưng bày tác phẩm của nhiều nghệ sĩ.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80g1g8dm6c6dh1nrb",
+      "chinese": "工程",
+      "pinyin": "gōngchéng",
+      "meaning": "công trình, dự án",
+      "exampleSentence": "这项工程耗资巨大，预计三年内完成。 (Công trình này tiêu tốn một khoản tiền khổng lồ, dự kiến hoàn thành trong vòng ba năm.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fwn8dm6trjbtg28",
+      "chinese": "左顾右盼",
+      "pinyin": "zuǒ gù yòu pàn",
+      "meaning": "ngó nghiêng, nhìn quanh",
+      "exampleSentence": "他之所以左顾右盼，是因为对周围环境感到不安。 (Anh ấy nhìn ngang ngó dọc là vì cảm thấy bất an với môi trường xung quanh.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g3f8dm6im0hx5tz",
+      "chinese": "巨大",
+      "pinyin": "jùdà",
+      "meaning": "khổng lồ",
+      "exampleSentence": "这项改革对社会产生了巨大的影响。 (Cải cách này đã tạo ra ảnh hưởng to lớn đến xã hội.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fyi8dm6wg7mh9xt",
+      "chinese": "差",
+      "pinyin": "chà",
+      "meaning": "kém, tệ",
+      "exampleSentence": "他的学习成绩很差，需要加倍努力。 (Thành tích học tập của anh ấy rất kém, cần phải nỗ lực gấp đôi.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80g1n8dm60hkx5ohl",
+      "chinese": "希望工程",
+      "pinyin": "Xīwàng Gōngchéng",
+      "meaning": "Dự án Hy Vọng",
+      "exampleSentence": "希望工程旨在帮助贫困地区的孩子接受教育。 (\"Dự án Hy vọng\" nhằm mục đích giúp trẻ em ở các vùng nghèo khó được tiếp cận giáo dục.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fuk8dm6qi9jzcmb",
+      "chinese": "平安",
+      "pinyin": "píng'ān",
+      "meaning": "bình an",
+      "exampleSentence": "无论身在何处，我们都愿你平安。 (Dù bạn ở bất cứ đâu, chúng tôi đều mong bạn bình an.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fwf8dm6zekz7zdt",
+      "chinese": "平淡",
+      "pinyin": "píngdàn",
+      "meaning": "bình thường, nhạt nhẽo",
+      "exampleSentence": "虽然生活有时平淡，但我们仍要积极面对。 (Mặc dù cuộc sống đôi khi bình dị, nhưng chúng ta vẫn phải đối mặt một cách tích cực.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fxt8dm6samewa90",
+      "chinese": "并",
+      "pinyin": "bìng",
+      "meaning": "và, đồng thời",
+      "exampleSentence": "他的理论并不能完全解释这种现象。 (Lý thuyết của anh ấy không thể giải thích hoàn toàn hiện tượng này.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fx28dm60o7ivty3",
+      "chinese": "建国门",
+      "pinyin": "Jiànguó Mén",
+      "meaning": "Kiến Quốc Môn",
+      "exampleSentence": "建国门是北京重要的交通枢纽之一。 (Jianguomen là một trong những trung tâm giao thông quan trọng của Bắc Kinh.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g5j8dm6kwgcg3pi",
+      "chinese": "开办",
+      "pinyin": "kāibàn",
+      "meaning": "mở, thành lập",
+      "exampleSentence": "政府计划开办更多社区服务中心。 (Chính phủ có kế hoạch mở thêm nhiều trung tâm dịch vụ cộng đồng.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g2g8dm6aedqngku",
+      "chinese": "开夜车",
+      "pinyin": "kāi yèchē",
+      "meaning": "thức đêm làm việc",
+      "exampleSentence": "临近考试，学生们常常开夜车复习功课。 (Gần đến kỳ thi, học sinh thường xuyên thức đêm ôn bài.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fzz8dm6cbvr64l3",
+      "chinese": "开心",
+      "pinyin": "kāixīn",
+      "meaning": "vui vẻ, vui sướng",
+      "exampleSentence": "之所以开心，是因为努力终有回报。 (Sở dĩ vui vẻ là vì nỗ lực cuối cùng cũng có hồi đáp.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fzh8dm6y2n6j8jp",
+      "chinese": "开朗",
+      "pinyin": "kāilǎng",
+      "meaning": "vui vẻ, phóng khoáng",
+      "exampleSentence": "保持开朗的心态，是应对生活挑战的关键。 (Giữ một thái độ cởi mở và lạc quan là chìa khóa để đối phó với những thách thức trong cuộc sống.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80g1u8dm6tlfincc5",
+      "chinese": "弄",
+      "pinyin": "nòng",
+      "meaning": "làm, xử lý",
+      "exampleSentence": "这个问题太复杂了，我实在弄不明白。 (Vấn đề này quá phức tạp, tôi thực sự không thể hiểu nổi.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fxc8dm6onfm467n",
+      "chinese": "当",
+      "pinyin": "dāng",
+      "meaning": "vào lúc",
+      "exampleSentence": "当他面对挑战时，总能保持冷静与理性。 (Khi đối mặt với thử thách, anh ấy luôn giữ được sự bình tĩnh và lý trí.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80g138dm6ptsc4tlh",
+      "chinese": "当初",
+      "pinyin": "dāngchū",
+      "meaning": "ban đầu, lúc đầu",
+      "exampleSentence": "当初的决定，至今仍影响着我们的生活。 (Quyết định ban đầu vẫn đang ảnh hưởng đến cuộc sống của chúng ta cho đến tận bây giờ.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fuq8dm65b4gwh92",
+      "chinese": "当时",
+      "pinyin": "dāngshí",
+      "meaning": "lúc đó",
+      "exampleSentence": "当时我们面临着一个艰难的选择。 (Lúc đó, chúng tôi đang đối mặt với một lựa chọn khó khăn.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80g118dm6qwn35emo",
+      "chinese": "当时",
+      "pinyin": "dāngshí",
+      "meaning": "lúc đó, khi ấy",
+      "exampleSentence": "当时，无论遇到多大挑战，他都坚持不懈。 (Khi đó, dù gặp phải thử thách lớn đến mấy, anh ấy vẫn kiên trì không ngừng.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fv88dm64ulqejip",
+      "chinese": "彩虹",
+      "pinyin": "cǎihóng",
+      "meaning": "cầu vồng",
+      "exampleSentence": "经历风雨之后，天空往往会出现美丽的彩虹。 (Sau khi trải qua mưa gió, bầu trời thường xuất hiện cầu vồng tuyệt đẹp.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g478dm6xrv8n6c3",
+      "chinese": "彼此",
+      "pinyin": "bǐcǐ",
+      "meaning": "lẫn nhau",
+      "exampleSentence": "团队成员之间应彼此信任，方能高效协作。 (Các thành viên trong nhóm nên tin tưởng lẫn nhau để có thể hợp tác hiệu quả.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80g0v8dm6j1d5av0g",
+      "chinese": "得到",
+      "pinyin": "dédào",
+      "meaning": "đạt được, nhận",
+      "exampleSentence": "他的努力终于得到了大家的认可和支持。 (Nỗ lực của anh ấy cuối cùng đã nhận được sự công nhận và ủng hộ của mọi người.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v90g578dm6f1nnovwu",
+      "chinese": "得意",
+      "pinyin": "déyì",
+      "meaning": "đắc ý, tự mãn",
+      "exampleSentence": "他成功解决了难题，脸上露出得意的笑容。 (Anh ấy đã giải quyết thành công vấn đề khó khăn, trên mặt lộ ra nụ cười đắc ý.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fzw8dm6xirxpk48",
+      "chinese": "微笑",
+      "pinyin": "wēixiào",
+      "meaning": "mỉm cười",
+      "exampleSentence": "面对困境，她依然保持着乐观的微笑。 (Đối mặt với khó khăn, cô ấy vẫn giữ nụ cười lạc quan.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fv08dm6l8rq5shz",
+      "chinese": "心事",
+      "pinyin": "xīnshì",
+      "meaning": "tâm sự, lo lắng",
+      "exampleSentence": "她面露愁容，似乎有心事，我便没有打扰。 (Cô ấy lộ vẻ mặt buồn rầu, dường như có tâm sự, nên tôi đã không làm phiền.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fzl8dm6rmzwss3q",
+      "chinese": "心爱",
+      "pinyin": "xīn'ài",
+      "meaning": "yêu quý",
+      "exampleSentence": "她对这份心爱的旧书，总是格外珍惜。 (Cô ấy luôn đặc biệt trân trọng cuốn sách cũ yêu thích này.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g4f8dm6qrmcs7b5",
+      "chinese": "心疼",
+      "pinyin": "xīnténg",
+      "meaning": "xót xa",
+      "exampleSentence": "看到他如此努力，我真有点心疼他。 (Thấy anh ấy cố gắng như vậy, tôi thực sự có chút xót xa cho anh ấy.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g058dm6rpeh1n1q",
+      "chinese": "忧愁",
+      "pinyin": "yōuchóu",
+      "meaning": "buồn rầu, lo lắng",
+      "exampleSentence": "面对困境，他脸上显露出忧愁。 (Đối mặt với khó khăn, trên mặt anh ấy hiện rõ vẻ ưu sầu.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g3h8dm6ee6o87az",
+      "chinese": "快速",
+      "pinyin": "kuàisù",
+      "meaning": "nhanh chóng",
+      "exampleSentence": "经济的快速发展带来了许多新机遇。 (Sự phát triển nhanh chóng của kinh tế đã mang lại nhiều cơ hội mới.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g2s8dm6wsn332vl",
+      "chinese": "态度",
+      "pinyin": "tàidu",
+      "meaning": "thái độ, cách cư xử",
+      "exampleSentence": "他的工作态度既认真又负责，值得学习。 (Thái độ làm việc của anh ấy vừa nghiêm túc vừa có trách nhiệm, đáng để học hỏi.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g368dm6lvy1hh8m",
+      "chinese": "急促",
+      "pinyin": "jícù",
+      "meaning": "gấp gáp, vội vàng",
+      "exampleSentence": "他因为紧张，呼吸变得异常急促。 (Vì căng thẳng, hơi thở của anh ấy trở nên gấp gáp bất thường.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g5p8dm6nb4bdv0p",
+      "chinese": "性别",
+      "pinyin": "xìngbié",
+      "meaning": "giới tính",
+      "exampleSentence": "无论性别，每个人都应享有平等的权利。 (Bất kể giới tính, mỗi người đều phải được hưởng quyền bình đẳng.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g5z8dm6slv8wu16",
+      "chinese": "总之",
+      "pinyin": "zǒngzhī",
+      "meaning": "tóm lại",
+      "exampleSentence": "他有很多缺点，但总之是个好人。 (Anh ấy có nhiều khuyết điểm, nhưng nói chung là một người tốt.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g618dm6oj0jnyzb",
+      "chinese": "总得",
+      "pinyin": "zǒngděi",
+      "meaning": "phải, nhất định phải",
+      "exampleSentence": "无论遇到什么困难，我们总得面对。 (Dù gặp phải khó khăn gì, chúng ta cũng phải đối mặt.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v70fry8dm6j5r0b23v",
+      "chinese": "恋恋不舍",
+      "pinyin": "liànliàn bù shě",
+      "meaning": "lưu luyến, không nỡ rời",
+      "exampleSentence": "孩子们恋恋不舍地离开了动物园。 (Những đứa trẻ lưu luyến không rời sở thú.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fze8dm67rkhveas",
+      "chinese": "恋爱",
+      "pinyin": "liàn'ài",
+      "meaning": "yêu, tình yêu",
+      "exampleSentence": "他们的恋爱故事既浪漫又感人，令人羡慕。 (Câu chuyện tình yêu của họ vừa lãng mạn vừa cảm động, khiến người khác phải ngưỡng mộ.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g468dm63t7op0i8",
+      "chinese": "恢复",
+      "pinyin": "huīfù",
+      "meaning": "phục hồi",
+      "exampleSentence": "经过多方努力，受损的生态系统已开始恢复。 (Sau nhiều nỗ lực, hệ sinh thái bị hư hại đã bắt đầu phục hồi.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g3j8dm6eu23tmo7",
+      "chinese": "悬",
+      "pinyin": "xuán",
+      "meaning": "treo, lơ lửng",
+      "exampleSentence": "一轮明月高高地悬挂在夜空中。 (Một vầng trăng sáng treo lơ lửng trên bầu trời đêm.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g3b8dm60ylm1sll",
+      "chinese": "惊呆",
+      "pinyin": "jīng dāi",
+      "meaning": "sửng sốt, kinh ngạc",
+      "exampleSentence": "听到这个突如其来的消息，所有人都惊呆了。 (Nghe tin tức bất ngờ này, mọi người đều kinh ngạc.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fs28dm690dvsqe4",
+      "chinese": "想念",
+      "pinyin": "xiǎngniàn",
+      "meaning": "nhớ nhung",
+      "exampleSentence": "无论身在何处，我都会深深想念故乡。 (Dù ở bất cứ đâu, tôi cũng sẽ luôn nhớ sâu sắc quê hương.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70frq8dm6s0kq553t",
+      "chinese": "想法",
+      "pinyin": "xiǎngfǎ",
+      "meaning": "ý tưởng, suy nghĩ",
+      "exampleSentence": "我们尊重每个人的不同想法。 (Chúng tôi tôn trọng những ý tưởng khác nhau của mỗi người.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fv68dm69w4ftffq",
+      "chinese": "意义",
+      "pinyin": "yìyì",
+      "meaning": "ý nghĩa, giá trị",
+      "exampleSentence": "这项研究对学科发展具有深远的意义。 (Nghiên cứu này có ý nghĩa sâu sắc đối với sự phát triển của ngành học.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fxv8dm6wq71u533",
+      "chinese": "意外",
+      "pinyin": "yìwài",
+      "meaning": "bất ngờ, tai nạn",
+      "exampleSentence": "这项研究成果令人意外，引发了广泛讨论。 (Kết quả nghiên cứu này thật bất ngờ, đã gây ra một cuộc thảo luận rộng rãi.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g398dm6frsh14b4",
+      "chinese": "意识",
+      "pinyin": "yìshí",
+      "meaning": "ý thức, nhận ra",
+      "exampleSentence": "他之所以成功，是因为他很早就意识到了市场变化。 (Anh ấy thành công là vì anh ấy đã sớm nhận thức được sự thay đổi của thị trường.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80g148dm66xw80ydf",
+      "chinese": "感激",
+      "pinyin": "gǎnjī",
+      "meaning": "cảm kích, biết ơn",
+      "exampleSentence": "我由衷地感激您对我的信任与支持。 (Tôi chân thành biết ơn sự tin tưởng và ủng hộ của bạn dành cho tôi.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fwy8dm6bd9mlzf0",
+      "chinese": "愣",
+      "pinyin": "lèng",
+      "meaning": "sững sờ, ngây người",
+      "exampleSentence": "听到这个突如其来的消息，他当场愣住了。 (Nghe tin tức bất ngờ này, anh ấy đứng sững sờ tại chỗ.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80g1q8dm6pozhlr27",
+      "chinese": "愤怒",
+      "pinyin": "fènnù",
+      "meaning": "tức giận, phẫn nộ",
+      "exampleSentence": "对于这种不公平待遇，人们感到非常愤怒。 (Đối với sự đối xử bất công này, mọi người cảm thấy vô cùng tức giận.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fuj8dm6yveecg9j",
+      "chinese": "愿",
+      "pinyin": "yuàn",
+      "meaning": "mong, muốn",
+      "exampleSentence": "我愿尽我所能，为社会贡献一份力量。 (Tôi nguyện làm hết sức mình để đóng góp một phần sức lực cho xã hội.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70fr68dm6gg7qlt7p",
+      "chinese": "愿望",
+      "pinyin": "yuànwàng",
+      "meaning": "ước muốn, nguyện vọng",
+      "exampleSentence": "实现这个愿望，需要我们付出巨大的努力。 (Để thực hiện được ước muốn này, chúng ta cần phải nỗ lực rất lớn.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80g128dm698kq6732",
+      "chinese": "慈善家",
+      "pinyin": "císhànjiā",
+      "meaning": "nhà từ thiện",
+      "exampleSentence": "这位慈善家既慷慨大方又热心公益。 (Vị nhà hảo tâm này vừa hào phóng vừa nhiệt tình với các hoạt động công ích.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v90g6e8dm6zqex1fmd",
+      "chinese": "懂事",
+      "pinyin": "dǒngshì",
+      "meaning": "hiểu chuyện, biết điều",
+      "exampleSentence": "她是个懂事的孩子，从不让父母操心。 (Cô bé là một đứa trẻ hiểu chuyện, không bao giờ làm cha mẹ phải lo lắng.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fv98dm6mcwoj2pz",
+      "chinese": "成功",
+      "pinyin": "chénggōng",
+      "meaning": "thành công",
+      "exampleSentence": "成功并非偶然，而是长期努力的必然结果。 (Thành công không phải là ngẫu nhiên, mà là kết quả tất yếu của sự nỗ lực lâu dài.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g6n8dm6c8sitcyy",
+      "chinese": "成就",
+      "pinyin": "chéngjiù",
+      "meaning": "thành tựu, thành công",
+      "exampleSentence": "他在学术上取得了令人瞩目的成就。 (Anh ấy đã đạt được những thành tựu đáng kể trong lĩnh vực học thuật.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fy88dm6npy25dzw",
+      "chinese": "成语",
+      "pinyin": "chéngyǔ",
+      "meaning": "thành ngữ",
+      "exampleSentence": "学习成语不仅能丰富词汇，还能了解文化。 (Học thành ngữ không chỉ làm phong phú vốn từ vựng mà còn giúp hiểu biết về văn hóa.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fv28dm6piyocted",
+      "chinese": "所",
+      "pinyin": "suǒ",
+      "meaning": "lượng từ công trình",
+      "exampleSentence": "他所毕业的大学，是国内一所著名学府。 (Trường đại học mà anh ấy tốt nghiệp là một học viện nổi tiếng trong nước.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g3u8dm6ua5imjyc",
+      "chinese": "手忙脚乱",
+      "pinyin": "shǒu máng jiǎo luàn",
+      "meaning": "luống cuống, bối rối",
+      "exampleSentence": "面对突如其来的变故，他显得手忙脚乱。 (Đối mặt với sự thay đổi đột ngột, anh ấy trở nên lúng túng, tay chân luống cuống.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fxl8dm6s1683v1g",
+      "chinese": "手指",
+      "pinyin": "shǒuzhǐ",
+      "meaning": "ngón tay",
+      "exampleSentence": "他的手指灵活地在琴键上跳跃。 (Các ngón tay của anh ấy lướt nhẹ nhàng trên các phím đàn.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70ftx8dm6qmrrkn74",
+      "chinese": "打",
+      "pinyin": "dǎ",
+      "meaning": "đánh, đập",
+      "exampleSentence": "为了打赢这场比赛，队员们付出了巨大努力。 (Để giành chiến thắng trong trận đấu này, các cầu thủ đã nỗ lực rất nhiều.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fws8dm6ccwxpsyj",
+      "chinese": "打交道",
+      "pinyin": "dǎ jiāodao",
+      "meaning": "giao thiệp, tiếp xúc",
+      "exampleSentence": "无论与谁打交道，他都坚持诚信原则。 (Dù giao tiếp với ai, anh ấy cũng kiên trì nguyên tắc trung thực.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g268dm6eltvzo91",
+      "chinese": "打印机",
+      "pinyin": "dǎyìnjī",
+      "meaning": "máy in",
+      "exampleSentence": "由于打印机故障，文件无法及时输出。 (Do máy in bị lỗi, tài liệu không thể xuất ra kịp thời.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fwp8dm667ellcek",
+      "chinese": "打招呼",
+      "pinyin": "dǎ zhāohu",
+      "meaning": "chào hỏi",
+      "exampleSentence": "每次见面，他都会热情地与大家打招呼。 (Mỗi lần gặp mặt, anh ấy đều nhiệt tình chào hỏi mọi người.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g548dm6prvvm91s",
+      "chinese": "打气",
+      "pinyin": "dǎ qì",
+      "meaning": "bơm hơi, cổ vũ",
+      "exampleSentence": "无论遇到多大困难，队友们都会互相打气。 (Dù gặp khó khăn đến mấy, các đồng đội cũng sẽ động viên lẫn nhau.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v70ftw8dm64qqfvdcq",
+      "chinese": "打雪仗",
+      "pinyin": "dǎ xuězhàng",
+      "meaning": "đánh trận tuyết",
+      "exampleSentence": "孩子们在雪地里开心地打雪仗，笑声不断。 (Trẻ em vui vẻ chơi ném tuyết trên nền tuyết, tiếng cười không ngớt.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80g1v8dm6wuk5mb5p",
+      "chinese": "技巧",
+      "pinyin": "jìqiǎo",
+      "meaning": "kỹ năng, kỹ xảo",
+      "exampleSentence": "掌握演讲技巧对职场发展至关重要。 (Nắm vững kỹ năng thuyết trình là vô cùng quan trọng đối với sự phát triển sự nghiệp.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g308dm6w6tsr9a2",
+      "chinese": "抓",
+      "pinyin": "zhuā",
+      "meaning": "nắm, bắt",
+      "exampleSentence": "警方正在全力以赴抓捕这名逃犯。 (Cảnh sát đang dốc toàn lực để bắt giữ tên tội phạm bỏ trốn này.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g5n8dm6kmu44n1g",
+      "chinese": "投稿",
+      "pinyin": "tóu gǎo",
+      "meaning": "gửi bài",
+      "exampleSentence": "许多年轻人热衷于向网络平台投稿。 (Nhiều người trẻ rất nhiệt tình gửi bài viết cho các nền tảng trực tuyến.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80g1d8dm6fniv72fb",
+      "chinese": "抚养",
+      "pinyin": "fǔyǎng",
+      "meaning": "nuôi dưỡng, chăm sóc",
+      "exampleSentence": "离婚后，孩子由母亲独自抚养长大。 (Sau khi ly hôn, đứa trẻ được người mẹ một mình nuôi dưỡng khôn lớn.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v90g1y8dm6yi8gh98u",
+      "chinese": "报仇",
+      "pinyin": "bào chóu",
+      "meaning": "trả thù, báo thù",
+      "exampleSentence": "君子报仇，十年不晚。 (Quân tử trả thù, mười năm chưa muộn.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g2j8dm65xkzhege",
+      "chinese": "担当",
+      "pinyin": "dāndāng",
+      "meaning": "đảm đương, gánh vác",
+      "exampleSentence": "他勇于担当责任，赢得了大家的信任。 (Anh ấy dũng cảm gánh vác trách nhiệm, giành được sự tin tưởng của mọi người.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g518dm69zl1gpbr",
+      "chinese": "拉链",
+      "pinyin": "lāliàn",
+      "meaning": "dây kéo",
+      "exampleSentence": "这条裤子的拉链既结实又顺滑，质量很好。 (Khóa kéo của chiếc quần này vừa chắc chắn vừa trơn tru, chất lượng rất tốt.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g1t8dm6qyx5673q",
+      "chinese": "拍",
+      "pinyin": "pāi",
+      "meaning": "vỗ, đập",
+      "exampleSentence": "他喜欢用手机拍下生活中的美好瞬间。 (Anh ấy thích dùng điện thoại chụp lại những khoảnh khắc đẹp trong cuộc sống.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fwv8dm6on8nlbs6",
+      "chinese": "招手",
+      "pinyin": "zhāo shǒu",
+      "meaning": "vẫy tay",
+      "exampleSentence": "他远远地向我招手，示意我过去。 (Anh ấy vẫy tay từ xa về phía tôi, ra hiệu tôi đi tới.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80g0o8dm66vk3xwa1",
+      "chinese": "拥有",
+      "pinyin": "yōngyǒu",
+      "meaning": "sở hữu, có",
+      "exampleSentence": "每个人都应该拥有追求梦想的权利。 (Mỗi người đều nên có quyền theo đuổi ước mơ của mình.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70frs8dm6hult91ht",
+      "chinese": "拼命",
+      "pinyin": "pīnmìng",
+      "meaning": "hết sức, liều mạng",
+      "exampleSentence": "为了实现梦想，他拼命工作。 (Để thực hiện ước mơ, anh ấy đã làm việc cật lực.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v90g4m8dm6f25xh2sd",
+      "chinese": "指",
+      "pinyin": "zhǐ",
+      "meaning": "chỉ",
+      "exampleSentence": "这里所指的“发展”，并非仅指经济增长。 (“Phát triển” được đề cập ở đây không chỉ là tăng trưởng kinh tế.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v70frw8dm67nyqzm3m",
+      "chinese": "挥",
+      "pinyin": "huī",
+      "meaning": "vẫy, vung",
+      "exampleSentence": "众人挥手告别，场面十分感人。 (Mọi người vẫy tay chào tạm biệt, khung cảnh thật cảm động.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fxm8dm68y9tl1n4",
+      "chinese": "捏",
+      "pinyin": "niē",
+      "meaning": "véo, bóp",
+      "exampleSentence": "她轻轻捏住文件，生怕弄皱。 (Cô ấy nhẹ nhàng kẹp tài liệu, sợ làm nhăn nó.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80g1f8dm6fvz2zthh",
+      "chinese": "捐",
+      "pinyin": "juān",
+      "meaning": "quyên góp, hiến tặng",
+      "exampleSentence": "他决定将部分遗产捐给慈善机构。 (Anh ấy quyết định quyên góp một phần tài sản thừa kế của mình cho các tổ chức từ thiện.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fzs8dm6sbre51ja",
+      "chinese": "捧",
+      "pinyin": "pěng",
+      "meaning": "bưng, nâng",
+      "exampleSentence": "小女孩儿小心翼翼地捧着一束鲜花。 (Cô bé cẩn thận ôm một bó hoa tươi.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g538dm6loq4ene2",
+      "chinese": "推",
+      "pinyin": "tuī",
+      "meaning": "đẩy",
+      "exampleSentence": "他用力推开那扇沉重的木门。 (Anh ấy dùng sức đẩy cánh cửa gỗ nặng nề đó ra.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fwh8dm6r29i2p46",
+      "chinese": "推辞",
+      "pinyin": "tuīcí",
+      "meaning": "từ chối, khước từ",
+      "exampleSentence": "他多次推辞了晋升机会，选择留在基层工作。 (Anh ấy đã nhiều lần từ chối cơ hội thăng tiến, chọn ở lại làm việc ở cấp cơ sở.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80g1o8dm60jtq48cg",
+      "chinese": "提高",
+      "pinyin": "tígāo",
+      "meaning": "nâng cao, cải thiện",
+      "exampleSentence": "提高效率既能节省时间又能降低成本。 (Nâng cao hiệu quả vừa có thể tiết kiệm thời gian vừa giảm chi phí.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fxg8dm6yufzx9iy",
+      "chinese": "摘",
+      "pinyin": "zhāi",
+      "meaning": "hái, ngắt",
+      "exampleSentence": "之所以能摘得桂冠，是因为他付出了巨大的努力。 (Lý do anh ấy có thể giành được vòng nguyệt quế là vì anh ấy đã nỗ lực rất lớn.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g218dm6fm8napml",
+      "chinese": "操作",
+      "pinyin": "cāozuò",
+      "meaning": "thao tác, vận hành",
+      "exampleSentence": "熟练操作设备是完成任务的关键。 (Thao tác thiết bị thành thạo là chìa khóa để hoàn thành nhiệm vụ.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fv58dm6qdqpqsp4",
+      "chinese": "支",
+      "pinyin": "zhī",
+      "meaning": "lượng từ bài hát",
+      "exampleSentence": "他从笔筒里取出了一支笔，开始写字。 (Anh ấy lấy một cây bút từ ống đựng bút và bắt đầu viết.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g4s8dm675mnnun4",
+      "chinese": "收",
+      "pinyin": "shōu",
+      "meaning": "thu, gom",
+      "exampleSentence": "会议结束后，请大家务必收好自己的文件。 (Sau khi cuộc họp kết thúc, mọi người hãy nhớ cất giữ tài liệu của mình cẩn thận.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g198dm6k45iqbat",
+      "chinese": "收入",
+      "pinyin": "shōurù",
+      "meaning": "thu nhập",
+      "exampleSentence": "他的兼职收入足以支付日常开销。 (Thu nhập từ công việc bán thời gian của anh ấy đủ để chi trả các khoản chi tiêu hàng ngày.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fu18dm6qp1v6y61",
+      "chinese": "收成",
+      "pinyin": "shōucheng",
+      "meaning": "mùa màng, thu hoạch",
+      "exampleSentence": "今年的粮食收成很好，农民们都喜笑颜开。 (Năm nay thu hoạch ngũ cốc rất tốt, nông dân ai nấy đều hớn hở.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fxi8dm6ffgqsfsm",
+      "chinese": "收获",
+      "pinyin": "shōuhuò",
+      "meaning": "thu hoạch, gặt hái",
+      "exampleSentence": "努力耕耘才能收获丰硕的成果。 (Chỉ khi nỗ lực vun trồng mới có thể gặt hái được thành quả tốt đẹp.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70frp8dm6n5te8j2v",
+      "chinese": "改变",
+      "pinyin": "gǎibiàn",
+      "meaning": "thay đổi",
+      "exampleSentence": "他的努力彻底改变了命运。 (Những nỗ lực của anh ấy đã thay đổi hoàn toàn số phận.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80g1s8dm6j9gnxb7g",
+      "chinese": "改天",
+      "pinyin": "gǎitiān",
+      "meaning": "ngày khác, hôm khác",
+      "exampleSentence": "今天太忙了，我们改天再讨论这个问题吧。 (Hôm nay bận quá, chúng ta hãy thảo luận vấn đề này vào một ngày khác nhé.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fs08dm6xe46boxs",
+      "chinese": "放心",
+      "pinyin": "fàng xīn",
+      "meaning": "yên tâm",
+      "exampleSentence": "他的表现让人完全放心，值得信赖。 (Phong độ của anh ấy khiến mọi người hoàn toàn yên tâm, đáng tin cậy.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70fu28dm6epcm27tl",
+      "chinese": "数",
+      "pinyin": "shǔ",
+      "meaning": "kể, tính, xếp hạng",
+      "exampleSentence": "他能准确地数出箱子里有多少件商品。 (Anh ấy có thể đếm chính xác có bao nhiêu món hàng trong thùng.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fzr8dm6hpzrgeh4",
+      "chinese": "敲",
+      "pinyin": "qiāo",
+      "meaning": "gõ, đập",
+      "exampleSentence": "他轻轻敲了敲门，等待里面的人回应。 (Anh ấy nhẹ nhàng gõ cửa, chờ đợi người bên trong trả lời.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fzy8dm6d72veqjr",
+      "chinese": "整个",
+      "pinyin": "zhěnggè",
+      "meaning": "toàn bộ, cả",
+      "exampleSentence": "改革开放深刻影响了整个社会发展。 (Cải cách và mở cửa đã ảnh hưởng sâu sắc đến sự phát triển của toàn bộ xã hội.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g1z8dm6gcjanb6k",
+      "chinese": "文件",
+      "pinyin": "wénjiàn",
+      "meaning": "tài liệu, văn bản",
+      "exampleSentence": "请把这份重要文件妥善保管，切勿丢失。 (Xin hãy bảo quản cẩn thận tài liệu quan trọng này, tuyệt đối không được làm mất.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80g0f8dm6z5uqyfm2",
+      "chinese": "料到",
+      "pinyin": "liàodào",
+      "meaning": "dự đoán, liệu trước",
+      "exampleSentence": "谁也没料到，这次改革会带来如此深远的影响。 (Không ai ngờ rằng cuộc cải cách này lại mang lại những tác động sâu rộng đến vậy.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fuw8dm6685kgzi9",
+      "chinese": "旅途",
+      "pinyin": "lǚtú",
+      "meaning": "hành trình, chuyến đi",
+      "exampleSentence": "漫长的旅途让他有机会反思人生。 (Chuyến hành trình dài đã cho anh ấy cơ hội để suy ngẫm về cuộc đời.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g3s8dm6g00n01v5",
+      "chinese": "无奈",
+      "pinyin": "wúnài",
+      "meaning": "bất lực, đành chịu",
+      "exampleSentence": "尽管尽力挽回，最终仍无奈接受现实。 (Mặc dù đã cố gắng hết sức để cứu vãn, cuối cùng vẫn đành bất lực chấp nhận hiện thực.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fz98dm6y6tml317",
+      "chinese": "无比",
+      "pinyin": "wúbǐ",
+      "meaning": "vô song, vô cùng",
+      "exampleSentence": "这项任务的艰巨性，使其变得无比重要。 (Tính chất khó khăn của nhiệm vụ này khiến nó trở nên vô cùng quan trọng.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fzq8dm6jwcmcjcu",
+      "chinese": "无聊",
+      "pinyin": "wúliáo",
+      "meaning": "buồn chán",
+      "exampleSentence": "这部电影情节平淡，令人感到有些无聊。 (Bộ phim này có cốt truyện nhạt nhẽo, khiến người xem cảm thấy hơi nhàm chán.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fzc8dm6g424hdi5",
+      "chinese": "既然",
+      "pinyin": "jìrán",
+      "meaning": "đã... thì, vì... nên",
+      "exampleSentence": "既然已经决定出发，我们就应该全力以赴。 (Vì đã quyết định xuất phát, chúng ta nên dốc toàn lực.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fx08dm6bv7dh6t0",
+      "chinese": "日子",
+      "pinyin": "rìzi",
+      "meaning": "ngày, cuộc sống",
+      "exampleSentence": "如今，人们的日子过得既富裕又充实。 (Ngày nay, cuộc sống của mọi người vừa sung túc vừa viên mãn.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g3n8dm65cwo8864",
+      "chinese": "明显",
+      "pinyin": "míngxiǎn",
+      "meaning": "rõ ràng",
+      "exampleSentence": "经过一段时间的学习，他的进步非常明显。 (Sau một thời gian học tập, sự tiến bộ của anh ấy rất rõ ràng.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g3v8dm6vvh8uja5",
+      "chinese": "明白",
+      "pinyin": "míngbai",
+      "meaning": "hiểu, rõ ràng",
+      "exampleSentence": "只有深入研究，方能明白其深层原理。 (Chỉ khi nghiên cứu sâu sắc, người ta mới có thể hiểu được nguyên lý sâu xa của nó.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g428dm6t4ulida8",
+      "chinese": "星星",
+      "pinyin": "xīngxing",
+      "meaning": "ngôi sao",
+      "exampleSentence": "遥远的星星，承载着人类对宇宙的无限遐想。 (Những vì sao xa xôi mang theo vô vàn tưởng tượng của con người về vũ trụ.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fth8dm6yny7438n",
+      "chinese": "春装",
+      "pinyin": "chūnzhuāng",
+      "meaning": "quần áo mùa xuân",
+      "exampleSentence": "商店里已经摆满了各式各样的春装。 (Các cửa hàng đã bày đầy đủ các loại trang phục mùa xuân.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70ftp8dm6he77qdfs",
+      "chinese": "显得",
+      "pinyin": "xiǎnde",
+      "meaning": "có vẻ, tỏ ra",
+      "exampleSentence": "尽管任务艰巨，他仍显得十分自信。 (Mặc dù nhiệm vụ khó khăn, anh ấy vẫn tỏ ra rất tự tin.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80g028dm6v639j6o6",
+      "chinese": "普通",
+      "pinyin": "pǔtōng",
+      "meaning": "phổ thông, bình thường",
+      "exampleSentence": "他虽普通，但其贡献却非凡。 (Mặc dù anh ấy bình thường, nhưng đóng góp của anh ấy lại phi thường.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70fua8dm6rij38u0c",
+      "chinese": "景色",
+      "pinyin": "jǐngsè",
+      "meaning": "phong cảnh, cảnh vật",
+      "exampleSentence": "这里的景色宜人，令人心旷神怡。 (Cảnh sắc nơi đây dễ chịu, khiến lòng người sảng khoái.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g4o8dm6gnuoplh4",
+      "chinese": "晴",
+      "pinyin": "qíng",
+      "meaning": "nắng, quang đãng",
+      "exampleSentence": "晴朗的天气，总能带给人积极向上的力量。 (Thời tiết trong xanh, quang đãng luôn mang lại cho con người nguồn năng lượng tích cực.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g5a8dm6e31nel6m",
+      "chinese": "更加",
+      "pinyin": "gèngjiā",
+      "meaning": "càng thêm, hơn nữa",
+      "exampleSentence": "随着科技发展，我们的生活变得更加便捷。 (Cùng với sự phát triển của công nghệ, cuộc sống của chúng ta trở nên tiện lợi hơn rất nhiều.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g6g8dm6ltfcsuou",
+      "chinese": "最初",
+      "pinyin": "zuìchū",
+      "meaning": "ban đầu, lúc đầu",
+      "exampleSentence": "最初，他们对这个计划并不抱有希望。 (Ban đầu, họ không hề hy vọng vào kế hoạch này.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fzm8dm6os762pmw",
+      "chinese": "有说有笑",
+      "pinyin": "yǒu shuō yǒu xiào",
+      "meaning": "vừa nói vừa cười",
+      "exampleSentence": "聚会上，大家有说有笑，气氛十分融洽。 (Trong bữa tiệc, mọi người nói cười vui vẻ, không khí rất hòa thuận.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70frv8dm6s65tyq9i",
+      "chinese": "望",
+      "pinyin": "wàng",
+      "meaning": "nhìn, trông",
+      "exampleSentence": "他望向远方，神情复杂。 (Anh ấy nhìn về phía xa, vẻ mặt phức tạp.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v90g3x8dm6ll1q85o9",
+      "chinese": "朝",
+      "pinyin": "cháo",
+      "meaning": "hướng về, về phía",
+      "exampleSentence": "无论前路如何，我们都应朝目标前进。 (Dù con đường phía trước thế nào, chúng ta cũng nên tiến về phía mục tiêu.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g5h8dm6jlh9mt86",
+      "chinese": "本",
+      "pinyin": "běn",
+      "meaning": "của mình, này",
+      "exampleSentence": "本次会议旨在探讨全球经济发展趋势。 (Hội nghị lần này nhằm mục đích thảo luận về xu hướng phát triển kinh tế toàn cầu.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80g0l8dm6m6mk8sh9",
+      "chinese": "权力",
+      "pinyin": "quánlì",
+      "meaning": "quyền lực, quyền hạn",
+      "exampleSentence": "拥有权力意味着要承担更大的责任。 (Sở hữu quyền lực đồng nghĩa với việc phải gánh vác trách nhiệm lớn hơn.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fzt8dm67huf2uhe",
+      "chinese": "束",
+      "pinyin": "shù",
+      "meaning": "bó, chùm",
+      "exampleSentence": "讲台上放着一束美丽的鲜花，增添了生机。 (Trên bục giảng đặt một bó hoa tươi đẹp, tăng thêm sức sống.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80g188dm6i2zl8c4d",
+      "chinese": "条件",
+      "pinyin": "tiáojiàn",
+      "meaning": "điều kiện",
+      "exampleSentence": "无论生活条件多么艰苦，他都坚持学习。 (Dù điều kiện sống có khó khăn đến mấy, anh ấy vẫn kiên trì học tập.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fx68dm68motp4wr",
+      "chinese": "来",
+      "pinyin": "lái",
+      "meaning": "đến nay",
+      "exampleSentence": "这项工程预计耗时十来年才能完成。 (Dự án này dự kiến sẽ mất khoảng mười năm để hoàn thành.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70fsb8dm6twt2ynfi",
+      "chinese": "来自",
+      "pinyin": "láizì",
+      "meaning": "đến từ, xuất xứ",
+      "exampleSentence": "这项创新技术来自顶尖科研团队。 (Công nghệ đổi mới này đến từ đội ngũ nghiên cứu khoa học hàng đầu.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v90g4z8dm6imwfnu82",
+      "chinese": "林荫道",
+      "pinyin": "línyīndào",
+      "meaning": "đường rợp bóng cây",
+      "exampleSentence": "沿着林荫道散步，既凉爽又心旷神怡。 (Đi dạo dọc theo con đường rợp bóng cây, vừa mát mẻ vừa thư thái dễ chịu.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v70fu78dm6a53dd3bs",
+      "chinese": "果",
+      "pinyin": "guǒ",
+      "meaning": "quả, trái cây",
+      "exampleSentence": "每天食用新鲜水果，对身体健康大有益处。 (Ăn trái cây tươi mỗi ngày rất có lợi cho sức khỏe.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70fre8dm6z3xn1xeg",
+      "chinese": "果然",
+      "pinyin": "guǒrán",
+      "meaning": "quả nhiên, đúng như dự đoán",
+      "exampleSentence": "我预料他会成功，果然他赢得了比赛。 (Tôi đã dự đoán anh ấy sẽ thành công, quả nhiên anh ấy đã thắng cuộc thi.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70fsl8dm6wbjjvcrk",
+      "chinese": "柔和",
+      "pinyin": "róuhé",
+      "meaning": "dịu nhẹ",
+      "exampleSentence": "她的声音柔和而富有磁性，令人印象深刻。 (Giọng nói của cô ấy dịu dàng và đầy cuốn hút, để lại ấn tượng sâu sắc.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80g0u8dm63k7win8v",
+      "chinese": "标准",
+      "pinyin": "biāozhǔn",
+      "meaning": "tiêu chuẩn",
+      "exampleSentence": "制定统一的标准是确保产品质量的关键。 (Việc thiết lập các tiêu chuẩn thống nhất là chìa khóa để đảm bảo chất lượng sản phẩm.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fyl8dm6xvwhd8gg",
+      "chinese": "根本",
+      "pinyin": "gēnběn",
+      "meaning": "căn bản, hoàn toàn",
+      "exampleSentence": "他根本不明白问题的症结所在。 (Anh ấy hoàn toàn không hiểu vấn đề cốt lõi nằm ở đâu.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fvd8dm6fmrvnzvy",
+      "chinese": "梦",
+      "pinyin": "mèng",
+      "meaning": "giấc mơ",
+      "exampleSentence": "这个梦既真实又虚幻，令人回味。 (Giấc mơ này vừa chân thực vừa hư ảo, khiến người ta phải suy ngẫm.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fvr8dm61j373i4p",
+      "chinese": "梦想",
+      "pinyin": "mèngxiǎng",
+      "meaning": "ước mơ, mơ ước",
+      "exampleSentence": "实现梦想需要既有勇气又有毅力。 (Để thực hiện ước mơ cần có cả lòng dũng cảm và sự kiên trì.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fve8dm6pgebtpdx",
+      "chinese": "梦见",
+      "pinyin": "mèngjiàn",
+      "meaning": "mơ thấy",
+      "exampleSentence": "他昨晚梦见了亲人，醒来后感慨万千。 (Tối qua anh ấy mơ thấy người thân, sau khi tỉnh dậy thì cảm xúc dâng trào.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g2w8dm66a308p7p",
+      "chinese": "森林",
+      "pinyin": "sēnlín",
+      "meaning": "rừng",
+      "exampleSentence": "这片原始森林既广阔又神秘。 (Khu rừng nguyên sinh này vừa rộng lớn vừa bí ẩn.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g528dm6cqayrbi3",
+      "chinese": "横",
+      "pinyin": "héng",
+      "meaning": "ngang qua, bướng",
+      "exampleSentence": "他横在路中央，阻碍了交通。 (Anh ấy nằm chắn ngang giữa đường, cản trở giao thông.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g3k8dm6ipl7vmsz",
+      "chinese": "橙红",
+      "pinyin": "chénghóng",
+      "meaning": "màu cam đỏ",
+      "exampleSentence": "夕阳将天空染成了美丽的橙红色。 (Hoàng hôn đã nhuộm bầu trời thành màu cam đỏ tuyệt đẹp.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70ft08dm6561m87fu",
+      "chinese": "橱窗",
+      "pinyin": "chúchuāng",
+      "meaning": "tủ trưng bày",
+      "exampleSentence": "商店橱窗里摆放着精美的商品。 (Trong tủ kính cửa hàng trưng bày những món hàng tinh xảo.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v90g6f8dm63gd80c83",
+      "chinese": "歌手",
+      "pinyin": "gēshǒu",
+      "meaning": "ca sĩ",
+      "exampleSentence": "他的梦想是成为一名优秀的流行歌手。 (Ước mơ của anh ấy là trở thành một ca sĩ nhạc pop xuất sắc.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fyp8dm66mtpyk62",
+      "chinese": "死",
+      "pinyin": "sǐ",
+      "meaning": "chết; đã chết",
+      "exampleSentence": "无论面对何种绝境，我们都不能轻易死心。 (Dù đối mặt với bất kỳ hoàn cảnh tuyệt vọng nào, chúng ta cũng không thể dễ dàng nản lòng.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fvc8dm65elet1az",
+      "chinese": "段",
+      "pinyin": "duàn",
+      "meaning": "đoạn, khoảng",
+      "exampleSentence": "人生路上，总会经历几段艰难的时光。 (Trên đường đời, chúng ta sẽ luôn trải qua vài giai đoạn khó khăn.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v70fu58dm6fsl6eu1a",
+      "chinese": "每",
+      "pinyin": "měi",
+      "meaning": "mỗi, mọi",
+      "exampleSentence": "每当遇到问题，他都能冷静分析并解决。 (Mỗi khi gặp vấn đề, anh ấy đều có thể bình tĩnh phân tích và giải quyết.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fxz8dm68fa5lk98",
+      "chinese": "毒药",
+      "pinyin": "dúyào",
+      "meaning": "thuốc độc",
+      "exampleSentence": "这种看似无害的物质，实则含有剧毒。 (Chất này trông có vẻ vô hại, nhưng thực chất lại chứa kịch độc.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g288dm66o3qhoyi",
+      "chinese": "毛病",
+      "pinyin": "máobìng",
+      "meaning": "lỗi, vấn đề",
+      "exampleSentence": "这台机器最近老出毛病，影响了生产。 (Cỗ máy này gần đây thường xuyên gặp trục trặc, ảnh hưởng đến sản xuất.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fsw8dm6gjw3qvgs",
+      "chinese": "毛笔",
+      "pinyin": "máobǐ",
+      "meaning": "bút lông",
+      "exampleSentence": "中国书法艺术离不开毛笔的使用。 (Nghệ thuật thư pháp Trung Quốc không thể tách rời việc sử dụng bút lông.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fw18dm6jyxm3usn",
+      "chinese": "民航",
+      "pinyin": "mínháng",
+      "meaning": "hàng không dân dụng",
+      "exampleSentence": "中国民航业近年来发展迅速。 (Ngành hàng không dân dụng Trung Quốc đã phát triển nhanh chóng trong những năm gần đây.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g588dm6gat9jevb",
+      "chinese": "气筒",
+      "pinyin": "qìtǒng",
+      "meaning": "bơm hơi",
+      "exampleSentence": "他拿出气筒，准备给自行车胎打气。 (Anh ấy lấy ra cái bơm, chuẩn bị bơm hơi cho lốp xe đạp.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g0s8dm6rt06pyl0",
+      "chinese": "永远",
+      "pinyin": "yǒngyuǎn",
+      "meaning": "mãi mãi",
+      "exampleSentence": "无论世界如何变迁，真理永远不会改变。 (Dù thế giới có thay đổi thế nào đi nữa, sự thật sẽ không bao giờ thay đổi.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fww8dm6hdm7dq3n",
+      "chinese": "没准儿",
+      "pinyin": "méizhǔnr",
+      "meaning": "có thể, không chắc",
+      "exampleSentence": "没准儿他会改变主意，重新考虑这个提议。 (Biết đâu anh ấy sẽ thay đổi ý định, xem xét lại đề xuất này.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g6o8dm6ynxl29f9",
+      "chinese": "没脸",
+      "pinyin": "méi liǎn",
+      "meaning": "mất mặt",
+      "exampleSentence": "他深感愧疚，没脸再面对同事们。 (Anh ấy cảm thấy rất hối hận, không còn mặt mũi nào để đối mặt với các đồng nghiệp nữa.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fxp8dm66ra9b2a5",
+      "chinese": "注视",
+      "pinyin": "zhùshì",
+      "meaning": "chăm chú nhìn",
+      "exampleSentence": "他长时间注视着窗外，陷入了沉思。 (Anh ấy nhìn chằm chằm ra ngoài cửa sổ một lúc lâu, chìm vào suy tư.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70fse8dm63e26t50u",
+      "chinese": "洲",
+      "pinyin": "zhōu",
+      "meaning": "châu lục",
+      "exampleSentence": "许多文化交流活动在不同洲之间展开。 (Nhiều hoạt động giao lưu văn hóa diễn ra giữa các châu lục khác nhau.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80g0c8dm6fiqvem0r",
+      "chinese": "消息",
+      "pinyin": "xiāoxī",
+      "meaning": "tin tức, thông điệp",
+      "exampleSentence": "这个消息一经发布，立即引起了广泛关注。 (Ngay sau khi tin tức này được công bố, nó đã lập tức thu hút sự chú ý rộng rãi.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g3o8dm62g7uvsh3",
+      "chinese": "涡流",
+      "pinyin": "wōliú",
+      "meaning": "dòng xoáy",
+      "exampleSentence": "涡流的形成机制颇为复杂。 (Cơ chế hình thành của dòng xoáy khá phức tạp.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80g048dm6c6psw6br",
+      "chinese": "淡",
+      "pinyin": "dàn",
+      "meaning": "nhạt, lạt",
+      "exampleSentence": "他对名利看得很淡，只求内心平静。 (Anh ấy xem nhẹ danh lợi, chỉ cầu mong sự bình yên trong tâm hồn.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fyo8dm6veaa76wc",
+      "chinese": "混",
+      "pinyin": "hùn",
+      "meaning": "trộn lẫn, pha trộn",
+      "exampleSentence": "他之所以能混入人群，是因为他穿着普通。 (Lý do anh ta có thể trà trộn vào đám đông là vì anh ta mặc đồ bình thường.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g458dm6m8li5ny7",
+      "chinese": "渐渐",
+      "pinyin": "jiànjiàn",
+      "meaning": "dần dần",
+      "exampleSentence": "随着全球变暖，北极冰川正渐渐融化。 (Cùng với sự nóng lên toàn cầu, các sông băng ở Bắc Cực đang dần tan chảy.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fwi8dm687fwvp5o",
+      "chinese": "温暖",
+      "pinyin": "wēnnuǎn",
+      "meaning": "ấm áp, ấm cúng",
+      "exampleSentence": "无论身处何地，家庭的温暖都是最宝贵的。 (Dù ở bất cứ đâu, sự ấm áp của gia đình luôn là quý giá nhất.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70fto8dm6tqxiha9x",
+      "chinese": "游人",
+      "pinyin": "yóurén",
+      "meaning": "du khách",
+      "exampleSentence": "假日期间，公园里游人如织，热闹非凡。 (Trong kỳ nghỉ lễ, công viên đông nghịt du khách, vô cùng náo nhiệt.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70ftj8dm6c2p2qkt0",
+      "chinese": "湖",
+      "pinyin": "hú",
+      "meaning": "hồ",
+      "exampleSentence": "无论春夏秋冬，湖边景色都美不胜收。 (Dù xuân, hạ, thu hay đông, cảnh ven hồ đều đẹp mê hồn.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fyt8dm6lapmf8ob",
+      "chinese": "溜",
+      "pinyin": "liū",
+      "meaning": "lẻn đi, trốn",
+      "exampleSentence": "他趁大家不注意，悄悄地溜走了。 (Anh ta lợi dụng lúc mọi người không chú ý, lẳng lặng chuồn đi.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fzn8dm6eylwe2mn",
+      "chinese": "滋味",
+      "pinyin": "zīwèi",
+      "meaning": "mùi vị, cảm giác",
+      "exampleSentence": "只有亲身经历，才能体会成功的滋味。 (Chỉ khi tự mình trải nghiệm, mới có thể cảm nhận được hương vị của thành công.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fy98dm6ywr3bm0u",
+      "chinese": "滥竽充数",
+      "pinyin": "làn yú chōng shù",
+      "meaning": "làm đủ số, giả mạo",
+      "exampleSentence": "在专业团队中，我们应避免滥竽充数之人。 (Trong một đội ngũ chuyên nghiệp, chúng ta nên tránh những người bất tài mà vẫn chiếm chỗ.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v70ft98dm6pxisdi45",
+      "chinese": "澳洲",
+      "pinyin": "Àozhōu",
+      "meaning": "châu Úc",
+      "exampleSentence": "澳洲的自然风光既独特又迷人。 (Phong cảnh thiên nhiên của Úc vừa độc đáo vừa quyến rũ.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v90g338dm60dxirq5e",
+      "chinese": "激动",
+      "pinyin": "jīdòng",
+      "meaning": "hào hứng, xúc động",
+      "exampleSentence": "听到这个消息，他激动得热泪盈眶。 (Nghe tin này, anh ấy xúc động đến rơi nước mắt.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70ftr8dm6m6ml2dp9",
+      "chinese": "火锅",
+      "pinyin": "huǒguō",
+      "meaning": "lẩu",
+      "exampleSentence": "冬日里，与亲友围坐吃火锅，既暖身又暖心。 (Vào mùa đông, quây quần bên người thân và bạn bè ăn lẩu vừa ấm người vừa ấm lòng.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70fug8dm6hkmge97n",
+      "chinese": "热爱",
+      "pinyin": "rè'ài",
+      "meaning": "yêu mến, say mê",
+      "exampleSentence": "无论身在何处，他都热爱自己的祖国文化。 (Dù ở bất cứ đâu, anh ấy đều yêu mến văn hóa của đất nước mình.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g3q8dm6jc1f9x3r",
+      "chinese": "照亮",
+      "pinyin": "zhào liàng",
+      "meaning": "chiếu sáng",
+      "exampleSentence": "知识如同灯塔，照亮了前行的道路。 (Tri thức như ngọn hải đăng, soi sáng con đường phía trước.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g5y8dm6c1f04wcd",
+      "chinese": "照顾",
+      "pinyin": "zhàogù",
+      "meaning": "chăm sóc",
+      "exampleSentence": "无论多忙，他都会亲自照顾家人。 (Dù bận rộn đến mấy, anh ấy cũng sẽ tự mình chăm sóc gia đình.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fxd8dm68x8g6mk7",
+      "chinese": "熟",
+      "pinyin": "shú",
+      "meaning": "chín",
+      "exampleSentence": "这种水果必须等到完全熟透才能食用。 (Loại trái cây này phải đợi đến khi chín hoàn toàn mới có thể ăn được.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fwl8dm6ielesicw",
+      "chinese": "熟悉",
+      "pinyin": "shúxī",
+      "meaning": "quen thuộc",
+      "exampleSentence": "他对这个领域的研究既熟悉又深入。 (Anh ấy vừa quen thuộc vừa nghiên cứu sâu sắc về lĩnh vực này.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v90g208dm6mp5ogymi",
+      "chinese": "熟练",
+      "pinyin": "shúliàn",
+      "meaning": "thành thạo",
+      "exampleSentence": "无论面对何种挑战，他都能熟练应对。 (Dù đối mặt với bất kỳ thử thách nào, anh ấy đều có thể ứng phó một cách thành thạo.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g5e8dm6mj1fur2k",
+      "chinese": "爆",
+      "pinyin": "bào",
+      "meaning": "nổ, vỡ",
+      "exampleSentence": "由于充气过多，自行车车胎突然爆了。 (Do bơm quá nhiều hơi, lốp xe đạp đột nhiên nổ tung.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g088dm6uhswf4g8",
+      "chinese": "爱恋",
+      "pinyin": "àiliàn",
+      "meaning": "yêu mến, luyến ái",
+      "exampleSentence": "他们彼此爱恋，共同面对生活挑战。 (Họ yêu nhau và cùng nhau đối mặt với những thử thách trong cuộc sống.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g2t8dm60ancz9z6",
+      "chinese": "犯",
+      "pinyin": "fàn",
+      "meaning": "phạm, mắc",
+      "exampleSentence": "他因为工作失误，犯了一个严重的错误。 (Anh ấy đã mắc một lỗi nghiêm trọng do sai sót trong công việc.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fwr8dm65v2y5yru",
+      "chinese": "犹豫",
+      "pinyin": "yóuyù",
+      "meaning": "do dự, lưỡng lự",
+      "exampleSentence": "在关键时刻，他的犹豫可能导致错失良机。 (Vào thời khắc quan trọng, sự do dự của anh ấy có thể dẫn đến việc bỏ lỡ cơ hội tốt.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fyr8dm6ocj21w5d",
+      "chinese": "独奏",
+      "pinyin": "dúzòu",
+      "meaning": "độc tấu",
+      "exampleSentence": "今晚的独奏会，他将演奏一首古典名曲。 (Trong buổi độc tấu tối nay, anh ấy sẽ biểu diễn một bản nhạc cổ điển nổi tiếng.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v70frb8dm6qx0uzhqm",
+      "chinese": "独生女",
+      "pinyin": "dúshēngnǚ",
+      "meaning": "con gái duy nhất",
+      "exampleSentence": "作为家中的独生女，她备受父母的宠爱。 (Là con gái độc nhất trong nhà, cô ấy được bố mẹ cưng chiều hết mực.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70frk8dm69mkhmjlp",
+      "chinese": "独立",
+      "pinyin": "dúlì",
+      "meaning": "độc lập, tự lập",
+      "exampleSentence": "孩子们长大后，应该学会独立生活。 (Khi lớn lên, trẻ em nên học cách sống độc lập.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fwq8dm63o1ar1fy",
+      "chinese": "理",
+      "pinyin": "lǐ",
+      "meaning": "để ý, quan tâm",
+      "exampleSentence": "面对挑衅，他选择不理会，保持了冷静。 (Đối mặt với sự khiêu khích, anh ấy chọn không để ý đến, giữ được sự bình tĩnh.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fuo8dm66njkb9ze",
+      "chinese": "理想",
+      "pinyin": "lǐxiǎng",
+      "meaning": "lý tưởng",
+      "exampleSentence": "她一直为自己的理想而奋斗，从未放弃。 (Cô ấy đã luôn đấu tranh vì lý tưởng của mình và chưa bao giờ từ bỏ.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v70ftz8dm6i8ttv7by",
+      "chinese": "瑞雪兆丰年",
+      "pinyin": "ruì xuě zhào fēng nián",
+      "meaning": "tuyết báo năm bội thu",
+      "exampleSentence": "农民们都盼望着下雪，因为瑞雪兆丰年。 (Nông dân đều mong tuyết rơi, vì tuyết tốt báo hiệu một năm bội thu.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70fu68dm613ivoy5b",
+      "chinese": "瓜",
+      "pinyin": "guā",
+      "meaning": "dưa",
+      "exampleSentence": "夏季的市场上，各种新鲜的瓜果琳琅满目。 (Trên thị trường mùa hè, các loại dưa và trái cây tươi bày bán phong phú.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g248dm6gbl6egdg",
+      "chinese": "甚至",
+      "pinyin": "shènzhì",
+      "meaning": "thậm chí",
+      "exampleSentence": "他学习刻苦，甚至牺牲了大部分娱乐时间。 (Anh ấy học hành chăm chỉ, thậm chí hy sinh phần lớn thời gian giải trí.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fxk8dm66sg46pv0",
+      "chinese": "生意",
+      "pinyin": "shēngyì",
+      "meaning": "kinh doanh, buôn bán",
+      "exampleSentence": "他的生意做得风生水起，蒸蒸日上。 (Công việc kinh doanh của anh ấy đang phát triển mạnh mẽ và thịnh vượng.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g388dm6mdy0719t",
+      "chinese": "用力",
+      "pinyin": "yòng lì",
+      "meaning": "dùng sức",
+      "exampleSentence": "他用力推开沉重的大门，走了进去。 (Anh ấy dùng sức đẩy cánh cửa nặng nề ra và bước vào.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80g0e8dm6rrjlnah0",
+      "chinese": "甩",
+      "pinyin": "shuǎi",
+      "meaning": "vứt, bỏ rơi",
+      "exampleSentence": "面对挑战，我们必须甩掉旧观念，积极创新。 (Đối mặt với thách thức, chúng ta phải loại bỏ những quan niệm cũ và tích cực đổi mới.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80g018dm6mef4li86",
+      "chinese": "电子信箱",
+      "pinyin": "diànzǐ xìnxiāng",
+      "meaning": "hộp thư điện tử, email",
+      "exampleSentence": "请将报告发送至我的电子信箱。 (Vui lòng gửi báo cáo đến địa chỉ email của tôi.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g2e8dm6n7doejew",
+      "chinese": "留",
+      "pinyin": "liú",
+      "meaning": "ở lại, giữ lại",
+      "exampleSentence": "为确保信息准确，请留下您的联系方式。 (Để đảm bảo thông tin chính xác, vui lòng để lại thông tin liên hệ của bạn.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fss8dm64hqjzsow",
+      "chinese": "疾病",
+      "pinyin": "jíbìng",
+      "meaning": "bệnh tật",
+      "exampleSentence": "许多疾病的产生都与不良生活习惯有关。 (Nhiều bệnh tật phát sinh đều liên quan đến thói quen sinh hoạt không tốt.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fxo8dm62c0kv1gc",
+      "chinese": "白",
+      "pinyin": "bái",
+      "meaning": "uổng, vô ích",
+      "exampleSentence": "如果不努力，所有的付出都将白费。 (Nếu không nỗ lực, mọi công sức bỏ ra sẽ trở nên vô ích.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g5f8dm6jm8inh0t",
+      "chinese": "百姓",
+      "pinyin": "bǎixìng",
+      "meaning": "dân chúng",
+      "exampleSentence": "政府的政策应以百姓的福祉为首要考量。 (Chính sách của chính phủ nên lấy phúc lợi của người dân làm ưu tiên hàng đầu.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g3y8dm6ztyamfd5",
+      "chinese": "直",
+      "pinyin": "zhí",
+      "meaning": "thẳng, trực tiếp",
+      "exampleSentence": "该政策旨在直击社会痛点。 (Chính sách này nhằm mục đích trực tiếp giải quyết các vấn đề nhức nhối của xã hội.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fyw8dm633dta25k",
+      "chinese": "盾",
+      "pinyin": "dùn",
+      "meaning": "khiên",
+      "exampleSentence": "古时候，士兵们常用矛和盾进行战斗。 (Thời xưa, binh lính thường dùng giáo và khiên để chiến đấu.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fy78dm6a6fslsau",
+      "chinese": "真正",
+      "pinyin": "zhēnzhèng",
+      "meaning": "thật sự, đích thực",
+      "exampleSentence": "只有经历磨砺，才能体会到真正的成功。 (Chỉ khi trải qua thử thách, người ta mới có thể cảm nhận được thành công thực sự.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70frx8dm67nrqeih1",
+      "chinese": "眼泪",
+      "pinyin": "yǎnlèi",
+      "meaning": "nước mắt",
+      "exampleSentence": "尽管悲伤，她还是忍住了眼泪。 (Mặc dù đau buồn, cô ấy vẫn kìm nén nước mắt.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70fra8dm6rmfb5jk3",
+      "chinese": "瞒",
+      "pinyin": "mán",
+      "meaning": "giấu, che giấu",
+      "exampleSentence": "他决定不再瞒着父母，说出了真相。 (Anh ấy quyết định không giấu bố mẹ nữa và nói ra sự thật.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fz28dm6et5uvajt",
+      "chinese": "瞧",
+      "pinyin": "qiáo",
+      "meaning": "nhìn, xem",
+      "exampleSentence": "你瞧，那边的风景多美啊！ (Bạn nhìn xem, phong cảnh bên kia đẹp biết bao!)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g4i8dm68hesot31",
+      "chinese": "瞪",
+      "pinyin": "dèng",
+      "meaning": "trợn mắt",
+      "exampleSentence": "他生气地瞪着我，一句话也没说。 (Anh ấy tức giận trừng mắt nhìn tôi, không nói một lời nào.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fyv8dm6dawxjz8a",
+      "chinese": "矛",
+      "pinyin": "máo",
+      "meaning": "mâu, giáo",
+      "exampleSentence": "古时候，士兵们常用矛和盾进行战斗。 (Thời xưa, binh lính thường dùng giáo và khiên để chiến đấu.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80fyx8dm6ywiercto",
+      "chinese": "矛盾",
+      "pinyin": "máodùn",
+      "meaning": "mâu thuẫn",
+      "exampleSentence": "他的观点前后矛盾，令人难以理解。 (Quan điểm của anh ấy trước sau mâu thuẫn, khiến người ta khó hiểu.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g438dm6lirupenh",
+      "chinese": "碟子",
+      "pinyin": "diézi",
+      "meaning": "đĩa nhỏ",
+      "exampleSentence": "这个陶瓷碟子既美观又实用，深受收藏家喜爱。 (Cái đĩa gốm sứ này vừa đẹp mắt vừa thực dụng, rất được các nhà sưu tầm yêu thích.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80g1l8dm6222l9yjx",
+      "chinese": "祖国",
+      "pinyin": "zǔguó",
+      "meaning": "tổ quốc, quê hương",
+      "exampleSentence": "无论身在何处，我们都心系祖国。 (Dù ở bất cứ nơi đâu, chúng ta đều hướng về Tổ quốc.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v90g3r8dm6hn56ikki",
+      "chinese": "神奇",
+      "pinyin": "shénqí",
+      "meaning": "thần kỳ, kỳ diệu",
+      "exampleSentence": "科技的进步带来了诸多神奇的体验。 (Sự tiến bộ của công nghệ đã mang lại nhiều trải nghiệm kỳ diệu.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fru8dm6glo1lnu7",
+      "chinese": "离别",
+      "pinyin": "líbié",
+      "meaning": "chia ly, từ biệt",
+      "exampleSentence": "离别总是让人感到伤感。 (Sự chia ly luôn khiến người ta cảm thấy buồn bã.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80g178dm6104gjh4c",
+      "chinese": "离婚",
+      "pinyin": "lí hūn",
+      "meaning": "ly hôn",
+      "exampleSentence": "他们之所以离婚，是因为性格差异太大。 (Họ ly hôn là vì sự khác biệt về tính cách quá lớn.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v90g5s8dm67h49gxcf",
+      "chinese": "种地",
+      "pinyin": "zhòng dì",
+      "meaning": "trồng trọt, làm nông",
+      "exampleSentence": "过去，许多农民世代以种地为生。 (Trong quá khứ, nhiều nông dân đã sống bằng nghề trồng trọt qua nhiều thế hệ.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fzk8dm6xh3ulp7i",
+      "chinese": "秘密",
+      "pinyin": "mìmì",
+      "meaning": "bí mật",
+      "exampleSentence": "守住这个秘密，对我们每个人都至关重要。 (Giữ bí mật này là vô cùng quan trọng đối với mỗi chúng ta.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g228dm6yv82r6vz",
+      "chinese": "程序",
+      "pinyin": "chéngxù",
+      "meaning": "chương trình, trình tự",
+      "exampleSentence": "为确保系统稳定，我们必须遵循既定程序。 (Để đảm bảo hệ thống ổn định, chúng ta phải tuân thủ các quy trình đã định.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80g0y8dm6x48kn44m",
+      "chinese": "穷",
+      "pinyin": "qióng",
+      "meaning": "nghèo",
+      "exampleSentence": "无论富裕还是贫穷，都应保持内心的善良。 (Dù giàu có hay nghèo khó, đều nên giữ gìn lòng tốt bên trong.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80g038dm6gazph7oi",
+      "chinese": "立刻",
+      "pinyin": "lìkè",
+      "meaning": "lập tức, ngay",
+      "exampleSentence": "接到通知后，他立刻着手处理。 (Sau khi nhận được thông báo, anh ấy lập tức bắt tay vào xử lý.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v70fsi8dm63wf6l295",
+      "chinese": "站",
+      "pinyin": "zhàn",
+      "meaning": "đứng",
+      "exampleSentence": "无论遇到何种压力，他都坚持自己的立场。 (Dù gặp phải áp lực nào, anh ấy vẫn kiên định lập trường của mình.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fx98dm6xjwgrogo",
+      "chinese": "竟然",
+      "pinyin": "jìngrán",
+      "meaning": "không ngờ",
+      "exampleSentence": "如此简单的任务，他竟然也无法完成。 (Một nhiệm vụ đơn giản như vậy mà anh ta lại không thể hoàn thành.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70fsy8dm6xk89hbxo",
+      "chinese": "竹子",
+      "pinyin": "zhúzi",
+      "meaning": "tre, trúc",
+      "exampleSentence": "竹子象征着君子高洁的品格。 (Tre tượng trưng cho phẩm chất cao quý của người quân tử.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fya8dm6jmas2os3",
+      "chinese": "竽",
+      "pinyin": "yú",
+      "meaning": "sênh, nhạc cụ",
+      "exampleSentence": "竽是中国古代的一种管乐器。 (Yú là một loại nhạc cụ hơi của Trung Quốc cổ đại.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v80g1b8dm6flkm1uxg",
+      "chinese": "笑容",
+      "pinyin": "xiàoróng",
+      "meaning": "nụ cười",
+      "exampleSentence": "她的笑容既温暖又真诚，让人感到放松。 (Nụ cười của cô ấy vừa ấm áp vừa chân thành, khiến người khác cảm thấy thư thái.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fsd8dm6c13eyqpq",
+      "chinese": "等",
+      "pinyin": "děng",
+      "meaning": "vân vân, v.v.",
+      "exampleSentence": "我们正在等候上级部门的最终批复。 (Chúng tôi đang chờ đợi sự phê duyệt cuối cùng từ cấp trên.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fwj8dm66cj36xpc",
+      "chinese": "等待",
+      "pinyin": "děngdài",
+      "meaning": "chờ đợi, đợi",
+      "exampleSentence": "投资者正在耐心等待市场复苏的信号。 (Các nhà đầu tư đang kiên nhẫn chờ đợi tín hiệu phục hồi của thị trường.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70ft38dm6mm1zqagt",
+      "chinese": "筷子",
+      "pinyin": "kuàizi",
+      "meaning": "đũa",
+      "exampleSentence": "学习使用筷子需要一定的技巧。 (Học cách sử dụng đũa cần một số kỹ năng nhất định.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fv38dm6x9sj0ale",
+      "chinese": "简直",
+      "pinyin": "jiǎnzhí",
+      "meaning": "đơn giản là, thật sự",
+      "exampleSentence": "他的表现简直完美无缺，令人叹为观止。 (Màn trình diễn của anh ấy thật sự hoàn hảo, khiến người ta phải trầm trồ.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80g0m8dm6zwfq0gfh",
+      "chinese": "算",
+      "pinyin": "suàn",
+      "meaning": "tính, coi là",
+      "exampleSentence": "这次会议算是对过去一年工作的总结。 (Cuộc họp này được xem là tổng kết công việc của năm qua.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fwc8dm6hdorl2w3",
+      "chinese": "粗",
+      "pinyin": "cū",
+      "meaning": "thô, to",
+      "exampleSentence": "这块布料质地粗糙，不适合制作精细服装。 (Chất liệu vải này thô ráp, không phù hợp để may quần áo tinh xảo.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fuu8dm6nv38cobi",
+      "chinese": "系",
+      "pinyin": "xì",
+      "meaning": "khoa",
+      "exampleSentence": "我们系在科研领域取得了显著进展。 (Khoa chúng tôi đã đạt được những tiến bộ đáng kể trong lĩnh vực nghiên cứu khoa học.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fxf8dm63xy6n1uz",
+      "chinese": "紫",
+      "pinyin": "zǐ",
+      "meaning": "tím",
+      "exampleSentence": "晚霞将天空染成一片深邃的紫色。 (Hoàng hôn nhuộm bầu trời thành một màu tím thẫm.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g2n8dm6l2r9371w",
+      "chinese": "红人",
+      "pinyin": "hóngrén",
+      "meaning": "người được sủng ái",
+      "exampleSentence": "凭借业绩，他很快成为公司里的红人。 (Nhờ thành tích xuất sắc, anh ấy nhanh chóng trở thành người được trọng dụng trong công ty.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fr78dm6lwiqej5i",
+      "chinese": "终于",
+      "pinyin": "zhōngyú",
+      "meaning": "cuối cùng",
+      "exampleSentence": "经过多年的努力，他的梦想终于实现了。 (Sau nhiều năm nỗ lực, cuối cùng giấc mơ của anh ấy đã thành hiện thực.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80g0t8dm6mfjvq994",
+      "chinese": "统一",
+      "pinyin": "tǒngyī",
+      "meaning": "thống nhất",
+      "exampleSentence": "为了提高效率，公司决定统一管理制度。 (Để nâng cao hiệu quả, công ty quyết định thống nhất hệ thống quản lý.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fsm8dm6ia6f6yrz",
+      "chinese": "缓慢",
+      "pinyin": "huǎnmàn",
+      "meaning": "chậm chạp",
+      "exampleSentence": "经济复苏的步伐虽然缓慢，但趋势是积极的。 (Mặc dù tốc độ phục hồi kinh tế chậm, nhưng xu hướng là tích cực.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v90g638dm6suv74yew",
+      "chinese": "编辑",
+      "pinyin": "biānjí",
+      "meaning": "biên tập viên, biên tập",
+      "exampleSentence": "他负责编辑这份学术期刊。 (Anh ấy chịu trách nhiệm biên tập tạp chí học thuật này.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g318dm61a4vnf03",
+      "chinese": "羊肉",
+      "pinyin": "yángróu",
+      "meaning": "thịt cừu",
+      "exampleSentence": "他对羊肉的烹饪方法颇有研究。 (Ông ấy có nghiên cứu sâu về cách chế biến thịt cừu.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fu98dm6wby85hdq",
+      "chinese": "美丽",
+      "pinyin": "měilì",
+      "meaning": "đẹp, xinh đẹp",
+      "exampleSentence": "那里的自然景色，既独特又美丽动人。 (Cảnh sắc thiên nhiên ở đó vừa độc đáo lại vừa đẹp mê hồn.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80g168dm6948dk24p",
+      "chinese": "美好",
+      "pinyin": "měihǎo",
+      "meaning": "tốt đẹp, đẹp đẽ",
+      "exampleSentence": "我们对未来既充满希望又抱有美好的憧憬。 (Chúng tôi vừa tràn đầy hy vọng vừa ấp ủ những khát vọng tốt đẹp về tương lai.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fta8dm6imxvj6v5",
+      "chinese": "美洲",
+      "pinyin": "Měizhōu",
+      "meaning": "châu Mỹ",
+      "exampleSentence": "美洲大陆拥有丰富的文化多样性。 (Lục địa châu Mỹ sở hữu sự đa dạng văn hóa phong phú.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80g078dm6sro4he3d",
+      "chinese": "翻来覆去",
+      "pinyin": "fān lái fù qù",
+      "meaning": "trằn trọc, lật đi lật lại",
+      "exampleSentence": "他因工作压力，夜里翻来覆去睡不着。 (Vì áp lực công việc, anh ấy trằn trọc suốt đêm không ngủ được.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g3m8dm6usy79wbj",
+      "chinese": "耀眼",
+      "pinyin": "yàoyǎn",
+      "meaning": "chói lọi",
+      "exampleSentence": "钻石在阳光下闪耀着耀眼的光芒。 (Kim cương lấp lánh ánh sáng chói lóa dưới ánh nắng mặt trời.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g5r8dm6i26iwqfn",
+      "chinese": "老大",
+      "pinyin": "lǎodà",
+      "meaning": "con cả, anh cả",
+      "exampleSentence": "他作为家里的老大，承担了许多责任。 (Là anh cả trong nhà, anh ấy đã gánh vác nhiều trách nhiệm.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g5g8dm6c5yjvksy",
+      "chinese": "老百姓",
+      "pinyin": "lǎobǎixìng",
+      "meaning": "người dân thường",
+      "exampleSentence": "无论城市还是农村，老百姓都渴望安居乐业。 (Dù ở thành phố hay nông thôn, người dân đều mong muốn an cư lạc nghiệp.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v70frm8dm6bs1e3nqj",
+      "chinese": "考虑",
+      "pinyin": "kǎolǜ",
+      "meaning": "cân nhắc, suy nghĩ",
+      "exampleSentence": "这个问题需要我们慎重考虑。 (Vấn đề này đòi hỏi chúng ta phải cân nhắc kỹ lưỡng.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70fri8dm6angf2p00",
+      "chinese": "而",
+      "pinyin": "ér",
+      "meaning": "mà, nhưng, và",
+      "exampleSentence": "他擅长理论，而我更偏向实践。 (Anh ấy giỏi lý thuyết, còn tôi thì thiên về thực hành hơn.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v90g5q8dm6w0tkbta4",
+      "chinese": "职业",
+      "pinyin": "zhíyè",
+      "meaning": "nghề nghiệp",
+      "exampleSentence": "他的职业既稳定又具有挑战性。 (Nghề nghiệp của anh ấy vừa ổn định vừa mang tính thử thách.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v70fr98dm6a2q357jv",
+      "chinese": "联系",
+      "pinyin": "liánxì",
+      "meaning": "liên hệ, liên lạc",
+      "exampleSentence": "理论与实践之间存在着密切的联系。 (Giữa lý thuyết và thực tiễn có mối liên hệ chặt chẽ.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fzf8dm6n4ha3x8j",
+      "chinese": "聪明",
+      "pinyin": "cōngmíng",
+      "meaning": "thông minh",
+      "exampleSentence": "他不仅聪明，而且勤奋，所以进步很快。 (Anh ấy không chỉ thông minh mà còn chăm chỉ, vì vậy tiến bộ rất nhanh.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80g1i8dm6sqc7czn1",
+      "chinese": "背",
+      "pinyin": "bēi",
+      "meaning": "cõng, mang vác",
+      "exampleSentence": "她背着沉重的行囊，独自踏上了旅途。 (Cô ấy vác chiếc hành lý nặng trĩu, một mình lên đường.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v90g2p8dm6z4lip66t",
+      "chinese": "能力",
+      "pinyin": "nénglì",
+      "meaning": "năng lực, khả năng",
+      "exampleSentence": "他的领导能力很强，得到了大家的一致认可。 (Năng lực lãnh đạo của anh ấy rất mạnh, được mọi người nhất trí công nhận.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70ftf8dm6srwwbfw4",
+      "chinese": "脱",
+      "pinyin": "tuō",
+      "meaning": "cởi, tháo",
+      "exampleSentence": "天气转暖，人们纷纷脱下冬衣。 (Thời tiết ấm lên, mọi người lần lượt cởi bỏ áo khoác mùa đông.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80g1a8dm6to3a2b10",
+      "chinese": "脸",
+      "pinyin": "liǎn",
+      "meaning": "mặt, khuôn mặt",
+      "exampleSentence": "尽管压力重重，他脸上仍挂着坚毅的神情。 (Mặc dù áp lực chồng chất, trên khuôn mặt anh ấy vẫn hiện rõ vẻ kiên nghị.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fsc8dm6zuikfhf9",
+      "chinese": "自",
+      "pinyin": "zì",
+      "meaning": "từ",
+      "exampleSentence": "自古以来，和平就是人类的共同愿望。 (Từ xa xưa, hòa bình đã là ước nguyện chung của nhân loại.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70frl8dm64ojm56ah",
+      "chinese": "自在",
+      "pinyin": "zìzài",
+      "meaning": "tự do, thoải mái",
+      "exampleSentence": "退休后，他过着既充实又自在的生活。 (Sau khi nghỉ hưu, anh ấy sống một cuộc sống vừa đầy đủ vừa thoải mái.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v80fzo8dm618hgxs7b",
+      "chinese": "自然",
+      "pinyin": "zìrán",
+      "meaning": "tự nhiên",
+      "exampleSentence": "面对突发情况，他表现得十分自然冷静。 (Đối mặt với tình huống khẩn cấp, anh ấy thể hiện rất tự nhiên và bình tĩnh.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fyu8dm6xq8btfa9",
+      "chinese": "自相矛盾",
+      "pinyin": "zì xiāng máodùn",
+      "meaning": "tự mâu thuẫn",
+      "exampleSentence": "他的发言前后自相矛盾，令人难以信服。 (Phát biểu của anh ấy trước sau tự mâu thuẫn, khiến người ta khó mà tin tưởng.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g628dm6eh6zl9rn",
+      "chinese": "自立",
+      "pinyin": "zìlì",
+      "meaning": "tự lập",
+      "exampleSentence": "年轻人应该学会经济上自立。 (Người trẻ nên học cách tự lập về kinh tế.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g3i8dm6setqb2og",
+      "chinese": "自转",
+      "pinyin": "zìzhuǎn",
+      "meaning": "tự quay",
+      "exampleSentence": "地球的自转产生了昼夜交替现象。 (Sự tự quay của Trái Đất tạo ra hiện tượng ngày đêm luân phiên.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fwg8dm60e3wtmat",
+      "chinese": "至于",
+      "pinyin": "zhìyú",
+      "meaning": "còn về, đối với",
+      "exampleSentence": "至于他为何缺席，原因尚不清楚。 (Còn về lý do anh ấy vắng mặt, nguyên nhân vẫn chưa rõ.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fwz8dm6wffr6qjc",
+      "chinese": "至今",
+      "pinyin": "zhìjīn",
+      "meaning": "cho đến nay",
+      "exampleSentence": "这个谜团至今未能解开，引人深思。 (Bí ẩn này đến nay vẫn chưa được giải đáp, khiến người ta phải suy ngẫm.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70fso8dm6ewxahke6",
+      "chinese": "舒展",
+      "pinyin": "shūzhǎn",
+      "meaning": "duỗi ra, thư giãn",
+      "exampleSentence": "经过充分休息，他的身体和精神都得到了舒展。 (Sau khi nghỉ ngơi đầy đủ, cả cơ thể và tinh thần của anh ấy đều được thư giãn.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70ftm8dm6a3ksxthr",
+      "chinese": "船",
+      "pinyin": "chuán",
+      "meaning": "thuyền, tàu",
+      "exampleSentence": "这艘船既速度快又载重量大。 (Con thuyền này vừa nhanh vừa có tải trọng lớn.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fvv8dm6bo0hkibr",
+      "chinese": "艰苦",
+      "pinyin": "jiānkǔ",
+      "meaning": "gian khổ, khó khăn",
+      "exampleSentence": "他们之所以成功，是因为经历了艰苦训练。 (Lý do họ thành công là vì họ đã trải qua quá trình huấn luyện gian khổ.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g2x8dm66kw88z01",
+      "chinese": "草原",
+      "pinyin": "cǎoyuán",
+      "meaning": "thảo nguyên",
+      "exampleSentence": "广袤的草原风光令人心旷神怡。 (Phong cảnh thảo nguyên rộng lớn khiến người ta cảm thấy thư thái, sảng khoái.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fuv8dm6dckflhqu",
+      "chinese": "著名",
+      "pinyin": "zhùmíng",
+      "meaning": "nổi tiếng",
+      "exampleSentence": "他是国际上著名的物理学家。 (Anh ấy là một nhà vật lý nổi tiếng quốc tế.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fx58dm6tyv6kc4t",
+      "chinese": "葡萄",
+      "pinyin": "pútao",
+      "meaning": "nho",
+      "exampleSentence": "新疆的葡萄以其甜美多汁而闻名。 (Nho Tân Cương nổi tiếng với vị ngọt và mọng nước.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g2m8dm6mj2f6pll",
+      "chinese": "薪",
+      "pinyin": "xīn",
+      "meaning": "lương, tiền lương",
+      "exampleSentence": "这份工作不仅薪优，而且福利待遇也很好。 (Công việc này không chỉ có lương cao mà phúc lợi cũng rất tốt.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80g0r8dm6ywr3rgdd",
+      "chinese": "行为",
+      "pinyin": "xíngwéi",
+      "meaning": "hành vi",
+      "exampleSentence": "这种行为既不道德又不合法。 (Hành vi này vừa vô đạo đức vừa bất hợp pháp.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fxs8dm6611fhg2j",
+      "chinese": "表情",
+      "pinyin": "biǎoqíng",
+      "meaning": "biểu cảm, nét mặt",
+      "exampleSentence": "他的表情严肃，让人感到一丝压抑。 (Biểu cảm của anh ấy nghiêm nghị, khiến người ta cảm thấy hơi áp lực.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70ft28dm6u7bwe2ww",
+      "chinese": "表示",
+      "pinyin": "biǎoshì",
+      "meaning": "biểu thị, thể hiện",
+      "exampleSentence": "他表示完全支持这项决定。 (Anh ấy bày tỏ sự ủng hộ hoàn toàn đối với quyết định này.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fs18dm6amf3qj2l",
+      "chinese": "表达",
+      "pinyin": "biǎodá",
+      "meaning": "biểu đạt, bày tỏ",
+      "exampleSentence": "语言是人类表达思想情感的重要工具。 (Ngôn ngữ là công cụ quan trọng để con người biểu đạt tư tưởng và tình cảm.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v90g4q8dm6nwqv38ch",
+      "chinese": "被子",
+      "pinyin": "bèizi",
+      "meaning": "chăn",
+      "exampleSentence": "寒冷的冬夜，一床厚厚的被子是必不可少的。 (Trong đêm đông lạnh giá, một chiếc chăn dày là thứ không thể thiếu.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g1c8dm6hgf3rffg",
+      "chinese": "装",
+      "pinyin": "zhuāng",
+      "meaning": "giả vờ, đóng giả",
+      "exampleSentence": "他故意装作没听见，以此来回避问题。 (Anh ấy cố tình giả vờ không nghe thấy để né tránh vấn đề.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80fx38dm61p3xag4y",
+      "chinese": "西直门",
+      "pinyin": "Xīzhí Mén",
+      "meaning": "Tây Trực Môn",
+      "exampleSentence": "从西直门乘坐地铁，可直达北京大学。 (Từ Xizhimen đi tàu điện ngầm, bạn có thể đến thẳng Đại học Bắc Kinh.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fwx8dm65a5041qp",
+      "chinese": "见面",
+      "pinyin": "jiàn miàn",
+      "meaning": "gặp mặt",
+      "exampleSentence": "他之所以迟迟不肯见面，是因为有些顾虑。 (Lý do anh ấy mãi không chịu gặp mặt là vì có một số lo ngại.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fxx8dm6jqx2qer1",
+      "chinese": "警惕",
+      "pinyin": "jǐngtì",
+      "meaning": "cảnh giác",
+      "exampleSentence": "无论何时，我们都应警惕潜在的安全风险。 (Bất cứ lúc nào, chúng ta cũng nên cảnh giác với các rủi ro an toàn tiềm ẩn.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g4d8dm6pch1y83w",
+      "chinese": "讨好",
+      "pinyin": "tǎo hǎo",
+      "meaning": "lấy lòng",
+      "exampleSentence": "他从不刻意讨好任何人，只做自己。 (Anh ấy không bao giờ cố ý lấy lòng bất kỳ ai, chỉ sống là chính mình.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g5l8dm6g7ojtptn",
+      "chinese": "讲述",
+      "pinyin": "jiǎngshù",
+      "meaning": "kể, thuật lại",
+      "exampleSentence": "历史学家们应客观地讲述历史事件。 (Các nhà sử học nên kể lại các sự kiện lịch sử một cách khách quan.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v80fxa8dm6hsew7hvz",
+      "chinese": "许多",
+      "pinyin": "xǔduō",
+      "meaning": "nhiều",
+      "exampleSentence": "许多专家认为，此举将带来深远影响。 (Nhiều chuyên gia cho rằng động thái này sẽ mang lại tác động sâu rộng.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g238dm63ul450ey",
+      "chinese": "设计",
+      "pinyin": "shèjì",
+      "meaning": "thiết kế",
+      "exampleSentence": "这款产品的设计既美观又实用。 (Thiết kế của sản phẩm này vừa đẹp mắt vừa thực dụng.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v70fsz8dm6me3v99to",
+      "chinese": "诗",
+      "pinyin": "shī",
+      "meaning": "thơ, thi ca",
+      "exampleSentence": "阅读古诗能够陶冶人的情操。 (Đọc thơ cổ có thể bồi dưỡng tâm hồn con người.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v90g498dm6jjtydwgl",
+      "chinese": "诚心诚意",
+      "pinyin": "chéngxīn chéngyì",
+      "meaning": "thành tâm thành ý",
+      "exampleSentence": "他诚心诚意地道歉，希望获得原谅。 (Anh ấy đã thành tâm thành ý xin lỗi, hy vọng được tha thứ.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g1e8dm6hpszyl55",
+      "chinese": "话题",
+      "pinyin": "huàtí",
+      "meaning": "chủ đề, đề tài",
+      "exampleSentence": "这个话题既敏感又复杂，需要深入探讨。 (Chủ đề này vừa nhạy cảm vừa phức tạp, cần được thảo luận sâu rộng.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v70fsf8dm6v1t4rhjy",
+      "chinese": "课外",
+      "pinyin": "kèwài",
+      "meaning": "ngoại khóa",
+      "exampleSentence": "课外阅读对拓宽知识面具有重要作用。 (Đọc sách ngoại khóa có vai trò quan trọng trong việc mở rộng kiến thức.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80g1k8dm6sqya01lm",
+      "chinese": "贫穷",
+      "pinyin": "pínqióng",
+      "meaning": "nghèo khó, bần cùng",
+      "exampleSentence": "无论身处多么贫穷的环境，他都努力向上。 (Dù ở trong hoàn cảnh nghèo khó đến mấy, anh ấy vẫn luôn nỗ lực vươn lên.)",
+      "notes": "幸福的感觉"
+    },
+    {
+      "id": "cmqvh89v80g1p8dm6swnhh97d",
+      "chinese": "贸易",
+      "pinyin": "màoyì",
+      "meaning": "thương mại, buôn bán",
+      "exampleSentence": "发展国际贸易有助于促进经济全球化。 (Phát triển thương mại quốc tế góp phần thúc đẩy toàn cầu hóa kinh tế.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g4n8dm6r86vlchi",
+      "chinese": "赔",
+      "pinyin": "péi",
+      "meaning": "bồi thường",
+      "exampleSentence": "由于操作失误，公司不得不赔偿客户损失。 (Do lỗi vận hành, công ty đã phải bồi thường thiệt hại cho khách hàng.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fur8dm6sqbdg894",
+      "chinese": "赞成",
+      "pinyin": "zànchéng",
+      "meaning": "tán thành, đồng ý",
+      "exampleSentence": "我完全赞成你的观点，这很关键。 (Tôi hoàn toàn tán thành quan điểm của bạn, điều này rất quan trọng.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g4l8dm6ff459xne",
+      "chinese": "走运",
+      "pinyin": "zǒu yùn",
+      "meaning": "gặp may",
+      "exampleSentence": "他之所以成功，既因为努力，也因为走运。 (Anh ấy thành công, một phần vì nỗ lực, một phần cũng vì may mắn.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80g0i8dm6oqxw5s9o",
+      "chinese": "赵霞",
+      "pinyin": "Zhào Xiá",
+      "meaning": "Triệu Hà (tên người)",
+      "exampleSentence": "赵霞出色的表现，赢得了评委们的一致好评。 (Màn trình diễn xuất sắc của Triệu Hà đã nhận được sự đánh giá cao nhất trí từ các giám khảo.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g5i8dm62206qe7s",
+      "chinese": "起",
+      "pinyin": "qǐ",
+      "meaning": "từ, bắt đầu",
+      "exampleSentence": "本委员会已起草了新的法规草案。 (Ủy ban này đã dự thảo một dự luật mới.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g5b8dm60sj5vuxu",
+      "chinese": "起劲",
+      "pinyin": "qǐjìn",
+      "meaning": "hăng hái, nhiệt tình",
+      "exampleSentence": "他工作起来总是很起劲，从不抱怨。 (Anh ấy làm việc luôn rất hăng hái, không bao giờ than phiền.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g2q8dm6cbxpvt0m",
+      "chinese": "足",
+      "pinyin": "zú",
+      "meaning": "đủ, đầy đủ",
+      "exampleSentence": "他的经验足以应对任何突发状况。 (Kinh nghiệm của anh ấy đủ để đối phó với mọi tình huống khẩn cấp.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g4e8dm6pyrmvw85",
+      "chinese": "趴",
+      "pinyin": "pā",
+      "meaning": "nằm sấp",
+      "exampleSentence": "小狗趴在地上，安静地看着主人。 (Chú chó con nằm sấp trên mặt đất, lặng lẽ nhìn chủ.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fwm8dm6qopmdi5p",
+      "chinese": "路",
+      "pinyin": "lù",
+      "meaning": "đường",
+      "exampleSentence": "这条路既宽敞又平坦，非常适合骑行。 (Con đường này vừa rộng rãi vừa bằng phẳng, rất thích hợp để đạp xe.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fy68dm6xi9l7xyl",
+      "chinese": "跳",
+      "pinyin": "tiào",
+      "meaning": "nhảy",
+      "exampleSentence": "听到这个消息，他的心激动地跳了起来。 (Nghe tin này, tim anh ấy đập thình thịch vì xúc động.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fy58dm6tpsufor8",
+      "chinese": "蹦",
+      "pinyin": "bèng",
+      "meaning": "nhảy bật, nảy",
+      "exampleSentence": "孩子们在草地上蹦蹦跳跳，尽情玩耍。 (Những đứa trẻ nhảy nhót trên bãi cỏ, vui chơi thỏa thích.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g6m8dm6sy5yngt7",
+      "chinese": "身边",
+      "pinyin": "shēnbiān",
+      "meaning": "bên cạnh, quanh mình",
+      "exampleSentence": "无论走到哪里，她都把幸福带到身边。 (Dù đi đến đâu, cô ấy cũng mang hạnh phúc đến bên mình.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g5d8dm6ptajl0wu",
+      "chinese": "车胎",
+      "pinyin": "chētāi",
+      "meaning": "lốp xe, săm xe",
+      "exampleSentence": "为了行车安全，我们应定期检查车胎气压。 (Để đảm bảo an toàn khi lái xe, chúng ta nên kiểm tra áp suất lốp xe định kỳ.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v70ftq8dm6zenvtolx",
+      "chinese": "轻松",
+      "pinyin": "qīngsōng",
+      "meaning": "nhẹ nhàng, thoải mái",
+      "exampleSentence": "考试结束后，学生们都显得非常轻松。 (Sau khi thi xong, các học sinh đều tỏ ra rất thoải mái.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g558dm6zcnta0fb",
+      "chinese": "连声",
+      "pinyin": "liánshēng",
+      "meaning": "liên tục, không ngừng",
+      "exampleSentence": "他连声道谢，对我的帮助表示感谢。 (Anh ấy liên tục nói lời cảm ơn, bày tỏ lòng biết ơn đối với sự giúp đỡ của tôi.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g378dm6i1cpnwc9",
+      "chinese": "连忙",
+      "pinyin": "liánmáng",
+      "meaning": "vội vàng, lập tức",
+      "exampleSentence": "收到通知后，他连忙赶往会议室。 (Sau khi nhận được thông báo, anh ấy vội vàng đến phòng họp.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fvn8dm6fan2n8w5",
+      "chinese": "退缩",
+      "pinyin": "tuìsuō",
+      "meaning": "lùi bước",
+      "exampleSentence": "无论遇到多大困难，他都从不退缩。 (Dù gặp khó khăn lớn đến đâu, anh ấy cũng không bao giờ lùi bước.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v70ft58dm6sn5bdeyd",
+      "chinese": "适应",
+      "pinyin": "shìyìng",
+      "meaning": "thích nghi, thích ứng",
+      "exampleSentence": "无论到哪里，我们都应努力适应环境。 (Dù đi đến đâu, chúng ta cũng nên cố gắng thích nghi với môi trường.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fvk8dm63dr6opfh",
+      "chinese": "选择",
+      "pinyin": "xuǎnzé",
+      "meaning": "lựa chọn",
+      "exampleSentence": "人生道路上，每个选择都至关重要。 (Trên con đường đời, mỗi lựa chọn đều vô cùng quan trọng.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fz88dm6zxtomuhb",
+      "chinese": "透",
+      "pinyin": "tòu",
+      "meaning": "thấu, xuyên qua",
+      "exampleSentence": "他那双眼睛仿佛能看透人心，让人感到不安。 (Đôi mắt anh ấy dường như có thể nhìn thấu lòng người, khiến người ta cảm thấy bất an.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v70fs38dm66o7lgep6",
+      "chinese": "逗",
+      "pinyin": "dòu",
+      "meaning": "trêu chọc, chọc ghẹo",
+      "exampleSentence": "他的幽默感总是能把大家逗得哈哈大笑。 (Khiếu hài hước của anh ấy luôn khiến mọi người cười phá lên.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v90g4y8dm6ep4ulrgh",
+      "chinese": "逛",
+      "pinyin": "guàng",
+      "meaning": "đi dạo, đi chơi",
+      "exampleSentence": "闲暇时，他喜欢在市中心逛，感受都市活力。 (Khi rảnh rỗi, anh ấy thích đi dạo quanh trung tâm thành phố để cảm nhận sự năng động của đô thị.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g448dm65c8u0ksg",
+      "chinese": "速度",
+      "pinyin": "sùdù",
+      "meaning": "tốc độ",
+      "exampleSentence": "科技发展之速度，令人叹为观止。 (Tốc độ phát triển của công nghệ khiến người ta phải kinh ngạc.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v90g4k8dm6sx1akjr7",
+      "chinese": "道",
+      "pinyin": "dào",
+      "meaning": "nói",
+      "exampleSentence": "领导微笑着对大家道：“请坐。” (Người lãnh đạo mỉm cười nói với mọi người: \"Mời ngồi.\")",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g4w8dm60j1wu0nh",
+      "chinese": "道歉",
+      "pinyin": "dào qiàn",
+      "meaning": "xin lỗi",
+      "exampleSentence": "犯了错误就应该及时道歉，这是基本礼仪。 (Phạm sai lầm thì nên xin lỗi kịp thời, đây là phép lịch sự cơ bản.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g568dm6byqmzw03",
+      "chinese": "道谢",
+      "pinyin": "dào xiè",
+      "meaning": "cảm ơn",
+      "exampleSentence": "他连声道谢，对我的帮助表示感谢。 (Anh ấy liên tục nói lời cảm ơn, bày tỏ lòng biết ơn đối với sự giúp đỡ của tôi.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v80fvl8dm6zqhem9c4",
+      "chinese": "道路",
+      "pinyin": "dàolù",
+      "meaning": "con đường",
+      "exampleSentence": "这条道路既漫长又充满挑战。 (Con đường này vừa dài vừa đầy thử thách.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v80fxu8dm61wulh79a",
+      "chinese": "邻居",
+      "pinyin": "línjū",
+      "meaning": "hàng xóm",
+      "exampleSentence": "拥有友善的邻居，生活既便利又温馨。 (Có những người hàng xóm thân thiện, cuộc sống vừa tiện lợi vừa ấm cúng.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fw28dm6cwtbcinh",
+      "chinese": "邻座",
+      "pinyin": "línzuò",
+      "meaning": "chỗ ngồi bên cạnh",
+      "exampleSentence": "在飞机上，我与邻座相谈甚欢。 (Trên máy bay, tôi đã trò chuyện rất vui vẻ với người ngồi cạnh.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v70fu88dm6m6w93wrr",
+      "chinese": "郊外",
+      "pinyin": "jiāowài",
+      "meaning": "ngoại ô, vùng ven",
+      "exampleSentence": "周末时，许多人选择去郊外放松身心。 (Vào cuối tuần, nhiều người chọn đi ngoại ô để thư giãn.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70ftd8dm6alsa48b8",
+      "chinese": "部分",
+      "pinyin": "bùfen",
+      "meaning": "bộ phận, phần",
+      "exampleSentence": "他的成功部分归因于勤奋。 (Thành công của anh ấy một phần là nhờ sự chăm chỉ.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v80fvb8dm6w6vl6ab4",
+      "chinese": "酸甜苦辣",
+      "pinyin": "suān tián kǔ là",
+      "meaning": "chua ngọt đắng cay",
+      "exampleSentence": "人生充满了酸甜苦辣，这才是真正的体验。 (Cuộc đời đầy đủ chua, ngọt, đắng, cay, đó mới là trải nghiệm thực sự.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g2k8dm6x78ne1lu",
+      "chinese": "重任",
+      "pinyin": "zhòngrèn",
+      "meaning": "trọng trách",
+      "exampleSentence": "他肩负着振兴企业的重任，不敢懈怠。 (Anh ấy đang gánh vác trọng trách chấn hưng doanh nghiệp, không dám lơ là.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v90g2o8dm6t23azkpq",
+      "chinese": "重视",
+      "pinyin": "zhòngshì",
+      "meaning": "coi trọng, chú trọng",
+      "exampleSentence": "公司非常重视人才培养，提供多项培训。 (Công ty rất coi trọng việc bồi dưỡng nhân tài, cung cấp nhiều khóa đào tạo.)",
+      "notes": "提高自己"
+    },
+    {
+      "id": "cmqvh89v80fz58dm68u8sdnhw",
+      "chinese": "锋利",
+      "pinyin": "fēnglì",
+      "meaning": "sắc bén",
+      "exampleSentence": "他的言辞锋利，总能一针见血地指出问题。 (Lời lẽ của anh ấy sắc bén, luôn có thể chỉ ra vấn đề một cách thẳng thắn và chính xác.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v90g418dm6c6tqjenx",
+      "chinese": "闪",
+      "pinyin": "shǎn",
+      "meaning": "lấp lánh, nhấp nháy",
+      "exampleSentence": "她的眼中闪过一丝不易察觉的忧伤。 (Trong mắt cô ấy thoáng qua một tia buồn bã khó nhận ra.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fzv8dm60eal2w7l",
+      "chinese": "问候",
+      "pinyin": "wènhòu",
+      "meaning": "hỏi thăm, chào",
+      "exampleSentence": "他向所有在场的来宾致以亲切的问候。 (Anh ấy gửi lời chào thân ái đến tất cả các vị khách có mặt.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v90g4p8dm691v6zv41",
+      "chinese": "阴",
+      "pinyin": "yīn",
+      "meaning": "âm u, nhiều mây",
+      "exampleSentence": "阴雨绵绵的日子，反而适合在家阅读思考。 (Những ngày mưa phùn kéo dài, ngược lại, lại rất thích hợp để ở nhà đọc sách và suy nghĩ.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g408dm6tt59aiob",
+      "chinese": "降落",
+      "pinyin": "jiàngluò",
+      "meaning": "hạ cánh",
+      "exampleSentence": "经过漫长的飞行，宇宙飞船成功降落。 (Sau chuyến bay dài, tàu vũ trụ đã hạ cánh thành công.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fy38dm6oocmt26k",
+      "chinese": "隔壁",
+      "pinyin": "gébì",
+      "meaning": "nhà bên, bên cạnh",
+      "exampleSentence": "隔壁办公室的同事，总能及时提供帮助。 (Đồng nghiệp ở văn phòng bên cạnh luôn có thể cung cấp sự giúp đỡ kịp thời.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v90g4a8dm6zxlvm06f",
+      "chinese": "难免",
+      "pinyin": "nánmiǎn",
+      "meaning": "khó tránh",
+      "exampleSentence": "初次尝试新事物，难免会遇到挫折。 (Lần đầu thử những điều mới mẻ, khó tránh khỏi gặp phải thất bại.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g3w8dm6xbspvclx",
+      "chinese": "难得",
+      "pinyin": "nándé",
+      "meaning": "hiếm có, khó được",
+      "exampleSentence": "如此深入的探讨，在学术界实属难得。 (Một cuộc thảo luận sâu sắc như vậy thực sự hiếm có trong giới học thuật.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v80fy48dm6xtobs8ch",
+      "chinese": "露",
+      "pinyin": "lù",
+      "meaning": "lộ, bộc lộ",
+      "exampleSentence": "面对突发情况，他露出了从容不迫的表情。 (Đối mặt với tình huống bất ngờ, anh ấy đã lộ ra vẻ mặt bình tĩnh, không hề vội vàng.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v70ft88dm6ggjbvrp5",
+      "chinese": "非洲",
+      "pinyin": "Fēizhōu",
+      "meaning": "châu Phi",
+      "exampleSentence": "非洲大陆蕴藏着丰富的自然资源。 (Lục địa châu Phi chứa đựng nguồn tài nguyên thiên nhiên phong phú.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v70fsu8dm6oaoi9mxd",
+      "chinese": "项",
+      "pinyin": "xiàng",
+      "meaning": "hạng mục, khoản",
+      "exampleSentence": "这项研究既复杂又具创新性。 (Nghiên cứu này vừa phức tạp vừa mang tính đổi mới.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fwt8dm658htk4pb",
+      "chinese": "顺路",
+      "pinyin": "shùn lù",
+      "meaning": "tiện đường, cùng đường",
+      "exampleSentence": "我顺路拜访了老友，既叙旧又交流了心得。 (Tôi tiện đường ghé thăm bạn cũ, vừa ôn lại chuyện xưa vừa trao đổi kinh nghiệm.)",
+      "notes": "回头再说"
+    },
+    {
+      "id": "cmqvh89v80fz08dm6h7hhrkh7",
+      "chinese": "顾客",
+      "pinyin": "gùkè",
+      "meaning": "khách hàng",
+      "exampleSentence": "优质的商品和服务是吸引顾客的关键。 (Hàng hóa và dịch vụ chất lượng cao là chìa khóa để thu hút khách hàng.)",
+      "notes": "成语故事"
+    },
+    {
+      "id": "cmqvh89v70fsr8dm67x8zpq7m",
+      "chinese": "预防",
+      "pinyin": "yùfáng",
+      "meaning": "phòng ngừa",
+      "exampleSentence": "采取措施预防疾病传播，是每个人的责任。 (Thực hiện các biện pháp phòng ngừa lây lan dịch bệnh là trách nhiệm của mỗi người.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80fy08dm6gwlnegjl",
+      "chinese": "颗",
+      "pinyin": "kē",
+      "meaning": "viên, hạt",
+      "exampleSentence": "夜空中，每颗星星都闪烁着独特的光芒。 (Trên bầu trời đêm, mỗi ngôi sao đều lấp lánh ánh sáng độc đáo.)",
+      "notes": "吃葡萄"
+    },
+    {
+      "id": "cmqvh89v80fv78dm69uv0gpx8",
+      "chinese": "风雨",
+      "pinyin": "fēngyǔ",
+      "meaning": "gió mưa, khó khăn",
+      "exampleSentence": "无论经历多少风雨，我们都将携手前行。 (Dù trải qua bao nhiêu phong ba bão táp, chúng ta vẫn sẽ cùng nhau tiến bước.)",
+      "notes": "理想"
+    },
+    {
+      "id": "cmqvh89v90g2u8dm6qvldtoja",
+      "chinese": "飞碟",
+      "pinyin": "fēidié",
+      "meaning": "đĩa bay, UFO",
+      "exampleSentence": "至今仍有许多人声称曾目击过飞碟。 (Cho đến nay vẫn còn nhiều người tuyên bố đã từng nhìn thấy đĩa bay.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fum8dm6nskpo2yb",
+      "chinese": "香山",
+      "pinyin": "Xiāng Shān",
+      "meaning": "Hương Sơn",
+      "exampleSentence": "秋天的香山红叶吸引了无数游客。 (Lá đỏ của Hương Sơn vào mùa thu đã thu hút vô số du khách.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v90g4x8dm6ew477tu7",
+      "chinese": "马大哈",
+      "pinyin": "mǎdàhā",
+      "meaning": "người cẩu thả",
+      "exampleSentence": "他总是丢三落四，真是一个典型的马大哈。 (Anh ấy luôn để quên đồ đạc, đúng là một người đãng trí điển hình.)",
+      "notes": "好人难当"
+    },
+    {
+      "id": "cmqvh89v90g5w8dm6wf51kmgt",
+      "chinese": "高中",
+      "pinyin": "gāozhōng",
+      "meaning": "trung học phổ thông",
+      "exampleSentence": "我的高中时代充满了美好的回忆。 (Thời cấp ba của tôi tràn ngập những kỷ niệm đẹp.)",
+      "notes": "百姓的话"
+    },
+    {
+      "id": "cmqvh89v90g2z8dm6okebcx7u",
+      "chinese": "鲜美",
+      "pinyin": "xiānměi",
+      "meaning": "tươi ngon",
+      "exampleSentence": "新鲜的食材才能烹饪出鲜美的佳肴。 (Chỉ có nguyên liệu tươi ngon mới có thể nấu ra món ăn ngon tuyệt.)",
+      "notes": "我看见了飞碟"
+    },
+    {
+      "id": "cmqvh89v70fu48dm66w4vg4tq",
+      "chinese": "鲜花",
+      "pinyin": "xiānhuā",
+      "meaning": "hoa tươi",
+      "exampleSentence": "无论心情如何，一束鲜花都能使她感到愉悦。 (Dù tâm trạng thế nào, một bó hoa tươi đều có thể khiến cô ấy cảm thấy vui vẻ.)",
+      "notes": "北京的四季"
+    },
+    {
+      "id": "cmqvh89v70frj8dm69k4schfs",
+      "chinese": "鸟",
+      "pinyin": "niǎo",
+      "meaning": "chim",
+      "exampleSentence": "清晨，窗外的鸟儿在枝头欢快地歌唱。 (Sáng sớm, những chú chim ngoài cửa sổ hót líu lo vui vẻ trên cành cây.)",
+      "notes": "离家的时候"
+    },
+    {
+      "id": "cmqvh89v70fsj8dm6kf6hdjd5",
+      "chinese": "黄",
+      "pinyin": "huáng",
+      "meaning": "màu vàng",
+      "exampleSentence": "秋日的稻田一片金黄，预示着丰收的喜悦。 (Cánh đồng lúa vào mùa thu vàng rực, báo hiệu niềm vui của một vụ mùa bội thu.)",
+      "notes": "一封信"
+    },
+    {
+      "id": "cmqvh89v80g0a8dm6bbmklzyd",
+      "chinese": "默默",
+      "pinyin": "mòmò",
+      "meaning": "im lặng, thầm lặng",
+      "exampleSentence": "他默默付出，从不计较个人得失。 (Anh ấy âm thầm cống hiến, không bao giờ tính toán được mất cá nhân.)",
+      "notes": "恋爱故事"
+    },
+    {
+      "id": "cmqvh89v80fvp8dm6q9fwvl3n",
+      "chinese": "鼓励",
+      "pinyin": "gǔlì",
+      "meaning": "khuyến khích",
+      "exampleSentence": "老师的鼓励给了我莫大的勇气和信心。 (Sự động viên của thầy cô đã cho tôi một nguồn động lực và sự tự tin to lớn.)",
+      "notes": "理想"
+    }
+  ]
+}

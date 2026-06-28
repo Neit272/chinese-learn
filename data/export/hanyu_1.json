@@ -1,0 +1,2624 @@
+{
+  "name": "Giáo trình Hán ngữ - Quyển 1",
+  "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+  "hskLevel": null,
+  "cardCount": 327,
+  "cards": [
+    {
+      "id": "cmqvh89qt0ek48dm6opy9d3x3",
+      "chinese": "一",
+      "pinyin": "yī",
+      "meaning": "một",
+      "exampleSentence": "我有一个苹果。 (Tôi có một quả táo.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qv0eq58dm61vzd42v5",
+      "chinese": "一下儿",
+      "pinyin": "yíxiàr",
+      "meaning": "một chút, một lát",
+      "exampleSentence": "我看一下儿。 (Tôi xem một chút.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qu0enz8dm65ao6i1et",
+      "chinese": "一些",
+      "pinyin": "yìxiē",
+      "meaning": "một số, vài",
+      "exampleSentence": "我有一些书。 (Tôi có một vài cuốn sách.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0epe8dm6hxfmqqqv",
+      "chinese": "一会儿",
+      "pinyin": "yíhuìr",
+      "meaning": "một lát, chốc lát",
+      "exampleSentence": "等一会儿。 (Đợi một lát.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qu0eou8dm6xsf0mxh9",
+      "chinese": "一共",
+      "pinyin": "yígòng",
+      "meaning": "tổng cộng",
+      "exampleSentence": "一共多少钱？ (Tổng cộng bao nhiêu tiền?)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0elb8dm6g1swxwfr",
+      "chinese": "七",
+      "pinyin": "qī",
+      "meaning": "bảy",
+      "exampleSentence": "他有七个苹果。 (Anh ấy có bảy quả táo.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qu0ep88dm6iw5kx8yr",
+      "chinese": "万",
+      "pinyin": "wàn",
+      "meaning": "vạn, mười nghìn",
+      "exampleSentence": "我有一万块钱。 (Tôi có mười nghìn đồng.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qt0elr8dm6nzoanema",
+      "chinese": "三",
+      "pinyin": "sān",
+      "meaning": "ba",
+      "exampleSentence": "他有三本书。 (Anh ấy có ba quyển sách.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qu0eoy8dm6547nvi78",
+      "chinese": "上午",
+      "pinyin": "shàngwǔ",
+      "meaning": "buổi sáng",
+      "exampleSentence": "上午我吃饭。 (Buổi sáng tôi ăn cơm.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qu0eox8dm69lvi4oa5",
+      "chinese": "下午",
+      "pinyin": "xiàwǔ",
+      "meaning": "buổi chiều",
+      "exampleSentence": "下午我回家。 (Buổi chiều tôi về nhà.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qt0ek88dm6o511yox7",
+      "chinese": "不",
+      "pinyin": "bù",
+      "meaning": "không",
+      "exampleSentence": "我不是学生。 (Tôi không phải là học sinh.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qt0emc8dm6lzxauxov",
+      "chinese": "不客气",
+      "pinyin": "bú kèqi",
+      "meaning": "không có gì, đừng khách sáo",
+      "exampleSentence": "不客气。 (Không có gì.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0eot8dm64s18adjr",
+      "chinese": "两",
+      "pinyin": "liǎng",
+      "meaning": "hai",
+      "exampleSentence": "我有两本书。 (Tôi có hai quyển sách.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qu0enq8dm6ut73lx2c",
+      "chinese": "个",
+      "pinyin": "gè",
+      "meaning": "cái, chiếc",
+      "exampleSentence": "我要一个。 (Tôi muốn một cái.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0enk8dm6xrwfss0q",
+      "chinese": "中午",
+      "pinyin": "zhōngwǔ",
+      "meaning": "buổi trưa",
+      "exampleSentence": "中午吃饭。 (Ăn cơm vào buổi trưa.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qt0emr8dm6vfglqtob",
+      "chinese": "中国",
+      "pinyin": "Zhōngguó",
+      "meaning": "Trung Quốc",
+      "exampleSentence": "我是中国人。 (Tôi là người Trung Quốc.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ena8dm644u3jclh",
+      "chinese": "中文",
+      "pinyin": "Zhōngwén",
+      "meaning": "tiếng Trung",
+      "exampleSentence": "这是中文吗？ (Đây có phải tiếng Trung không?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qv0eri8dm6fnd9e1vk",
+      "chinese": "中药",
+      "pinyin": "zhōngyào",
+      "meaning": "thuốc Trung Quốc",
+      "exampleSentence": "这是中药。 (Đây là thuốc bắc.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0elc8dm6wyba1imo",
+      "chinese": "九",
+      "pinyin": "jiǔ",
+      "meaning": "chín",
+      "exampleSentence": "她有九个学生。 (Cô ấy có chín học sinh.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0eqc8dm6hirvowq0",
+      "chinese": "也",
+      "pinyin": "yě",
+      "meaning": "cũng",
+      "exampleSentence": "我也是学生。 (Tôi cũng là học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qt0en48dm622xs6318",
+      "chinese": "书",
+      "pinyin": "shū",
+      "meaning": "sách",
+      "exampleSentence": "这是我的书。 (Đây là sách của tôi.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qu0eo88dm69acfhqo1",
+      "chinese": "买",
+      "pinyin": "mǎi",
+      "meaning": "mua",
+      "exampleSentence": "我买一个苹果。 (Tôi mua một quả táo.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qu0eoe8dm6nqcvccr4",
+      "chinese": "了",
+      "pinyin": "le",
+      "meaning": "trợ từ",
+      "exampleSentence": "我买了一个苹果了。 (Tôi đã mua một quả táo rồi.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0elq8dm6em4i6fui",
+      "chinese": "二",
+      "pinyin": "èr",
+      "meaning": "hai",
+      "exampleSentence": "今天是星期二。 (Hôm nay là thứ Ba.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0ek58dm6wl022s9y",
+      "chinese": "五",
+      "pinyin": "wǔ",
+      "meaning": "năm",
+      "exampleSentence": "我有五个苹果。 (Tôi có năm quả táo.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qu0eo58dm6pzbfdj8z",
+      "chinese": "些",
+      "pinyin": "xiē",
+      "meaning": "vài, những",
+      "exampleSentence": "还有些什么？ (Còn gì nữa không?)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qt0emz8dm6n4amekk8",
+      "chinese": "人",
+      "pinyin": "rén",
+      "meaning": "người",
+      "exampleSentence": "这有三个人。 (Ở đây có ba người.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qu0ep58dm6aliaunsm",
+      "chinese": "人民",
+      "pinyin": "rénmín",
+      "meaning": "nhân dân, dân",
+      "exampleSentence": "人民很多。 (Người dân rất đông.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qu0ep48dm6o2n6puzm",
+      "chinese": "人民币",
+      "pinyin": "rénmínbì",
+      "meaning": "nhân dân tệ",
+      "exampleSentence": "这是人民币。 (Đây là Nhân dân tệ.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qt0en38dm6f3vwjptb",
+      "chinese": "什么",
+      "pinyin": "shénme",
+      "meaning": "cái gì",
+      "exampleSentence": "这是什么？ (Đây là cái gì?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ele8dm6tde1mvqa",
+      "chinese": "今天",
+      "pinyin": "jīntiān",
+      "meaning": "hôm nay",
+      "exampleSentence": "今天星期一。 (Hôm nay là thứ Hai.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eq48dm66f3hn9wf",
+      "chinese": "介绍",
+      "pinyin": "jièshào",
+      "meaning": "giới thiệu",
+      "exampleSentence": "我介绍他。 (Tôi giới thiệu anh ấy.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qt0ekl8dm65ecdell3",
+      "chinese": "他",
+      "pinyin": "tā",
+      "meaning": "anh ấy; ông ấy",
+      "exampleSentence": "他有书。 (Anh ấy có sách.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qv0eqf8dm6zk5a2lqi",
+      "chinese": "他们",
+      "pinyin": "tāmen",
+      "meaning": "họ, bọn họ",
+      "exampleSentence": "他们是老师。 (Họ là giáo viên.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0ern8dm6j9r8itpp",
+      "chinese": "件",
+      "pinyin": "jiàn",
+      "meaning": "cái; chiếc (lượng từ)",
+      "exampleSentence": "我有两件衣服。 (Tôi có hai bộ quần áo.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0er08dm6dn4b5yqp",
+      "chinese": "但是",
+      "pinyin": "dànshì",
+      "meaning": "nhưng",
+      "exampleSentence": "我喜欢，但是大。 (Tôi thích, nhưng nó lớn.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0eq68dm6h7ev1soy",
+      "chinese": "位",
+      "pinyin": "wèi",
+      "meaning": "vị (lượng từ)",
+      "exampleSentence": "他是一位老师。 (Anh ấy là một giáo viên.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0epo8dm641wqxl8d",
+      "chinese": "住",
+      "pinyin": "zhù",
+      "meaning": "ở; sống",
+      "exampleSentence": "我住北京。 (Tôi sống ở Bắc Kinh.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qt0ek18dm6a3uc1sqc",
+      "chinese": "你",
+      "pinyin": "nǐ",
+      "meaning": "bạn",
+      "exampleSentence": "你忙吗？ (Bạn có bận không?)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qv0eqe8dm64a76jgg2",
+      "chinese": "你们",
+      "pinyin": "nǐmen",
+      "meaning": "các bạn, các anh/chị",
+      "exampleSentence": "你们好吗？ (Các bạn có khỏe không?)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qt0ek38dm6ec9nxukf",
+      "chinese": "你好",
+      "pinyin": "nǐ hǎo",
+      "meaning": "Xin chào",
+      "exampleSentence": "你好！ (Chào bạn!)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qt0emt8dm6xerw17xu",
+      "chinese": "俄国",
+      "pinyin": "Éguó",
+      "meaning": "nước Nga",
+      "exampleSentence": "她是俄国人。 (Cô ấy là người Nga.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0end8dm6rsqvpis8",
+      "chinese": "俄文",
+      "pinyin": "Éwén",
+      "meaning": "tiếng Nga",
+      "exampleSentence": "她学俄文。 (Cô ấy học tiếng Nga.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ekv8dm6mtujumjp",
+      "chinese": "俄语",
+      "pinyin": "Éyǔ",
+      "meaning": "tiếng Nga",
+      "exampleSentence": "你会说俄语吗？ (Bạn có nói được tiếng Nga không?)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0el68dm6b0zdmd8a",
+      "chinese": "信",
+      "pinyin": "xìn",
+      "meaning": "thư, bưu phẩm",
+      "exampleSentence": "我去寄信。 (Tôi đi gửi thư.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0eqi8dm68fvsb6ci",
+      "chinese": "俩",
+      "pinyin": "liǎ",
+      "meaning": "hai",
+      "exampleSentence": "我们俩是学生。 (Hai chúng tôi là học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qw0est8dm6dohgvsh5",
+      "chinese": "做",
+      "pinyin": "zuò",
+      "meaning": "làm",
+      "exampleSentence": "她做老师。 (Cô ấy làm giáo viên.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qu0eok8dm6y9qka7mb",
+      "chinese": "元",
+      "pinyin": "yuán",
+      "meaning": "nguyên",
+      "exampleSentence": "这个是十元。 (Cái này là mười tệ.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0eq38dm6ou03j4x2",
+      "chinese": "先",
+      "pinyin": "xiān",
+      "meaning": "trước, đầu tiên",
+      "exampleSentence": "你先走。 (Bạn đi trước đi.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qu0epf8dm6vxoylh0z",
+      "chinese": "先生",
+      "pinyin": "xiānsheng",
+      "meaning": "ông, ngài",
+      "exampleSentence": "先生，你好。 (Chào ông.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qv0ery8dm6298a3mys",
+      "chinese": "光盘",
+      "pinyin": "guāngpán",
+      "meaning": "đĩa quang",
+      "exampleSentence": "我有光盘。 (Tôi có đĩa CD.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qw0eso8dm6vwwu905q",
+      "chinese": "全",
+      "pinyin": "quán",
+      "meaning": "toàn bộ; tất cả",
+      "exampleSentence": "我们全家都爱妈妈。 (Cả gia đình chúng tôi đều yêu mẹ.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qt0ek68dm6au1d9qow",
+      "chinese": "八",
+      "pinyin": "bā",
+      "meaning": "tám",
+      "exampleSentence": "我有八本书。 (Tôi có tám quyển sách.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qw0esw8dm6x5e9qi88",
+      "chinese": "公司",
+      "pinyin": "gōngsī",
+      "meaning": "công ty",
+      "exampleSentence": "这是我的公司。 (Đây là công ty của tôi.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qu0eoc8dm65dstj2yy",
+      "chinese": "公斤",
+      "pinyin": "gōngjīn",
+      "meaning": "kilôgam",
+      "exampleSentence": "我买一公斤水果。 (Tôi mua một kilogam trái cây.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0ela8dm65tvy9ymq",
+      "chinese": "六",
+      "pinyin": "liù",
+      "meaning": "sáu",
+      "exampleSentence": "我有六本书。 (Tôi có sáu quyển sách.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qw0esn8dm60zyt4s6g",
+      "chinese": "关",
+      "pinyin": "Guān",
+      "meaning": "họ Quan",
+      "exampleSentence": "他姓关。 (Anh ấy họ Quan.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qt0ely8dm6qyw9pflt",
+      "chinese": "再见",
+      "pinyin": "zàijiàn",
+      "meaning": "tạm biệt",
+      "exampleSentence": "老师再见。 (Tạm biệt thầy/cô giáo.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eqz8dm6e9hiobre",
+      "chinese": "写",
+      "pinyin": "xiě",
+      "meaning": "viết",
+      "exampleSentence": "我写汉字。 (Tôi viết chữ Hán.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qt0elp8dm6c45sajrg",
+      "chinese": "几",
+      "pinyin": "jǐ",
+      "meaning": "mấy; bao nhiêu",
+      "exampleSentence": "你有几本书？ (Bạn có mấy quyển sách?)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qw0esj8dm6jm1bkma0",
+      "chinese": "出租车",
+      "pinyin": "chūzūchē",
+      "meaning": "taxi; xe taxi",
+      "exampleSentence": "这是出租车吗？ (Đây có phải là taxi không?)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0eon8dm6aggeye3q",
+      "chinese": "分",
+      "pinyin": "fēn",
+      "meaning": "xu",
+      "exampleSentence": "他有八分钱。 (Anh ấy có tám xu.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0es68dm6xpt6hnil",
+      "chinese": "刚",
+      "pinyin": "gāng",
+      "meaning": "vừa mới",
+      "exampleSentence": "我刚来。 (Tôi vừa mới đến.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0eop8dm6bj78e25h",
+      "chinese": "别的",
+      "pinyin": "biéde",
+      "meaning": "khác, cái khác",
+      "exampleSentence": "你要别的吗？ (Bạn có muốn cái gì khác không?)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qu0epi8dm6on68lbnw",
+      "chinese": "办公",
+      "pinyin": "bàngōng",
+      "meaning": "làm việc",
+      "exampleSentence": "我在办公。 (Tôi đang làm việc.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qu0eph8dm600tj2mpr",
+      "chinese": "办公室",
+      "pinyin": "bàngōngshì",
+      "meaning": "văn phòng",
+      "exampleSentence": "办公室在哪儿？ (Văn phòng ở đâu?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qu0eo18dm6htm7fyzp",
+      "chinese": "包子",
+      "pinyin": "bāozi",
+      "meaning": "bánh bao",
+      "exampleSentence": "我吃包子。 (Tôi ăn bánh bao.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qt0eld8dm6lxmar3xg",
+      "chinese": "北京",
+      "pinyin": "Běijīng",
+      "meaning": "Bắc Kinh",
+      "exampleSentence": "他在北京。 (Anh ấy ở Bắc Kinh.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0er68dm62h5oedrb",
+      "chinese": "北京语言大学",
+      "pinyin": "Běijīng Yǔyán Dàxué",
+      "meaning": "Đại học Ngôn ngữ Bắc Kinh",
+      "exampleSentence": "我在北京语言大学。 (Tôi đang ở Đại học Ngôn ngữ Bắc Kinh.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qw0esv8dm6qz1se08w",
+      "chinese": "医院",
+      "pinyin": "yīyuàn",
+      "meaning": "bệnh viện",
+      "exampleSentence": "医院在这里。 (Bệnh viện ở đây.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qt0emg8dm6michea2d",
+      "chinese": "十",
+      "pinyin": "shí",
+      "meaning": "mười",
+      "exampleSentence": "我有十本书。 (Tôi có mười cuốn sách.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0ep78dm6kw2lekt7",
+      "chinese": "千",
+      "pinyin": "qiān",
+      "meaning": "nghìn, ngàn",
+      "exampleSentence": "我有一千块钱。 (Tôi có một nghìn đồng.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qu0eos8dm6kqh46zid",
+      "chinese": "卖",
+      "pinyin": "mài",
+      "meaning": "bán",
+      "exampleSentence": "他卖苹果。 (Anh ấy bán táo.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0el38dm6irel2tcx",
+      "chinese": "去",
+      "pinyin": "qù",
+      "meaning": "đi",
+      "exampleSentence": "我去学校。 (Tôi đi đến trường.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0en28dm6extf6dwz",
+      "chinese": "发音",
+      "pinyin": "fāyīn",
+      "meaning": "phát âm",
+      "exampleSentence": "她的发音好。 (Phát âm của cô ấy tốt.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0el88dm6qgbnj3tr",
+      "chinese": "取",
+      "pinyin": "qǔ",
+      "meaning": "rút, lấy",
+      "exampleSentence": "我去取钱。 (Tôi đi rút tiền.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0ek98dm6iouxxddw",
+      "chinese": "口",
+      "pinyin": "kǒu",
+      "meaning": "miệng",
+      "exampleSentence": "我有三口人。 (Gia đình tôi có ba người.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qw0ess8dm6ifj2uhki",
+      "chinese": "只",
+      "pinyin": "zhǐ",
+      "meaning": "chỉ",
+      "exampleSentence": "我只有一本书。 (Tôi chỉ có một cuốn sách.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qt0emn8dm6wxxwo9bp",
+      "chinese": "叫",
+      "pinyin": "jiào",
+      "meaning": "gọi, tên là",
+      "exampleSentence": "我叫大卫。 (Tôi tên là David.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qv0eps8dm6fj3g6mpk",
+      "chinese": "号",
+      "pinyin": "hào",
+      "meaning": "số",
+      "exampleSentence": "房间号是八。 (Số phòng là tám.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0epx8dm65jngoh0h",
+      "chinese": "号码",
+      "pinyin": "hàomǎ",
+      "meaning": "số, mã số",
+      "exampleSentence": "这是我的号码。 (Đây là số của tôi.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qu0enl8dm656ic5ps1",
+      "chinese": "吃",
+      "pinyin": "chī",
+      "meaning": "ăn",
+      "exampleSentence": "我吃米饭。 (Tôi ăn cơm.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0er38dm6199gjfdx",
+      "chinese": "同学",
+      "pinyin": "tóngxué",
+      "meaning": "bạn học; bạn cùng lớp",
+      "exampleSentence": "他是我同学。 (Anh ấy là bạn học của tôi.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0er48dm6lktq6qab",
+      "chinese": "同屋",
+      "pinyin": "tóngwū",
+      "meaning": "bạn cùng phòng",
+      "exampleSentence": "他是我的同屋。 (Anh ấy là bạn cùng phòng của tôi.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qt0emo8dm635fmvc88",
+      "chinese": "名字",
+      "pinyin": "míngzi",
+      "meaning": "tên",
+      "exampleSentence": "你的名字是什么？ (Tên của bạn là gì?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0eke8dm62wg1qfst",
+      "chinese": "吗",
+      "pinyin": "ma",
+      "meaning": "trợ từ nghi vấn",
+      "exampleSentence": "你好吗？ (Bạn có khỏe không?)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qu0eof8dm6ghlkh3wh",
+      "chinese": "吧",
+      "pinyin": "ba",
+      "meaning": "trợ từ",
+      "exampleSentence": "这是你的书吧？ (Đây là sách của bạn phải không?)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0equ8dm699nx3yih",
+      "chinese": "听",
+      "pinyin": "tīng",
+      "meaning": "nghe",
+      "exampleSentence": "我听音乐。 (Tôi nghe nhạc.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0epn8dm6umgtkhpg",
+      "chinese": "呢",
+      "pinyin": "ne",
+      "meaning": "trợ từ",
+      "exampleSentence": "我的书呢？ (Sách của tôi đâu rồi?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eqh8dm6f8ocd5wa",
+      "chinese": "和",
+      "pinyin": "hé",
+      "meaning": "và",
+      "exampleSentence": "我和妈妈爱爸爸。 (Tôi và mẹ yêu bố.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qw0esd8dm6k0cy1u3s",
+      "chinese": "咖啡",
+      "pinyin": "kāfēi",
+      "meaning": "cà phê",
+      "exampleSentence": "我喝咖啡。 (Tôi uống cà phê.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qt0eko8dm6ukjpdxhe",
+      "chinese": "哥哥",
+      "pinyin": "gēge",
+      "meaning": "anh trai",
+      "exampleSentence": "他是我哥哥。 (Anh ấy là anh trai của tôi.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qt0emp8dm6hm2b214b",
+      "chinese": "哪",
+      "pinyin": "nǎ",
+      "meaning": "nào",
+      "exampleSentence": "你是哪国人？ (Bạn là người nước nào?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0elt8dm6yo9gb2gq",
+      "chinese": "哪儿",
+      "pinyin": "nǎr",
+      "meaning": "ở đâu; đâu",
+      "exampleSentence": "你爸爸在哪儿？ (Bố bạn ở đâu?)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qw0esx8dm6375xlicf",
+      "chinese": "商店",
+      "pinyin": "shāngdiàn",
+      "meaning": "cửa hàng",
+      "exampleSentence": "商店在那里。 (Cửa hàng ở đằng kia.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qv0es38dm6ks0ylhc0",
+      "chinese": "啊",
+      "pinyin": "à",
+      "meaning": "à, ồ",
+      "exampleSentence": "好啊！ (Tuyệt vời!)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0enw8dm6wg2zxoet",
+      "chinese": "啤酒",
+      "pinyin": "píjiǔ",
+      "meaning": "bia",
+      "exampleSentence": "我喝啤酒。 (Tôi uống bia.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qt0em98dm6zoet3v5l",
+      "chinese": "喝",
+      "pinyin": "hē",
+      "meaning": "uống",
+      "exampleSentence": "我喝茶。 (Tôi uống trà.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qt0els8dm6ti590rvp",
+      "chinese": "四",
+      "pinyin": "sì",
+      "meaning": "bốn",
+      "exampleSentence": "我有四个苹果。 (Tôi có bốn quả táo.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0elw8dm6op98jd6t",
+      "chinese": "回",
+      "pinyin": "huí",
+      "meaning": "về; trở về",
+      "exampleSentence": "我回学校。 (Tôi về trường học.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0emq8dm61le7o304",
+      "chinese": "国",
+      "pinyin": "guó",
+      "meaning": "quốc gia",
+      "exampleSentence": "我爱我的国。 (Tôi yêu đất nước của tôi.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qu0eoz8dm66i1q6x5i",
+      "chinese": "图书馆",
+      "pinyin": "túshūguǎn",
+      "meaning": "thư viện",
+      "exampleSentence": "我在图书馆。 (Tôi đang ở thư viện.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qv0epl8dm6vfr3dius",
+      "chinese": "在",
+      "pinyin": "zài",
+      "meaning": "ở; tại",
+      "exampleSentence": "妈妈在家吗？ (Mẹ có ở nhà không?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qt0em88dm6ufz84efm",
+      "chinese": "坐",
+      "pinyin": "zuò",
+      "meaning": "ngồi",
+      "exampleSentence": "请坐。 (Mời ngồi.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0eoj8dm61d1gnbpr",
+      "chinese": "块",
+      "pinyin": "kuài",
+      "meaning": "tệ",
+      "exampleSentence": "这个苹果三块。 (Quả táo này ba tệ.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qw0et38dm6a9jsvg14",
+      "chinese": "外国",
+      "pinyin": "wàiguó",
+      "meaning": "nước ngoài",
+      "exampleSentence": "他是外国人。 (Anh ấy là người nước ngoài.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qw0esz8dm6s73tgtt8",
+      "chinese": "外贸",
+      "pinyin": "wàimào",
+      "meaning": "ngoại thương",
+      "exampleSentence": "他做外贸。 (Anh ấy làm ngoại thương.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qu0eoh8dm6yken4y2i",
+      "chinese": "多",
+      "pinyin": "duō",
+      "meaning": "nhiều",
+      "exampleSentence": "他有很多书。 (Anh ấy có nhiều sách.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qw0et28dm69vsbs1re",
+      "chinese": "多",
+      "pinyin": "duō",
+      "meaning": "hơn, lẻ",
+      "exampleSentence": "我有很多书。 (Tôi có nhiều sách.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qu0eog8dm6xj9ugp1x",
+      "chinese": "多少",
+      "pinyin": "duōshao",
+      "meaning": "bao nhiêu",
+      "exampleSentence": "你有多少本书？ (Bạn có bao nhiêu cuốn sách?)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0ek78dm6e53f2vq0",
+      "chinese": "大",
+      "pinyin": "dà",
+      "meaning": "lớn",
+      "exampleSentence": "苹果很大。 (Quả táo rất lớn.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qw0esu8dm6r1hb0quu",
+      "chinese": "大夫",
+      "pinyin": "dàifu",
+      "meaning": "bác sĩ",
+      "exampleSentence": "他大大夫。 (Anh ấy là bác sĩ.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qv0eqq8dm6zyucm5ud",
+      "chinese": "大学",
+      "pinyin": "dàxué",
+      "meaning": "đại học",
+      "exampleSentence": "我是大学生。 (Tôi là sinh viên đại học.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qw0et18dm6m3lgpnwq",
+      "chinese": "大概",
+      "pinyin": "dàgài",
+      "meaning": "khoảng, đại khái",
+      "exampleSentence": "大概有八个人。 (Khoảng tám người.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qt0elf8dm6xpueoqfg",
+      "chinese": "天",
+      "pinyin": "tiān",
+      "meaning": "ngày, bầu trời",
+      "exampleSentence": "我来三天。 (Tôi đến ba ngày.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0em18dm6zqwz7jto",
+      "chinese": "天安门",
+      "pinyin": "Tiān'ānmén",
+      "meaning": "Thiên An Môn",
+      "exampleSentence": "天安门在哪儿？ (Thiên An Môn ở đâu?)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0eki8dm639vhgf09",
+      "chinese": "太",
+      "pinyin": "tài",
+      "meaning": "quá; rất",
+      "exampleSentence": "太难了！ (Khó quá!)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qt0ekb8dm65125lky3",
+      "chinese": "女",
+      "pinyin": "nǚ",
+      "meaning": "nữ",
+      "exampleSentence": "她是我女儿。 (Cô ấy là con gái của tôi.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qt0ekm8dm68jc3l2zw",
+      "chinese": "她",
+      "pinyin": "tā",
+      "meaning": "cô ấy; chị ấy",
+      "exampleSentence": "她爱我。 (Cô ấy yêu tôi.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qt0ek28dm6705xz726",
+      "chinese": "好",
+      "pinyin": "hǎo",
+      "meaning": "tốt",
+      "exampleSentence": "我很好。 (Tôi rất tốt.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qv0es28dm6w3azvlby",
+      "chinese": "好久",
+      "pinyin": "hǎojiǔ",
+      "meaning": "rất lâu",
+      "exampleSentence": "好久不见。 (Lâu rồi không gặp.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qt0ekk8dm6iqieohkp",
+      "chinese": "妈妈",
+      "pinyin": "māma",
+      "meaning": "mẹ; má",
+      "exampleSentence": "她是我妈妈。 (Cô ấy là mẹ của tôi.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qt0ekq8dm6qzd9nmr0",
+      "chinese": "妹妹",
+      "pinyin": "mèimei",
+      "meaning": "em gái",
+      "exampleSentence": "她是我妹妹。 (Cô ấy là em gái của tôi.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qw0esr8dm68z7bvqzv",
+      "chinese": "姐姐",
+      "pinyin": "jiějie",
+      "meaning": "chị gái",
+      "exampleSentence": "我有一个姐姐。 (Tôi có một người chị gái.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qt0emm8dm6j7hkgfyh",
+      "chinese": "姓",
+      "pinyin": "xìng",
+      "meaning": "họ",
+      "exampleSentence": "你姓什么？ (Bạn họ gì?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ekr8dm6ankuraq2",
+      "chinese": "学",
+      "pinyin": "xué",
+      "meaning": "học; nghiên cứu",
+      "exampleSentence": "我学汉语。 (Tôi học tiếng Trung.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0en08dm6jh4bq6p7",
+      "chinese": "学习",
+      "pinyin": "xuéxí",
+      "meaning": "học, học tập",
+      "exampleSentence": "我学习中文。 (Tôi học tiếng Trung.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0elx8dm6h1lyna3d",
+      "chinese": "学校",
+      "pinyin": "xuéxiào",
+      "meaning": "trường học",
+      "exampleSentence": "这是我的学校。 (Đây là trường học của tôi.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eqj8dm622lklh8o",
+      "chinese": "学生",
+      "pinyin": "xuésheng",
+      "meaning": "học sinh, sinh viên",
+      "exampleSentence": "我是学生。 (Tôi là học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qt0emd8dm6mkpogen7",
+      "chinese": "客气",
+      "pinyin": "kèqi",
+      "meaning": "lịch sự, khách khí",
+      "exampleSentence": "他很客气。 (Anh ấy rất lịch sự.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qv0epm8dm6aayefmje",
+      "chinese": "家",
+      "pinyin": "jiā",
+      "meaning": "nhà; gia đình",
+      "exampleSentence": "他在家吗？ (Anh ấy có ở nhà không?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eqx8dm68s1jjmtd",
+      "chinese": "容易",
+      "pinyin": "róngyì",
+      "meaning": "dễ",
+      "exampleSentence": "汉语容易吗？ (Tiếng Hán có dễ không?)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qt0el58dm6g43kwoyn",
+      "chinese": "寄",
+      "pinyin": "jì",
+      "meaning": "gửi, gửi thư",
+      "exampleSentence": "我去寄信。 (Tôi đi gửi thư.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0el08dm61m3cfn4h",
+      "chinese": "对",
+      "pinyin": "duì",
+      "meaning": "đúng, chính xác",
+      "exampleSentence": "对，他是老师。 (Đúng vậy, anh ấy là giáo viên.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0elz8dm6gszksef3",
+      "chinese": "对不起",
+      "pinyin": "duì bu qǐ",
+      "meaning": "xin lỗi",
+      "exampleSentence": "对不起，请问。 (Xin lỗi, cho tôi hỏi.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qw0et08dm6aide9bl9",
+      "chinese": "小",
+      "pinyin": "xiǎo",
+      "meaning": "nhỏ",
+      "exampleSentence": "这是小狗。 (Đây là chú chó nhỏ.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qu0ep28dm6xt2mabox",
+      "chinese": "小姐",
+      "pinyin": "xiǎojie",
+      "meaning": "cô, tiểu thư",
+      "exampleSentence": "小姐，你好。 (Chào cô.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qu0eoi8dm6hhawv1y5",
+      "chinese": "少",
+      "pinyin": "shǎo",
+      "meaning": "ít",
+      "exampleSentence": "我的书很少。 (Sách của tôi rất ít.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0eme8dm6i1dms6fd",
+      "chinese": "工作",
+      "pinyin": "gōngzuò",
+      "meaning": "công việc, làm việc",
+      "exampleSentence": "他工作。 (Anh ấy làm việc.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qv0es88dm64k7w80lq",
+      "chinese": "开",
+      "pinyin": "kāi",
+      "meaning": "mở, bắt đầu",
+      "exampleSentence": "我开门。 (Tôi mở cửa.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qv0es78dm67hqhinfl",
+      "chinese": "开学",
+      "pinyin": "kāi xué",
+      "meaning": "khai giảng",
+      "exampleSentence": "开学了。 (Khai giảng rồi.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qt0ekp8dm61h4a78c0",
+      "chinese": "弟弟",
+      "pinyin": "dìdi",
+      "meaning": "em trai",
+      "exampleSentence": "他是我弟弟。 (Anh ấy là em trai của tôi.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qv0erx8dm6630cpqie",
+      "chinese": "张",
+      "pinyin": "zhāng",
+      "meaning": "tờ; tấm (lượng từ)",
+      "exampleSentence": "我有一张纸。 (Tôi có một tờ giấy.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0ekf8dm6zx9r3ok1",
+      "chinese": "很",
+      "pinyin": "hěn",
+      "meaning": "rất",
+      "exampleSentence": "他很好。 (Anh ấy rất tốt.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qw0esy8dm6kfupqnwa",
+      "chinese": "律师",
+      "pinyin": "lǜshī",
+      "meaning": "luật sư",
+      "exampleSentence": "她是律师。 (Cô ấy là luật sư.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qt0ems8dm6aa1gcybg",
+      "chinese": "德国",
+      "pinyin": "Déguó",
+      "meaning": "nước Đức",
+      "exampleSentence": "他是德国人。 (Anh ấy là người Đức.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0enc8dm685u8xk6m",
+      "chinese": "德文",
+      "pinyin": "Déwén",
+      "meaning": "tiếng Đức",
+      "exampleSentence": "我学习德文。 (Tôi học tiếng Đức.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0eku8dm6w4gjz6k4",
+      "chinese": "德语",
+      "pinyin": "Déyǔ",
+      "meaning": "tiếng Đức",
+      "exampleSentence": "我学德语。 (Tôi học tiếng Đức.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0ekd8dm6pvy8i3io",
+      "chinese": "忙",
+      "pinyin": "máng",
+      "meaning": "bận",
+      "exampleSentence": "我不忙。 (Tôi không bận.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qu0eor8dm66olcw9rt",
+      "chinese": "怎么",
+      "pinyin": "zěnme",
+      "meaning": "thế nào, làm sao",
+      "exampleSentence": "橘子怎么卖？ (Quýt bán thế nào?)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0eqr8dm6h5owi9zf",
+      "chinese": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "meaning": "thế nào",
+      "exampleSentence": "这个怎么样？ (Cái này thế nào?)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qt0em58dm68mqyv479",
+      "chinese": "您",
+      "pinyin": "nín",
+      "meaning": "ngài, quý vị",
+      "exampleSentence": "您是老师吗？ (Ông/Bà là giáo viên phải không?)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qt0elv8dm6udcbo4le",
+      "chinese": "我",
+      "pinyin": "wǒ",
+      "meaning": "tôi; mình",
+      "exampleSentence": "我爱妈妈。 (Tôi yêu mẹ.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eqd8dm691icpbn2",
+      "chinese": "我们",
+      "pinyin": "wǒmen",
+      "meaning": "chúng tôi, chúng ta",
+      "exampleSentence": "我们是学生。 (Chúng tôi là học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0epr8dm6yjbldmgm",
+      "chinese": "房间",
+      "pinyin": "fángjiān",
+      "meaning": "phòng",
+      "exampleSentence": "这是房间。 (Đây là phòng.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eq08dm64quqvqrf",
+      "chinese": "手",
+      "pinyin": "shǒu",
+      "meaning": "tay",
+      "exampleSentence": "这是我的手。 (Đây là tay của tôi.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0epz8dm60fubwd7h",
+      "chinese": "手机",
+      "pinyin": "shǒujī",
+      "meaning": "điện thoại di động",
+      "exampleSentence": "你有手机吗？ (Bạn có điện thoại di động không?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qu0eow8dm6wgshzq5h",
+      "chinese": "找",
+      "pinyin": "zhǎo",
+      "meaning": "trả lại tiền thừa",
+      "exampleSentence": "找你三块钱。 (Trả lại bạn ba tệ.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qu0epk8dm6f4dpw697",
+      "chinese": "找",
+      "pinyin": "zhǎo",
+      "meaning": "tìm",
+      "exampleSentence": "我找妈妈。 (Tôi tìm mẹ.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0erp8dm62ktpizqx",
+      "chinese": "把",
+      "pinyin": "bǎ",
+      "meaning": "cái (lượng từ cho đồ vật có cán)",
+      "exampleSentence": "我有一把雨伞。 (Tôi có một cây dù.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qu0ep18dm603g4mc57",
+      "chinese": "换",
+      "pinyin": "huàn",
+      "meaning": "đổi, thay",
+      "exampleSentence": "我要换钱。 (Tôi muốn đổi tiền.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qw0esi8dm62o3ihtmq",
+      "chinese": "摩托车",
+      "pinyin": "mótuōchē",
+      "meaning": "xe máy",
+      "exampleSentence": "他有摩托车。 (Anh ấy có xe máy.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qv0erz8dm60qyk0mc9",
+      "chinese": "支",
+      "pinyin": "zhī",
+      "meaning": "chiếc, cây",
+      "exampleSentence": "我有一支笔。 (Tôi có một cây bút.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0eq78dm6fcgcrnxk",
+      "chinese": "教授",
+      "pinyin": "jiàoshòu",
+      "meaning": "giáo sư",
+      "exampleSentence": "他是教授。 (Anh ấy là giáo sư.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qu0epg8dm6fcn2qp0y",
+      "chinese": "数",
+      "pinyin": "shǔ",
+      "meaning": "đếm",
+      "exampleSentence": "我数一二三。 (Tôi đếm một hai ba.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qt0en98dm6x7zx3ux3",
+      "chinese": "文",
+      "pinyin": "wén",
+      "meaning": "văn, ngôn ngữ",
+      "exampleSentence": "这本书有文。 (Cuốn sách này có chữ.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qu0eob8dm6w9thziyw",
+      "chinese": "斤",
+      "pinyin": "jīn",
+      "meaning": "cân",
+      "exampleSentence": "我买一斤苹果。 (Tôi mua một cân táo.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0er28dm6qnd7r5hr",
+      "chinese": "新",
+      "pinyin": "xīn",
+      "meaning": "mới",
+      "exampleSentence": "这是新书。 (Đây là sách mới.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qt0emh8dm6wbb8vrra",
+      "chinese": "日",
+      "pinyin": "rì",
+      "meaning": "mặt trời, ngày",
+      "exampleSentence": "今天是十日。 (Hôm nay là ngày mười.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0epb8dm6nugjwutc",
+      "chinese": "日元",
+      "pinyin": "rìyuán",
+      "meaning": "yên Nhật",
+      "exampleSentence": "这是日元。 (Đây là yên Nhật.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qu0eng8dm6fm88uro7",
+      "chinese": "日文",
+      "pinyin": "Rìwén",
+      "meaning": "tiếng Nhật",
+      "exampleSentence": "他有日文书。 (Anh ấy có sách tiếng Nhật.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0emx8dm6br8t1kgy",
+      "chinese": "日本",
+      "pinyin": "Rìběn",
+      "meaning": "nước Nhật",
+      "exampleSentence": "她是日本人吗？ (Cô ấy là người Nhật Bản phải không?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qv0erm8dm6sc42smsw",
+      "chinese": "日用品",
+      "pinyin": "rìyòngpǐn",
+      "meaning": "đồ dùng hàng ngày",
+      "exampleSentence": "这是日用品。 (Đây là đồ dùng hàng ngày.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0eky8dm62fadc4by",
+      "chinese": "日语",
+      "pinyin": "Rìyǔ",
+      "meaning": "tiếng Nhật",
+      "exampleSentence": "我喜欢日语。 (Tôi thích tiếng Nhật.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0erg8dm6rkd3bcuj",
+      "chinese": "旧",
+      "pinyin": "jiù",
+      "meaning": "cũ",
+      "exampleSentence": "我的书很旧。 (Sách của tôi rất cũ.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0el18dm630yt4naq",
+      "chinese": "明天",
+      "pinyin": "míngtiān",
+      "meaning": "ngày mai",
+      "exampleSentence": "明天见！ (Hẹn gặp lại ngày mai!)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0elh8dm6m566zug3",
+      "chinese": "星期",
+      "pinyin": "xīngqī",
+      "meaning": "tuần",
+      "exampleSentence": "今天星期几？ (Hôm nay là thứ mấy?)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0eli8dm6d7ws3abn",
+      "chinese": "星期一",
+      "pinyin": "xīngqīyī",
+      "meaning": "thứ Hai",
+      "exampleSentence": "今天星期一。 (Hôm nay là thứ Hai.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0elk8dm65xt1auj9",
+      "chinese": "星期三",
+      "pinyin": "xīngqīsān",
+      "meaning": "thứ Tư",
+      "exampleSentence": "昨天星期三吗？ (Hôm qua có phải thứ Tư không?)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0elj8dm6evku2rcr",
+      "chinese": "星期二",
+      "pinyin": "xīngqī'èr",
+      "meaning": "thứ Ba",
+      "exampleSentence": "明天星期二。 (Ngày mai là thứ Ba.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0elm8dm6wmh3njmz",
+      "chinese": "星期五",
+      "pinyin": "xīngqīwǔ",
+      "meaning": "thứ Sáu",
+      "exampleSentence": "我爱星期五。 (Tôi yêu thứ Sáu.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0eln8dm65lwdfymf",
+      "chinese": "星期六",
+      "pinyin": "xīngqīliù",
+      "meaning": "thứ Bảy",
+      "exampleSentence": "星期六我在家。 (Thứ Bảy tôi ở nhà.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0ell8dm65sid98mg",
+      "chinese": "星期四",
+      "pinyin": "xīngqīsì",
+      "meaning": "thứ Năm",
+      "exampleSentence": "星期四见！ (Hẹn gặp lại vào thứ Năm!)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0elo8dm6hq0ffgyz",
+      "chinese": "星期天",
+      "pinyin": "xīngqītiān",
+      "meaning": "Chủ Nhật",
+      "exampleSentence": "星期天我回家。 (Chủ Nhật tôi về nhà.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0elg8dm6r3mnbogb",
+      "chinese": "昨天",
+      "pinyin": "zuótiān",
+      "meaning": "hôm qua",
+      "exampleSentence": "昨天星期二。 (Hôm qua là thứ Ba.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0em38dm6ef3x8irk",
+      "chinese": "是",
+      "pinyin": "shì",
+      "meaning": "là; thì",
+      "exampleSentence": "我是学生。 (Tôi là học sinh.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qv0es58dm6s2p0t2xj",
+      "chinese": "最近",
+      "pinyin": "zuìjìn",
+      "meaning": "gần đây",
+      "exampleSentence": "你最近好吗？ (Dạo này bạn có khỏe không?)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qv0era8dm6cp3mf3md",
+      "chinese": "有",
+      "pinyin": "yǒu",
+      "meaning": "có",
+      "exampleSentence": "我有一个苹果。 (Tôi có một quả táo.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0esa8dm63hpni325",
+      "chinese": "有一点",
+      "pinyin": "yǒu yì diǎn",
+      "meaning": "hơi, một chút",
+      "exampleSentence": "我有一点忙。 (Tôi hơi bận.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qv0es98dm6mtq26r4o",
+      "chinese": "有点",
+      "pinyin": "yǒudiǎn",
+      "meaning": "hơi, một chút",
+      "exampleSentence": "我有点累。 (Tôi hơi mệt.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0enj8dm613prb7gc",
+      "chinese": "朋友",
+      "pinyin": "péngyou",
+      "meaning": "bạn bè",
+      "exampleSentence": "他是我朋友。 (Anh ấy là bạn của tôi.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qv0erv8dm6oxzn1ilw",
+      "chinese": "本",
+      "pinyin": "běn",
+      "meaning": "quyển (lượng từ cho sách)",
+      "exampleSentence": "我有一本书。 (Tôi có một quyển sách.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0en88dm6ngux26v8",
+      "chinese": "杂志",
+      "pinyin": "zázhì",
+      "meaning": "tạp chí",
+      "exampleSentence": "那是杂志。 (Kia là tạp chí.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qv0eq18dm6761swrhf",
+      "chinese": "李昌浩",
+      "pinyin": "Lǐ Chānghào",
+      "meaning": "Lý Xương Hạo (tên người)",
+      "exampleSentence": "他是李昌浩。 (Anh ấy là Li Changhao.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qw0ese8dm6mlk4jbjo",
+      "chinese": "杯",
+      "pinyin": "bēi",
+      "meaning": "cốc; ly",
+      "exampleSentence": "我有一杯水。 (Tôi có một cốc nước.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qv0er78dm6t4aqfapf",
+      "chinese": "林",
+      "pinyin": "Lín",
+      "meaning": "họ Lâm",
+      "exampleSentence": "他是林老师。 (Anh ấy là thầy giáo Lâm.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0eq88dm68ikmhp5p",
+      "chinese": "校长",
+      "pinyin": "xiàozhǎng",
+      "meaning": "hiệu trưởng",
+      "exampleSentence": "她是校长。 (Cô ấy là hiệu trưởng.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0epp8dm618q97zjj",
+      "chinese": "楼",
+      "pinyin": "lóu",
+      "meaning": "tòa nhà; lầu",
+      "exampleSentence": "我在三楼。 (Tôi ở tầng ba.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qu0eoq8dm61ngmeprb",
+      "chinese": "橘子",
+      "pinyin": "júzi",
+      "meaning": "quýt, cam",
+      "exampleSentence": "我爱吃橘子。 (Tôi thích ăn quýt.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0eq98dm6gf4fszq1",
+      "chinese": "欢迎",
+      "pinyin": "huānyíng",
+      "meaning": "chào đón, hoan nghênh",
+      "exampleSentence": "欢迎你。 (Chào mừng bạn.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qu0epc8dm6qwaxjqm7",
+      "chinese": "欧元",
+      "pinyin": "ōuyuán",
+      "meaning": "Euro",
+      "exampleSentence": "这是欧元。 (Đây là euro.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qv0eqw8dm6t4rssmgp",
+      "chinese": "比较",
+      "pinyin": "bǐjiào",
+      "meaning": "tương đối; so sánh",
+      "exampleSentence": "这个比较大。 (Cái này tương đối lớn.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qu0eom8dm6lnv0aqud",
+      "chinese": "毛",
+      "pinyin": "máo",
+      "meaning": "hào",
+      "exampleSentence": "我有五毛钱。 (Tôi có năm hào.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0eru8dm6blgnl8we",
+      "chinese": "水",
+      "pinyin": "shuǐ",
+      "meaning": "nước",
+      "exampleSentence": "我喝水。 (Tôi uống nước.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qu0eo98dm67gim06wi",
+      "chinese": "水果",
+      "pinyin": "shuǐguǒ",
+      "meaning": "trái cây",
+      "exampleSentence": "我爱吃水果。 (Tôi thích ăn trái cây.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0en18dm6uruvd6yy",
+      "chinese": "汉字",
+      "pinyin": "Hànzì",
+      "meaning": "chữ Hán",
+      "exampleSentence": "我学汉字。 (Tôi học chữ Hán.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ekg8dm681xsbgll",
+      "chinese": "汉语",
+      "pinyin": "Hànyǔ",
+      "meaning": "tiếng Trung; tiếng Hán",
+      "exampleSentence": "我学汉语。 (Tôi học tiếng Trung.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qu0env8dm6ae3o7hwu",
+      "chinese": "汤",
+      "pinyin": "tāng",
+      "meaning": "canh",
+      "exampleSentence": "你有汤吗？ (Bạn có canh không?)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qw0esh8dm69rjj3nxn",
+      "chinese": "汽车",
+      "pinyin": "qìchē",
+      "meaning": "ô tô; xe hơi",
+      "exampleSentence": "这是我的汽车。 (Đây là xe ô tô của tôi.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qv0eqk8dm6xxe7ft6j",
+      "chinese": "没什么",
+      "pinyin": "méi shénme",
+      "meaning": "không có gì, không sao",
+      "exampleSentence": "没什么事。 (Không có gì đâu.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qt0em08dm6hnr9ol78",
+      "chinese": "没关系",
+      "pinyin": "méi guānxi",
+      "meaning": "không sao; không có gì",
+      "exampleSentence": "没关系，谢谢。 (Không sao đâu, cảm ơn.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qv0er88dm6b5zladsy",
+      "chinese": "没有",
+      "pinyin": "méi yǒu",
+      "meaning": "không; chưa",
+      "exampleSentence": "我没有书。 (Tôi không có sách.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0emu8dm6kyvcmfvv",
+      "chinese": "法国",
+      "pinyin": "Fǎguó",
+      "meaning": "nước Pháp",
+      "exampleSentence": "你是法国人吗？ (Bạn là người Pháp phải không?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ene8dm62nrr1jzf",
+      "chinese": "法文",
+      "pinyin": "Fǎwén",
+      "meaning": "tiếng Pháp",
+      "exampleSentence": "我学法文。 (Tôi học tiếng Pháp.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ekw8dm6dtr4z8as",
+      "chinese": "法语",
+      "pinyin": "Fǎyǔ",
+      "meaning": "tiếng Pháp",
+      "exampleSentence": "我爱法语。 (Tôi yêu tiếng Pháp.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qu0epa8dm6z7kdmmk8",
+      "chinese": "港币",
+      "pinyin": "gǎngbì",
+      "meaning": "đô la Hồng Kông",
+      "exampleSentence": "这是港币。 (Đây là đô la Hồng Kông.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qv0esb8dm6tjdfdix7",
+      "chinese": "点儿",
+      "pinyin": "diǎnr",
+      "meaning": "một chút",
+      "exampleSentence": "我吃点儿饭。 (Tôi ăn một chút cơm.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qw0esp8dm6robbf823",
+      "chinese": "照片",
+      "pinyin": "zhàopiàn",
+      "meaning": "ảnh; hình",
+      "exampleSentence": "这是我的照片。 (Đây là ảnh của tôi.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qv0eqo8dm67ety3wj0",
+      "chinese": "爱德华",
+      "pinyin": "Àidéhuá",
+      "meaning": "Edward",
+      "exampleSentence": "爱德华是老师。 (Edward là giáo viên.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qt0ekj8dm6aem054fq",
+      "chinese": "爸爸",
+      "pinyin": "bàba",
+      "meaning": "bố; ba",
+      "exampleSentence": "我爱爸爸。 (Con yêu bố.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qt0emi8dm6970f8hvl",
+      "chinese": "王",
+      "pinyin": "Wáng",
+      "meaning": "Vương (họ người Trung Quốc)",
+      "exampleSentence": "他是王老师。 (Anh ấy là thầy giáo Vương.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0eo78dm657uf9nl2",
+      "chinese": "玛丽",
+      "pinyin": "Mǎlì",
+      "meaning": "Mary",
+      "exampleSentence": "玛丽是老师。 (Mary là giáo viên.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0er58dm6ltnnukgh",
+      "chinese": "班",
+      "pinyin": "bān",
+      "meaning": "lớp",
+      "exampleSentence": "我上中文班。 (Tôi học lớp tiếng Trung.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0ers8dm6juemxrz4",
+      "chinese": "瓶",
+      "pinyin": "píng",
+      "meaning": "chai; lọ",
+      "exampleSentence": "我有一瓶水。 (Tôi có một chai nước.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0eqm8dm65hfk3l0q",
+      "chinese": "田芳",
+      "pinyin": "Tián Fāng",
+      "meaning": "Điền Phương",
+      "exampleSentence": "田芳是学生。 (Điền Phương là học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0epv8dm6gig9p1ro",
+      "chinese": "电",
+      "pinyin": "diàn",
+      "meaning": "điện",
+      "exampleSentence": "有电吗？ (Có điện không?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0epu8dm6fjh378dg",
+      "chinese": "电话",
+      "pinyin": "diànhuà",
+      "meaning": "điện thoại",
+      "exampleSentence": "这是电话。 (Đây là điện thoại.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qt0ekn8dm6ems33a7w",
+      "chinese": "男",
+      "pinyin": "nán",
+      "meaning": "nam; đàn ông",
+      "exampleSentence": "他是男的。 (Anh ấy là nam.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qv0eqb8dm6merils3x",
+      "chinese": "留学",
+      "pinyin": "liúxué",
+      "meaning": "du học",
+      "exampleSentence": "他留学吗？ (Anh ấy có đi du học không?)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0eqa8dm6ho0698ob",
+      "chinese": "留学生",
+      "pinyin": "liúxuéshēng",
+      "meaning": "du học sinh",
+      "exampleSentence": "他是留学生。 (Anh ấy là du học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qt0eka8dm6jnck53ed",
+      "chinese": "白",
+      "pinyin": "bái",
+      "meaning": "trắng",
+      "exampleSentence": "这是白米饭。 (Đây là cơm trắng.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qu0ep68dm696og99mb",
+      "chinese": "百",
+      "pinyin": "bǎi",
+      "meaning": "trăm",
+      "exampleSentence": "我有一百块钱。 (Tôi có một trăm đồng.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qt0en68dm6833sxzqe",
+      "chinese": "的",
+      "pinyin": "de",
+      "meaning": "của, đích",
+      "exampleSentence": "这是我的。 (Đây là của tôi.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qw0esq8dm62tamkzsk",
+      "chinese": "看",
+      "pinyin": "kàn",
+      "meaning": "nhìn; xem",
+      "exampleSentence": "我看书。 (Tôi đọc sách.)",
+      "notes": "你们公司有多少职员"
+    },
+    {
+      "id": "cmqvh89qv0ept8dm652xovnu1",
+      "chinese": "知道",
+      "pinyin": "zhīdào",
+      "meaning": "biết",
+      "exampleSentence": "你知道吗？ (Bạn có biết không?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qu0ent8dm6dckevihh",
+      "chinese": "碗",
+      "pinyin": "wǎn",
+      "meaning": "cái bát",
+      "exampleSentence": "我有一个碗。 (Tôi có một cái bát.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0eq28dm6m4nzhaf7",
+      "chinese": "秘书",
+      "pinyin": "mìshū",
+      "meaning": "thư ký",
+      "exampleSentence": "她是秘书。 (Cô ấy là thư ký.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0es08dm6atiihrck",
+      "chinese": "笔",
+      "pinyin": "bǐ",
+      "meaning": "bút",
+      "exampleSentence": "我有笔。 (Tôi có bút.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qu0epd8dm6o242h82z",
+      "chinese": "等",
+      "pinyin": "děng",
+      "meaning": "đợi, chờ",
+      "exampleSentence": "请等我。 (Xin hãy đợi tôi.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qv0er98dm6r0bh11i5",
+      "chinese": "箱子",
+      "pinyin": "xiāngzi",
+      "meaning": "va li; hộp",
+      "exampleSentence": "我有一个箱子。 (Tôi có một cái vali.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qu0ens8dm68tabzer7",
+      "chinese": "米",
+      "pinyin": "mǐ",
+      "meaning": "gạo",
+      "exampleSentence": "你有米吗？ (Bạn có gạo không?)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0enr8dm64pcfb23j",
+      "chinese": "米饭",
+      "pinyin": "mǐfàn",
+      "meaning": "cơm",
+      "exampleSentence": "要米饭吗？ (Muốn cơm không?)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0ere8dm6wqrbotfo",
+      "chinese": "红",
+      "pinyin": "hóng",
+      "meaning": "đỏ",
+      "exampleSentence": "我有一个红苹果。 (Tôi có một quả táo màu đỏ.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0es18dm6wfj0q2un",
+      "chinese": "经理",
+      "pinyin": "jīnglǐ",
+      "meaning": "quản lý, giám đốc",
+      "exampleSentence": "他是经理。 (Anh ấy là giám đốc.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0eov8dm6iobsfbf3",
+      "chinese": "给",
+      "pinyin": "gěi",
+      "meaning": "cho, đưa",
+      "exampleSentence": "妈妈给我钱。 (Mẹ cho tôi tiền.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0er18dm69rgx14dt",
+      "chinese": "给",
+      "pinyin": "gěi",
+      "meaning": "cho; đến",
+      "exampleSentence": "我给你书。 (Tôi đưa sách cho bạn.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0eqn8dm61rzdvli9",
+      "chinese": "罗兰",
+      "pinyin": "Luólán",
+      "meaning": "Roland",
+      "exampleSentence": "罗兰是留学生。 (La Lan là du học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qu0ep98dm6ytz9t3al",
+      "chinese": "美元",
+      "pinyin": "měiyuán",
+      "meaning": "đô la Mỹ",
+      "exampleSentence": "这是美元。 (Đây là đô la Mỹ.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qt0emw8dm6r487s09g",
+      "chinese": "美国",
+      "pinyin": "Měiguó",
+      "meaning": "nước Mỹ",
+      "exampleSentence": "我是美国人。 (Tôi là người Mỹ.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0em48dm681yh8i9b",
+      "chinese": "老师",
+      "pinyin": "lǎoshī",
+      "meaning": "giáo viên, thầy giáo",
+      "exampleSentence": "她是老师。 (Cô ấy là giáo viên.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0epj8dm6g839sny9",
+      "chinese": "职员",
+      "pinyin": "zhíyuán",
+      "meaning": "nhân viên",
+      "exampleSentence": "他是职员。 (Anh ấy là nhân viên.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qw0esg8dm6fvvrdr9t",
+      "chinese": "自行车",
+      "pinyin": "zìxíngchē",
+      "meaning": "xe đạp",
+      "exampleSentence": "我有一辆自行车。 (Tôi có một chiếc xe đạp.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qt0emy8dm6nwj33jki",
+      "chinese": "英国",
+      "pinyin": "Yīngguó",
+      "meaning": "nước Anh",
+      "exampleSentence": "他是英国人。 (Anh ấy là người Anh.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qu0eni8dm6putvuptv",
+      "chinese": "英文",
+      "pinyin": "Yīngwén",
+      "meaning": "tiếng Anh",
+      "exampleSentence": "我学英文。 (Tôi học tiếng Anh.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0eks8dm6abt2uzqz",
+      "chinese": "英语",
+      "pinyin": "Yīngyǔ",
+      "meaning": "tiếng Anh",
+      "exampleSentence": "我学英语。 (Tôi học tiếng Anh.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qu0eoa8dm6dnrl2a66",
+      "chinese": "苹果",
+      "pinyin": "píngguǒ",
+      "meaning": "táo",
+      "exampleSentence": "我吃苹果。 (Tôi ăn táo.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0ema8dm6dkcgneyy",
+      "chinese": "茶",
+      "pinyin": "chá",
+      "meaning": "trà",
+      "exampleSentence": "我爱喝茶。 (Tôi thích uống trà.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qv0erk8dm67vnxewnd",
+      "chinese": "茶叶",
+      "pinyin": "cháyè",
+      "meaning": "lá trà",
+      "exampleSentence": "这是茶叶。 (Đây là trà.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0erh8dm6s42yirqr",
+      "chinese": "药",
+      "pinyin": "yào",
+      "meaning": "thuốc",
+      "exampleSentence": "你有药吗？ (Bạn có thuốc không?)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qu0ep38dm6sqasm0aa",
+      "chinese": "营业员",
+      "pinyin": "yíngyèyuán",
+      "meaning": "nhân viên bán hàng",
+      "exampleSentence": "她是营业员。 (Cô ấy là nhân viên bán hàng.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qw0esl8dm6ny41aq7i",
+      "chinese": "蓝",
+      "pinyin": "lán",
+      "meaning": "xanh dương",
+      "exampleSentence": "这是蓝色。 (Đây là màu xanh dương.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0eo48dm6780907wh",
+      "chinese": "蛋",
+      "pinyin": "dàn",
+      "meaning": "trứng",
+      "exampleSentence": "妈妈有蛋。 (Mẹ có trứng.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0ero8dm6oqdq5qbm",
+      "chinese": "衣服",
+      "pinyin": "yīfu",
+      "meaning": "quần áo",
+      "exampleSentence": "我爱衣服。 (Tôi yêu quần áo.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qu0enh8dm6t42iawn3",
+      "chinese": "西班牙文",
+      "pinyin": "Xībānyáwén",
+      "meaning": "tiếng Tây Ban Nha",
+      "exampleSentence": "她学西班牙文。 (Cô ấy học tiếng Tây Ban Nha.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ekz8dm6dvvgm8dm",
+      "chinese": "西班牙语",
+      "pinyin": "Xībānyáyǔ",
+      "meaning": "tiếng Tây Ban Nha",
+      "exampleSentence": "她学西班牙语。 (Cô ấy học tiếng Tây Ban Nha.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0erj8dm6cqye4yds",
+      "chinese": "西药",
+      "pinyin": "xīyào",
+      "meaning": "thuốc Tây",
+      "exampleSentence": "我有西药。 (Tôi có thuốc tây.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qu0enp8dm660rqb178",
+      "chinese": "要",
+      "pinyin": "yào",
+      "meaning": "muốn, cần",
+      "exampleSentence": "你要吗？ (Bạn muốn không?)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0ep08dm6qe7mcdpk",
+      "chinese": "要",
+      "pinyin": "yào",
+      "meaning": "muốn, cần",
+      "exampleSentence": "我要咖啡。 (Tôi muốn cà phê.)",
+      "notes": "我换人民币"
+    },
+    {
+      "id": "cmqvh89qt0el28dm605aei9hj",
+      "chinese": "见",
+      "pinyin": "jiàn",
+      "meaning": "gặp, thấy",
+      "exampleSentence": "明天见！ (Hẹn gặp lại ngày mai!)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0eqs8dm6dtanerd4",
+      "chinese": "觉得",
+      "pinyin": "juéde",
+      "meaning": "cảm thấy; cho rằng",
+      "exampleSentence": "我觉得很好。 (Tôi cảm thấy rất tốt.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qu0eol8dm6j5gqq36i",
+      "chinese": "角",
+      "pinyin": "jiǎo",
+      "meaning": "giác",
+      "exampleSentence": "一块五角。 (Một tệ năm hào.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0erw8dm6up3kszzs",
+      "chinese": "词典",
+      "pinyin": "cídiǎn",
+      "meaning": "từ điển",
+      "exampleSentence": "我有一本词典。 (Tôi có một quyển từ điển.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0epw8dm6ugfixi1r",
+      "chinese": "话",
+      "pinyin": "huà",
+      "meaning": "lời nói, câu chuyện",
+      "exampleSentence": "他说话。 (Anh ấy nói chuyện.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qv0eqt8dm6miu8loxb",
+      "chinese": "语法",
+      "pinyin": "yǔfǎ",
+      "meaning": "ngữ pháp",
+      "exampleSentence": "汉语语法难吗？ (Ngữ pháp tiếng Hán có khó không?)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0eqp8dm6610bn51p",
+      "chinese": "语言",
+      "pinyin": "yǔyán",
+      "meaning": "ngôn ngữ",
+      "exampleSentence": "我学语言。 (Tôi học ngôn ngữ.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qv0eqv8dm6auqzbaso",
+      "chinese": "说",
+      "pinyin": "shuō",
+      "meaning": "nói",
+      "exampleSentence": "我说汉语。 (Tôi nói tiếng Hán.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qt0em68dm6slgf43i5",
+      "chinese": "请",
+      "pinyin": "qǐng",
+      "meaning": "xin, mời, làm ơn",
+      "exampleSentence": "请进。 (Mời vào.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qt0emj8dm6a88dhlkz",
+      "chinese": "请问",
+      "pinyin": "qǐngwèn",
+      "meaning": "xin hỏi",
+      "exampleSentence": "请问，你姓李吗？ (Xin hỏi, bạn họ Lý phải không?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qv0eqy8dm6daijl521",
+      "chinese": "读",
+      "pinyin": "dú",
+      "meaning": "đọc",
+      "exampleSentence": "我读中文书。 (Tôi đọc sách tiếng Trung.)",
+      "notes": "你在哪儿学习"
+    },
+    {
+      "id": "cmqvh89qt0en58dm6xduolt0h",
+      "chinese": "谁",
+      "pinyin": "shéi/shuí",
+      "meaning": "ai",
+      "exampleSentence": "这是谁的书？ (Đây là sách của ai?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0emb8dm6pjwqkddk",
+      "chinese": "谢谢",
+      "pinyin": "xièxie",
+      "meaning": "cám ơn, cảm tạ",
+      "exampleSentence": "谢谢老师。 (Cảm ơn thầy/cô giáo.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0eod8dm6h5o0erbg",
+      "chinese": "贵",
+      "pinyin": "guì",
+      "meaning": "đắt",
+      "exampleSentence": "这个很贵。 (Cái này rất đắt.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qt0eml8dm6qfr6d9eg",
+      "chinese": "贵姓",
+      "pinyin": "guìxìng",
+      "meaning": "quý danh",
+      "exampleSentence": "请问，您贵姓？ (Xin hỏi, quý danh của ông/bà là gì?)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0emf8dm6pn2uwryd",
+      "chinese": "身体",
+      "pinyin": "shēntǐ",
+      "meaning": "sức khỏe, cơ thể",
+      "exampleSentence": "身体好吗？ (Sức khỏe tốt không?)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qw0esf8dm61zweii3z",
+      "chinese": "车",
+      "pinyin": "chē",
+      "meaning": "xe",
+      "exampleSentence": "我有一辆车。 (Tôi có một chiếc xe.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qv0erf8dm6ery0uhyz",
+      "chinese": "轻",
+      "pinyin": "qīng",
+      "meaning": "nhẹ",
+      "exampleSentence": "这个箱子很轻。 (Cái vali này rất nhẹ.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qw0esm8dm6gjs4psdl",
+      "chinese": "辆",
+      "pinyin": "liàng",
+      "meaning": "chiếc (xe)",
+      "exampleSentence": "他有两辆车。 (Anh ấy có hai chiếc xe.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0eoo8dm6rtqtis41",
+      "chinese": "还",
+      "pinyin": "hái",
+      "meaning": "còn, vẫn, cũng",
+      "exampleSentence": "我还要水。 (Tôi muốn thêm nước.)",
+      "notes": "苹果一斤多少钱"
+    },
+    {
+      "id": "cmqvh89qv0esc8dm6ggafxjnf",
+      "chinese": "还是",
+      "pinyin": "háishi",
+      "meaning": "hay là, vẫn là",
+      "exampleSentence": "你喝茶还是咖啡？ (Bạn uống trà hay cà phê?)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qt0em28dm6hlem0me3",
+      "chinese": "这",
+      "pinyin": "zhè",
+      "meaning": "này; cái này",
+      "exampleSentence": "这是什么？ (Đây là cái gì?)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qu0eny8dm6veqjr5ni",
+      "chinese": "这些",
+      "pinyin": "zhèxiē",
+      "meaning": "những này",
+      "exampleSentence": "这些是书。 (Đây là những cuốn sách.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0erb8dm60x5yxnfk",
+      "chinese": "这儿",
+      "pinyin": "zhèr",
+      "meaning": "ở đây",
+      "exampleSentence": "他在这儿吗？ (Anh ấy có ở đây không?)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0em78dm6bl55ne0w",
+      "chinese": "进",
+      "pinyin": "jìn",
+      "meaning": "vào, tiến vào",
+      "exampleSentence": "请进。 (Mời vào.)",
+      "notes": "这是王老师"
+    },
+    {
+      "id": "cmqvh89qt0en78dm6gvad8lhm",
+      "chinese": "那",
+      "pinyin": "nà",
+      "meaning": "đó, kia",
+      "exampleSentence": "那是我的书。 (Kia là sách của tôi.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qu0eo68dm6tfl2hnk1",
+      "chinese": "那些",
+      "pinyin": "nàxiē",
+      "meaning": "những kia",
+      "exampleSentence": "那些是你的。 (Những cái đó là của bạn.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qt0elu8dm6k4em2o7w",
+      "chinese": "那儿",
+      "pinyin": "nàr",
+      "meaning": "ở đó; đó",
+      "exampleSentence": "妈妈在那儿。 (Mẹ ở đằng kia.)",
+      "notes": "你去哪儿"
+    },
+    {
+      "id": "cmqvh89qt0el48dm6vjwohusm",
+      "chinese": "邮局",
+      "pinyin": "yóujú",
+      "meaning": "bưu điện",
+      "exampleSentence": "邮局在哪儿？ (Bưu điện ở đâu?)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0eqg8dm6lrlu1lrb",
+      "chinese": "都",
+      "pinyin": "dōu",
+      "meaning": "đều, tất cả",
+      "exampleSentence": "我们都是学生。 (Chúng tôi đều là học sinh.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qu0enx8dm6zyajkvy2",
+      "chinese": "酒",
+      "pinyin": "jiǔ",
+      "meaning": "rượu",
+      "exampleSentence": "我不喝酒。 (Tôi không uống rượu.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0erl8dm6dpu4uv1z",
+      "chinese": "里",
+      "pinyin": "lǐ",
+      "meaning": "trong; bên trong",
+      "exampleSentence": "笔在包里。 (Bút ở trong túi.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0erc8dm67pz09amr",
+      "chinese": "重",
+      "pinyin": "zhòng",
+      "meaning": "nặng",
+      "exampleSentence": "这个箱子很重。 (Cái vali này rất nặng.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0el98dm6sjkixrvd",
+      "chinese": "钱",
+      "pinyin": "qián",
+      "meaning": "tiền",
+      "exampleSentence": "我去取钱。 (Tôi đi rút tiền.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0el78dm6bptox70t",
+      "chinese": "银行",
+      "pinyin": "yínháng",
+      "meaning": "ngân hàng",
+      "exampleSentence": "银行在哪儿？ (Ngân hàng ở đâu?)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qv0epq8dm6r41ln32u",
+      "chinese": "门",
+      "pinyin": "mén",
+      "meaning": "cửa; cổng",
+      "exampleSentence": "门在哪儿？ (Cửa ở đâu?)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qt0emk8dm6uzresw1k",
+      "chinese": "问",
+      "pinyin": "wèn",
+      "meaning": "hỏi",
+      "exampleSentence": "我问老师。 (Tôi hỏi giáo viên.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0enb8dm6dk7f7eh0",
+      "chinese": "阿拉伯文",
+      "pinyin": "Ālābówén",
+      "meaning": "tiếng Ả Rập",
+      "exampleSentence": "他学习阿拉伯文。 (Anh ấy học tiếng Ả Rập.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ekt8dm6y1betumw",
+      "chinese": "阿拉伯语",
+      "pinyin": "Ālābóyǔ",
+      "meaning": "tiếng Ả Rập",
+      "exampleSentence": "我学阿拉伯语。 (Tôi học tiếng Ả Rập.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0ekh8dm66rz2q59x",
+      "chinese": "难",
+      "pinyin": "nán",
+      "meaning": "khó",
+      "exampleSentence": "汉语很难。 (Tiếng Trung rất khó.)",
+      "notes": "汉语不太难"
+    },
+    {
+      "id": "cmqvh89qv0err8dm6xodvhpa7",
+      "chinese": "雨",
+      "pinyin": "yǔ",
+      "meaning": "mưa",
+      "exampleSentence": "今天有雨。 (Hôm nay có mưa.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0erq8dm63uhrtq17",
+      "chinese": "雨伞",
+      "pinyin": "yǔsǎn",
+      "meaning": "ô; dù",
+      "exampleSentence": "我有雨伞。 (Tôi có dù.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qv0epy8dm6hi99177x",
+      "chinese": "零",
+      "pinyin": "líng",
+      "meaning": "không, số không",
+      "exampleSentence": "他的号码有零。 (Số của anh ấy có số không.)",
+      "notes": "他住哪儿"
+    },
+    {
+      "id": "cmqvh89qu0eo28dm6ujuei6dd",
+      "chinese": "面条儿",
+      "pinyin": "miàntiáor",
+      "meaning": "mì sợi",
+      "exampleSentence": "我吃面条儿。 (Tôi ăn mì.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qt0emv8dm61wlor0df",
+      "chinese": "韩国",
+      "pinyin": "Hánguó",
+      "meaning": "Hàn Quốc",
+      "exampleSentence": "他是韩国人。 (Anh ấy là người Hàn Quốc.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qt0ekx8dm6uykdne6f",
+      "chinese": "韩国语",
+      "pinyin": "Hánguóyǔ",
+      "meaning": "tiếng Hàn",
+      "exampleSentence": "他学韩国语。 (Anh ấy học tiếng Hàn.)",
+      "notes": "明天见"
+    },
+    {
+      "id": "cmqvh89qt0enf8dm66c7cg029",
+      "chinese": "韩文",
+      "pinyin": "Hánwén",
+      "meaning": "tiếng Hàn",
+      "exampleSentence": "这是韩文书。 (Đây là sách tiếng Hàn.)",
+      "notes": "我学习汉语"
+    },
+    {
+      "id": "cmqvh89qw0esk8dm6m0rhx1i6",
+      "chinese": "颜色",
+      "pinyin": "yánsè",
+      "meaning": "màu sắc",
+      "exampleSentence": "你喜欢什么颜色？ (Bạn thích màu gì?)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0enn8dm6guegmncf",
+      "chinese": "食堂",
+      "pinyin": "shítáng",
+      "meaning": "nhà ăn",
+      "exampleSentence": "我在食堂。 (Tôi ở căng tin.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0enm8dm6vtcp2k1k",
+      "chinese": "饭",
+      "pinyin": "fàn",
+      "meaning": "cơm, bữa ăn",
+      "exampleSentence": "这是饭。 (Đây là cơm.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0eo08dm65fao6uc1",
+      "chinese": "饺子",
+      "pinyin": "jiǎozi",
+      "meaning": "há cảo, bánh chẻo",
+      "exampleSentence": "我吃饺子。 (Tôi ăn há cảo.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0eno8dm6bj9gkogf",
+      "chinese": "馒头",
+      "pinyin": "mántou",
+      "meaning": "bánh bao chay",
+      "exampleSentence": "我吃馒头。 (Tôi ăn màn thầu.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0ert8dm6blinxvne",
+      "chinese": "香水",
+      "pinyin": "xiāngshuǐ",
+      "meaning": "nước hoa",
+      "exampleSentence": "这是香水。 (Đây là nước hoa.)",
+      "notes": "这是不是中药"
+    },
+    {
+      "id": "cmqvh89qt0ekc8dm6omm2lilj",
+      "chinese": "马",
+      "pinyin": "mǎ",
+      "meaning": "ngựa",
+      "exampleSentence": "这是马。 (Đây là con ngựa.)",
+      "notes": "你好"
+    },
+    {
+      "id": "cmqvh89qv0eql8dm6o7kwvq61",
+      "chinese": "马",
+      "pinyin": "Mǎ",
+      "meaning": "họ Mã",
+      "exampleSentence": "马老师好。 (Chào thầy/cô Mã.)",
+      "notes": "我们都是留学生"
+    },
+    {
+      "id": "cmqvh89qv0es48dm6v5y1w88q",
+      "chinese": "马马虎虎",
+      "pinyin": "mǎmǎhūhū",
+      "meaning": "tàm tạm, qua loa",
+      "exampleSentence": "我马马虎虎。 (Tôi tàm tạm.)",
+      "notes": "你的车是新的还是旧的"
+    },
+    {
+      "id": "cmqvh89qu0eo38dm6r0u0c1ye",
+      "chinese": "鸡",
+      "pinyin": "jī",
+      "meaning": "gà, con gà",
+      "exampleSentence": "爸爸有鸡。 (Bố có gà.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qu0enu8dm6sf4a2k04",
+      "chinese": "鸡蛋",
+      "pinyin": "jīdàn",
+      "meaning": "trứng gà",
+      "exampleSentence": "我吃鸡蛋。 (Tôi ăn trứng gà.)",
+      "notes": "你吃什么"
+    },
+    {
+      "id": "cmqvh89qv0erd8dm6y5bteml6",
+      "chinese": "黑",
+      "pinyin": "hēi",
+      "meaning": "đen",
+      "exampleSentence": "我有一支黑笔。 (Tôi có một cây bút màu đen.)",
+      "notes": "这是不是中药"
+    }
+  ]
+}

@@ -1,0 +1,3088 @@
+{
+  "name": "Giáo trình Hán ngữ - Quyển 3",
+  "group": "GIÁO_TRÌNH_HÁN_NGỮ",
+  "hskLevel": null,
+  "cardCount": 385,
+  "cards": [
+    {
+      "id": "cmqvh89t30fbj8dm6go66bmc8",
+      "chinese": "一 就",
+      "pinyin": "yī…jiù…",
+      "meaning": "vừa...thì...",
+      "exampleSentence": "他一到公司就工作。 (Anh ấy làm việc ngay khi vừa đến công ty.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f7m8dm6qs9urb86",
+      "chinese": "一切",
+      "pinyin": "yíqiè",
+      "meaning": "tất cả, mọi thứ",
+      "exampleSentence": "我希望一切顺利。 (Tôi hy vọng mọi việc suôn sẻ.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t20f6y8dm6xto3b7vb",
+      "chinese": "一样",
+      "pinyin": "yíyàng",
+      "meaning": "giống nhau",
+      "exampleSentence": "我和他一样高。 (Tôi cao bằng anh ấy.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t20f9f8dm68um330tc",
+      "chinese": "上来",
+      "pinyin": "shànglai",
+      "meaning": "lên",
+      "exampleSentence": "你快点儿上来吧！ (Bạn mau lên đây đi!)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fdt8dm60mlhwa8y",
+      "chinese": "上班",
+      "pinyin": "shàng bān",
+      "meaning": "đi làm",
+      "exampleSentence": "我每天早上八点上班。 (Tôi đi làm lúc tám giờ sáng mỗi ngày.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fer8dm60wkxxgmy",
+      "chinese": "下",
+      "pinyin": "xià",
+      "meaning": "dưới, sau",
+      "exampleSentence": "下个星期我们去北京。 (Tuần tới chúng ta sẽ đi Bắc Kinh.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fee8dm6u9jh8hq7",
+      "chinese": "下来",
+      "pinyin": "xiàlai",
+      "meaning": "xuống",
+      "exampleSentence": "请把那本书拿下来。 (Xin hãy lấy cuốn sách đó xuống.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fdu8dm6znyl3m9b",
+      "chinese": "下班",
+      "pinyin": "xià bān",
+      "meaning": "tan làm",
+      "exampleSentence": "我下班后喜欢去健身房。 (Sau khi tan làm, tôi thích đi đến phòng gym.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f788dm6mrykdjrp",
+      "chinese": "下雨",
+      "pinyin": "xià yǔ",
+      "meaning": "mưa",
+      "exampleSentence": "今天下雨，我们不能去公园。 (Hôm nay trời mưa, chúng ta không thể đi công viên.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t20f768dm6yjkclztm",
+      "chinese": "下雪",
+      "pinyin": "xià xuě",
+      "meaning": "tuyết rơi",
+      "exampleSentence": "外面下雪了，地上都是白的。 (Ngoài trời tuyết rơi rồi, mặt đất toàn màu trắng.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t40fgf8dm6rrrqwwdt",
+      "chinese": "不停",
+      "pinyin": "bùtíng",
+      "meaning": "không ngừng",
+      "exampleSentence": "他不停地工作。 (Anh ấy làm việc không ngừng nghỉ.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f6o8dm6b0zmf5nw",
+      "chinese": "世界",
+      "pinyin": "shìjiè",
+      "meaning": "thế giới",
+      "exampleSentence": "他想去看看世界。 (Anh ấy muốn đi xem thế giới.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fd28dm6nunc7uj2",
+      "chinese": "世界杯",
+      "pinyin": "Shìjièbēi",
+      "meaning": "World Cup",
+      "exampleSentence": "我喜欢看世界杯。 (Tôi thích xem World Cup.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fce8dm6jpd1rszq",
+      "chinese": "丢",
+      "pinyin": "diū",
+      "meaning": "mất, bỏ",
+      "exampleSentence": "我的钱包被我丢了。 (Tôi đã làm mất ví của mình.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fcd8dm6uf3pkw8x",
+      "chinese": "丢三落四",
+      "pinyin": "diū sān là sì",
+      "meaning": "hay quên, lơ đãng",
+      "exampleSentence": "他丢三落四的程度越来越严重了。 (Mức độ đãng trí của anh ấy ngày càng nghiêm trọng.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ffk8dm69hm5lvzz",
+      "chinese": "个子",
+      "pinyin": "gèzi",
+      "meaning": "tầm vóc",
+      "exampleSentence": "她的个子不高。 (Cô ấy không cao.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20fa08dm6l2byn66p",
+      "chinese": "中医",
+      "pinyin": "zhōngyī",
+      "meaning": "Trung y",
+      "exampleSentence": "我想去看中医。 (Tôi muốn đi khám Đông y.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30ffh8dm6fmorlmkd",
+      "chinese": "中心",
+      "pinyin": "zhōngxīn",
+      "meaning": "trung tâm",
+      "exampleSentence": "市中心有很多商店。 (Có rất nhiều cửa hàng ở trung tâm thành phố.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20fa28dm6axdmkyqr",
+      "chinese": "中成药",
+      "pinyin": "zhōngchéngyào",
+      "meaning": "thuốc Trung y thành phẩm",
+      "exampleSentence": "中成药吃起来很方便。 (Thuốc Bắc dạng viên uống rất tiện lợi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fai8dm6f0dex1cx",
+      "chinese": "中餐",
+      "pinyin": "zhōngcān",
+      "meaning": "món ăn Trung Quốc",
+      "exampleSentence": "我们今晚吃中餐吧。 (Tối nay chúng ta ăn món Trung Quốc nhé.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fc28dm64f3lm9bu",
+      "chinese": "丹尼斯",
+      "pinyin": "Dānnísi",
+      "meaning": "Dennis (tên riêng)",
+      "exampleSentence": "丹尼斯正在学汉语。 (Dennis đang học tiếng Hán.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fck8dm6mava59xw",
+      "chinese": "为了",
+      "pinyin": "wèile",
+      "meaning": "để, vì",
+      "exampleSentence": "为了健康，他每天都跑步。 (Vì sức khỏe, anh ấy chạy bộ mỗi ngày.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ffu8dm6jg2zlgeq",
+      "chinese": "主持",
+      "pinyin": "zhǔchí",
+      "meaning": "chủ trì",
+      "exampleSentence": "这次会议由他主持。 (Cuộc họp này do anh ấy chủ trì.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fft8dm63e18hg7q",
+      "chinese": "主持人",
+      "pinyin": "zhǔchírén",
+      "meaning": "người dẫn chương trình",
+      "exampleSentence": "他是一位很有趣的主持人。 (Anh ấy là một người dẫn chương trình rất thú vị.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fe08dm6nzpk6t99",
+      "chinese": "主要",
+      "pinyin": "zhǔyào",
+      "meaning": "chủ yếu",
+      "exampleSentence": "学习是学生的主要任务。 (Học tập là nhiệm vụ chính của học sinh.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fe28dm6dkhi3opu",
+      "chinese": "之一",
+      "pinyin": "zhī yī",
+      "meaning": "một trong những",
+      "exampleSentence": "他是我最好的朋友之一。 (Anh ấy là một trong những người bạn tốt nhất của tôi.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f6l8dm6p91rge60",
+      "chinese": "也许",
+      "pinyin": "yěxǔ",
+      "meaning": "có lẽ",
+      "exampleSentence": "也许明天会下雨。 (Có lẽ ngày mai trời sẽ mưa.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fed8dm6m1ckeksl",
+      "chinese": "书架",
+      "pinyin": "shūjià",
+      "meaning": "giá sách",
+      "exampleSentence": "书架上有很多书。 (Trên giá sách có rất nhiều sách.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fdk8dm6kj3361v4",
+      "chinese": "事故",
+      "pinyin": "shìgù",
+      "meaning": "tai nạn",
+      "exampleSentence": "他开车时不小心出了事故。 (Anh ấy đã vô tình gặp tai nạn khi đang lái xe.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fek8dm6aiklb83l",
+      "chinese": "于是",
+      "pinyin": "yúshì",
+      "meaning": "vì thế, do đó",
+      "exampleSentence": "他很累，于是就睡觉了。 (Anh ấy rất mệt, vì vậy đã đi ngủ.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fbu8dm6ck9h0xh3",
+      "chinese": "互相",
+      "pinyin": "hùxiāng",
+      "meaning": "lẫn nhau",
+      "exampleSentence": "我们应该互相理解。 (Chúng ta nên hiểu nhau.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fc98dm6jh4xvy03",
+      "chinese": "交",
+      "pinyin": "jiāo",
+      "meaning": "nộp",
+      "exampleSentence": "请把作业交给我。 (Xin hãy nộp bài tập cho tôi.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f7f8dm6it1k9kht",
+      "chinese": "产生",
+      "pinyin": "chǎnshēng",
+      "meaning": "sinh ra, phát sinh",
+      "exampleSentence": "这个问题产生了很大的影响。 (Vấn đề này đã tạo ra một ảnh hưởng rất lớn.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fd18dm6z9rd2ggp",
+      "chinese": "亲眼",
+      "pinyin": "qīnyǎn",
+      "meaning": "tận mắt, đích thân",
+      "exampleSentence": "我亲眼看到了。 (Tôi đã tận mắt nhìn thấy.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fan8dm64pxjdk8l",
+      "chinese": "亲耳",
+      "pinyin": "qīn'ěr",
+      "meaning": "tận tai",
+      "exampleSentence": "我亲耳听到了这个消息。 (Tôi đã tận tai nghe được tin này.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f5w8dm6rwwqev4z",
+      "chinese": "人口",
+      "pinyin": "rénkǒu",
+      "meaning": "dân số",
+      "exampleSentence": "这个城市的人口越来越多。 (Dân số của thành phố này ngày càng đông.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f7y8dm6f2bogg3o",
+      "chinese": "人家",
+      "pinyin": "rénjiā",
+      "meaning": "người khác, gia đình",
+      "exampleSentence": "你不能随便拿人家的东西。 (Bạn không thể tùy tiện lấy đồ của người khác.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fam8dm6xqwyt3ag",
+      "chinese": "什么的",
+      "pinyin": "shénmede",
+      "meaning": "và vân vân",
+      "exampleSentence": "他喜欢吃苹果、香蕉什么的。 (Anh ấy thích ăn táo, chuối và những thứ tương tự.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fff8dm6mjy0qrhd",
+      "chinese": "会议厅",
+      "pinyin": "huìyìtīng",
+      "meaning": "phòng hội nghị",
+      "exampleSentence": "会议厅里坐满了人。 (Phòng họp đã đầy người.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f9z8dm6018ailsn",
+      "chinese": "住院",
+      "pinyin": "zhù yuàn",
+      "meaning": "nằm viện",
+      "exampleSentence": "他住院三天了。 (Anh ấy đã nằm viện ba ngày rồi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fd78dm69v107vkr",
+      "chinese": "佩服",
+      "pinyin": "pèifú",
+      "meaning": "khâm phục",
+      "exampleSentence": "他很努力，我非常佩服。 (Anh ấy rất nỗ lực, tôi rất khâm phục.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fdv8dm6ivqzl8ia",
+      "chinese": "保证",
+      "pinyin": "bǎozhèng",
+      "meaning": "đảm bảo",
+      "exampleSentence": "我保证下次不会迟到了。 (Tôi đảm bảo lần sau sẽ không đến muộn nữa.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30ff18dm6g0sk6e65",
+      "chinese": "修",
+      "pinyin": "xiū",
+      "meaning": "sửa, tu sửa",
+      "exampleSentence": "我的手机被修好了。 (Điện thoại của tôi đã được sửa xong.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fdg8dm65urhhnkj",
+      "chinese": "倍",
+      "pinyin": "bèi",
+      "meaning": "lần",
+      "exampleSentence": "他的工资是我的两倍。 (Lương của anh ấy gấp đôi lương của tôi.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t40fge8dm660g1kple",
+      "chinese": "倒",
+      "pinyin": "dào",
+      "meaning": "rót",
+      "exampleSentence": "请帮我倒一杯水。 (Làm ơn rót cho tôi một ly nước.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fdo8dm6jvzrsz86",
+      "chinese": "倒霉",
+      "pinyin": "dǎoméi",
+      "meaning": "xui xẻo",
+      "exampleSentence": "今天我真倒霉，手机掉了。 (Hôm nay tôi thật xui xẻo, điện thoại bị rơi mất rồi.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fbc8dm6phxoxskr",
+      "chinese": "假期",
+      "pinyin": "jiàqī",
+      "meaning": "kỳ nghỉ",
+      "exampleSentence": "你假期有什么计划吗？ (Bạn có kế hoạch gì cho kỳ nghỉ không?)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f8d8dm6z8k9yxsw",
+      "chinese": "停",
+      "pinyin": "tíng",
+      "meaning": "dừng, đỗ",
+      "exampleSentence": "请把车停在这里。 (Xin hãy đỗ xe ở đây.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fcq8dm6hohfvhv8",
+      "chinese": "像",
+      "pinyin": "xiàng",
+      "meaning": "giống, như",
+      "exampleSentence": "她长得很像妈妈。 (Cô ấy trông rất giống mẹ.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f6k8dm695w00lpf",
+      "chinese": "光",
+      "pinyin": "guāng",
+      "meaning": "chỉ, chỉ toàn",
+      "exampleSentence": "我把饭都吃光了。 (Tôi đã ăn hết cơm rồi.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fdh8dm6vfbffw1h",
+      "chinese": "公分",
+      "pinyin": "gōngfēn",
+      "meaning": "xăng-ti-mét",
+      "exampleSentence": "这张纸有二十公分长。 (Tờ giấy này dài hai mươi centimet.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fec8dm6glnros88",
+      "chinese": "兴奋",
+      "pinyin": "xīngfèn",
+      "meaning": "hào hứng",
+      "exampleSentence": "他听到这个消息后很兴奋。 (Anh ấy rất phấn khích sau khi nghe tin này.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f658dm668omd83o",
+      "chinese": "冬天",
+      "pinyin": "dōngtiān",
+      "meaning": "mùa đông",
+      "exampleSentence": "冬天来了，天气很冷。 (Mùa đông đến rồi, thời tiết rất lạnh.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f738dm6qnuuxvi5",
+      "chinese": "冷",
+      "pinyin": "lěng",
+      "meaning": "lạnh",
+      "exampleSentence": "天气越来越冷了。 (Thời tiết ngày càng lạnh hơn.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fd38dm6gt2cbenn",
+      "chinese": "准",
+      "pinyin": "zhǔn",
+      "meaning": "cho phép, chuẩn",
+      "exampleSentence": "妈妈不准我晚上出门。 (Mẹ không cho phép tôi ra ngoài vào buổi tối.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f7w8dm62fiurzzx",
+      "chinese": "凉快",
+      "pinyin": "liángkuai",
+      "meaning": "mát mẻ",
+      "exampleSentence": "夏天这里很凉快，适合避暑。 (Mùa hè ở đây rất mát mẻ, thích hợp để tránh nóng.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f7d8dm67gz6b8aj",
+      "chinese": "出去",
+      "pinyin": "chūqu",
+      "meaning": "ra ngoài",
+      "exampleSentence": "我们今天晚上出去吃饭吧。 (Tối nay chúng ta đi ăn ngoài nhé.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t20f9l8dm68qyxt8qd",
+      "chinese": "出土",
+      "pinyin": "chū tǔ",
+      "meaning": "khai quật",
+      "exampleSentence": "很多文物在这里出土。 (Nhiều di vật đã được khai quật ở đây.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f7a8dm67ralp509",
+      "chinese": "分",
+      "pinyin": "fēn",
+      "meaning": "phút; điểm",
+      "exampleSentence": "他考试得了九十分。 (Anh ấy được chín mươi điểm trong kỳ thi.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fbb8dm6al2woe9i",
+      "chinese": "利用",
+      "pinyin": "lìyòng",
+      "meaning": "tận dụng",
+      "exampleSentence": "我们应该好好利用时间。 (Chúng ta nên tận dụng tốt thời gian.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fdn8dm6ozzx23oo",
+      "chinese": "别提了",
+      "pinyin": "bié tí le",
+      "meaning": "đừng nhắc đến",
+      "exampleSentence": "昨天的事，别提了，太倒霉了。 (Chuyện hôm qua, đừng nhắc nữa, xui xẻo quá.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f748dm6lcusfl2u",
+      "chinese": "刮风",
+      "pinyin": "guā fēng",
+      "meaning": "có gió",
+      "exampleSentence": "外面刮风了，有点冷。 (Ngoài trời có gió rồi, hơi lạnh.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fb68dm65v38ivo4",
+      "chinese": "前天",
+      "pinyin": "qiántiān",
+      "meaning": "hôm kia",
+      "exampleSentence": "我前天在公园遇到了他。 (Hôm kia tôi đã gặp anh ấy ở công viên.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30ffo8dm693k9zuxn",
+      "chinese": "副",
+      "pinyin": "fù",
+      "meaning": "cái (đôi)",
+      "exampleSentence": "我买了一副眼镜。 (Tôi đã mua một cặp kính.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f9a8dm6c0jygqc5",
+      "chinese": "办事",
+      "pinyin": "bàn shì",
+      "meaning": "giải quyết việc",
+      "exampleSentence": "他今天去上海办事了。 (Hôm nay anh ấy đã đi Thượng Hải để giải quyết công việc.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f7t8dm6224p5zdo",
+      "chinese": "区",
+      "pinyin": "qū",
+      "meaning": "khu vực",
+      "exampleSentence": "我们住在市中心的一个小区。 (Chúng tôi sống trong một khu dân cư nhỏ ở trung tâm thành phố.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fc58dm6b10npjsb",
+      "chinese": "半天",
+      "pinyin": "bàntiān",
+      "meaning": "nửa ngày, lâu lắm",
+      "exampleSentence": "我等了他半天。 (Tôi đã đợi anh ấy nửa ngày (rất lâu).)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fas8dm6224puhfm",
+      "chinese": "协奏曲",
+      "pinyin": "xiézòuqǔ",
+      "meaning": "concerto",
+      "exampleSentence": "我喜欢钢琴协奏曲。 (Tôi thích các bản concerto piano.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30ff78dm6vjg649kj",
+      "chinese": "却",
+      "pinyin": "què",
+      "meaning": "nhưng",
+      "exampleSentence": "他很努力，成绩却不好。 (Anh ấy rất cố gắng, nhưng kết quả học tập lại không tốt.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30ffg8dm6yk7gcnih",
+      "chinese": "厅",
+      "pinyin": "tīng",
+      "meaning": "sảnh",
+      "exampleSentence": "他的客厅很大很亮。 (Phòng khách của anh ấy rất rộng và sáng.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f7e8dm6jcxjdnrx",
+      "chinese": "历史",
+      "pinyin": "lìshǐ",
+      "meaning": "lịch sử",
+      "exampleSentence": "这座城市有很长的历史。 (Thành phố này có một lịch sử rất dài.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fe18dm6yu8pzwcz",
+      "chinese": "原因",
+      "pinyin": "yuányīn",
+      "meaning": "nguyên nhân",
+      "exampleSentence": "他迟到的主要原因是什么？ (Lý do chính anh ấy đến muộn là gì?)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fe58dm6mum2qfkr",
+      "chinese": "发展",
+      "pinyin": "fāzhǎn",
+      "meaning": "phát triển",
+      "exampleSentence": "这个城市发展得越来越快了。 (Thành phố này phát triển ngày càng nhanh.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fcn8dm6nshhukyp",
+      "chinese": "发狂",
+      "pinyin": "fā kuáng",
+      "meaning": "phát điên",
+      "exampleSentence": "他气得发狂，把东西都摔了。 (Anh ấy tức đến phát điên, ném vỡ hết đồ đạc.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fcg8dm6jeg727hm",
+      "chinese": "发现",
+      "pinyin": "fāxiàn",
+      "meaning": "phát hiện",
+      "exampleSentence": "我发现他今天心情很好。 (Tôi phát hiện ra hôm nay anh ấy tâm trạng rất tốt.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f818dm6civro47u",
+      "chinese": "发财",
+      "pinyin": "fā cái",
+      "meaning": "làm giàu",
+      "exampleSentence": "他希望通过努力工作发财。 (Anh ấy hy vọng sẽ trở nên giàu có nhờ làm việc chăm chỉ.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f628dm6xsrxdp50",
+      "chinese": "变",
+      "pinyin": "biàn",
+      "meaning": "thay đổi, biến thành",
+      "exampleSentence": "天气变得越来越热了。 (Thời tiết ngày càng trở nên nóng hơn.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f5s8dm6sa05axzp",
+      "chinese": "变化",
+      "pinyin": "biànhuà",
+      "meaning": "thay đổi, biến đổi",
+      "exampleSentence": "这几年城市变化得很快。 (Mấy năm nay thành phố thay đổi rất nhanh.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fcc8dm602ankniq",
+      "chinese": "口袋",
+      "pinyin": "kǒudài",
+      "meaning": "túi",
+      "exampleSentence": "我把手机放进口袋里了。 (Tôi đã bỏ điện thoại vào túi rồi.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f6m8dm69t49v45i",
+      "chinese": "古典",
+      "pinyin": "gǔdiǎn",
+      "meaning": "cổ điển",
+      "exampleSentence": "我喜欢听古典音乐。 (Tôi thích nghe nhạc cổ điển.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30ff38dm62xqc1u6o",
+      "chinese": "只好",
+      "pinyin": "zhǐhǎo",
+      "meaning": "đành phải, chỉ còn cách",
+      "exampleSentence": "电梯坏了，我只好走楼梯。 (Thang máy bị hỏng, tôi đành phải đi cầu thang bộ.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f7i8dm6ftm8xzw9",
+      "chinese": "只是",
+      "pinyin": "zhǐshì",
+      "meaning": "chỉ là, đơn thuần",
+      "exampleSentence": "我只是随便看看。 (Tôi chỉ xem qua thôi.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fci8dm6l5so1gl1",
+      "chinese": "可",
+      "pinyin": "kě",
+      "meaning": "thật, quả là",
+      "exampleSentence": "这道菜可好吃了！ (Món ăn này ngon tuyệt vời!)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f678dm608gaoycn",
+      "chinese": "可是",
+      "pinyin": "kěshì",
+      "meaning": "nhưng",
+      "exampleSentence": "我想去，可是我很忙。 (Tôi muốn đi, nhưng tôi rất bận.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f9u8dm64pq9ctvk",
+      "chinese": "台湾",
+      "pinyin": "Táiwān",
+      "meaning": "Đài Loan",
+      "exampleSentence": "我想去台湾旅游。 (Tôi muốn đi du lịch Đài Loan.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f848dm6ozqcqhmy",
+      "chinese": "叶",
+      "pinyin": "yè",
+      "meaning": "lá",
+      "exampleSentence": "风把地上的叶吹走了。 (Gió đã thổi bay những chiếc lá trên mặt đất.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fea8dm69bxxbdc4",
+      "chinese": "各",
+      "pinyin": "gè",
+      "meaning": "mỗi, từng",
+      "exampleSentence": "各个国家都有自己的特色。 (Mỗi quốc gia đều có đặc điểm riêng của mình.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fe98dm6bw3wrlgw",
+      "chinese": "各种各样",
+      "pinyin": "gè zhǒng gè yàng",
+      "meaning": "đủ loại, đa dạng",
+      "exampleSentence": "超市里有各种各样的水果。 (Trong siêu thị có đủ các loại trái cây.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f6p8dm6ot498xdu",
+      "chinese": "名曲",
+      "pinyin": "míngqǔ",
+      "meaning": "bản nhạc nổi tiếng",
+      "exampleSentence": "这是一首世界名曲。 (Đây là một bản nhạc nổi tiếng thế giới.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fb78dm63p3girub",
+      "chinese": "后天",
+      "pinyin": "hòutiān",
+      "meaning": "ngày kia",
+      "exampleSentence": "我们后天会有一个考试。 (Chúng ta sẽ có một bài kiểm tra vào ngày mốt.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f908dm6o16fu3ab",
+      "chinese": "向",
+      "pinyin": "xiàng",
+      "meaning": "hướng về",
+      "exampleSentence": "她向门口走去。 (Cô ấy đi về phía cửa.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f7b8dm6yay1fck5",
+      "chinese": "听写",
+      "pinyin": "tīngxiě",
+      "meaning": "nghe viết chính tả",
+      "exampleSentence": "老师让我们听写生词。 (Giáo viên cho chúng tôi nghe viết từ mới.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fbw8dm6ciwvvfja",
+      "chinese": "呀",
+      "pinyin": "ya",
+      "meaning": "trợ từ ngữ khí",
+      "exampleSentence": "这花真漂亮呀！ (Bông hoa này đẹp quá!)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f7c8dm6ho79cybw",
+      "chinese": "周末",
+      "pinyin": "zhōumò",
+      "meaning": "cuối tuần",
+      "exampleSentence": "周末你有什么计划吗？ (Cuối tuần bạn có kế hoạch gì không?)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fax8dm6hwtgbmei",
+      "chinese": "哈尔滨",
+      "pinyin": "Hā'ěrbīn",
+      "meaning": "Cáp Nhĩ Tân",
+      "exampleSentence": "哈尔滨冬天很冷。 (Cáp Nhĩ Tân rất lạnh vào mùa đông.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f8c8dm63aoz4u5f",
+      "chinese": "哎呀",
+      "pinyin": "āiyā",
+      "meaning": "ôi chao, ối giời",
+      "exampleSentence": "哎呀，我忘了带钥匙了！ (Ôi không/Trời ơi, tôi quên mang chìa khóa rồi!)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30ffd8dm6utvl7947",
+      "chinese": "哭笑不得",
+      "pinyin": "kū xiào bù dé",
+      "meaning": "dở khóc dở cười",
+      "exampleSentence": "听到这个消息，他哭笑不得。 (Nghe tin này, anh ấy dở khóc dở cười.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fbq8dm66cotpusk",
+      "chinese": "商量",
+      "pinyin": "shāngliang",
+      "meaning": "bàn bạc, thảo luận",
+      "exampleSentence": "我们一起商量这个计划。 (Chúng ta cùng nhau bàn bạc về kế hoạch này.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f8j8dm684i3xbmh",
+      "chinese": "啦",
+      "pinyin": "la",
+      "meaning": "trợ từ ngữ khí",
+      "exampleSentence": "饭好啦，快来吃吧！ (Cơm xong rồi, mau đến ăn đi!)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t40fg18dm6wk8kri1y",
+      "chinese": "喜",
+      "pinyin": "xǐ",
+      "meaning": "vui, mừng",
+      "exampleSentence": "今天家里有喜事。 (Hôm nay gia đình có chuyện vui.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30faw8dm6mlifbnbv",
+      "chinese": "嘛",
+      "pinyin": "ma",
+      "meaning": "trợ từ ngữ khí",
+      "exampleSentence": "你试试看嘛，很简单。 (Bạn cứ thử xem, nó rất đơn giản mà.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fej8dm6v6wbzsvd",
+      "chinese": "回去",
+      "pinyin": "huíqu",
+      "meaning": "về, quay về",
+      "exampleSentence": "他明天要回去了。 (Anh ấy sẽ về vào ngày mai.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fey8dm6lw3hcgsb",
+      "chinese": "困",
+      "pinyin": "kùn",
+      "meaning": "buồn ngủ",
+      "exampleSentence": "他越来越困了。 (Anh ấy càng ngày càng buồn ngủ.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f6x8dm6l1v2liea",
+      "chinese": "国家",
+      "pinyin": "guójiā",
+      "meaning": "quốc gia",
+      "exampleSentence": "你来自哪个国家？ (Bạn đến từ quốc gia nào?)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fe78dm6uma1rkfi",
+      "chinese": "图书",
+      "pinyin": "túshū",
+      "meaning": "sách",
+      "exampleSentence": "图书馆里有很多图书。 (Trong thư viện có rất nhiều sách.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fe68dm6daknr72j",
+      "chinese": "图书城",
+      "pinyin": "túshūchéng",
+      "meaning": "thành phố sách",
+      "exampleSentence": "周末我喜欢去图书城看书。 (Cuối tuần tôi thích đến thành phố sách để đọc sách.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f8m8dm6yz2bwbzz",
+      "chinese": "地",
+      "pinyin": "de",
+      "meaning": "trợ từ cấu trúc",
+      "exampleSentence": "他认真地学习汉语。 (Anh ấy học tiếng Hán một cách nghiêm túc.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fds8dm6eajqa8bw",
+      "chinese": "地上",
+      "pinyin": "dìshang",
+      "meaning": "trên mặt đất",
+      "exampleSentence": "他的书掉在了地上。 (Sách của anh ấy rơi xuống đất.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f8b8dm6r8xy509a",
+      "chinese": "坏",
+      "pinyin": "huài",
+      "meaning": "hỏng, xấu",
+      "exampleSentence": "我的手机坏了，不能用了。 (Điện thoại của tôi bị hỏng rồi, không dùng được nữa.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f8i8dm6egoruvzk",
+      "chinese": "坏事",
+      "pinyin": "huàishì",
+      "meaning": "việc xấu, chuyện xấu",
+      "exampleSentence": "这件事是好事还是坏事？ (Chuyện này là chuyện tốt hay chuyện xấu?)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f5y8dm6u7ujofjb",
+      "chinese": "城市",
+      "pinyin": "chéngshì",
+      "meaning": "thành phố",
+      "exampleSentence": "我喜欢在大城市生活。 (Tôi thích sống ở thành phố lớn.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t40fg08dm6e7dskvgw",
+      "chinese": "墙",
+      "pinyin": "qiáng",
+      "meaning": "tường",
+      "exampleSentence": "墙上挂着一幅画。 (Trên tường có treo một bức tranh.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f5z8dm654dpx4ir",
+      "chinese": "增加",
+      "pinyin": "zēngjiā",
+      "meaning": "tăng thêm, gia tăng",
+      "exampleSentence": "他的体重最近增加了不少。 (Cân nặng của anh ấy gần đây đã tăng lên khá nhiều.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f9p8dm6bhm505ut",
+      "chinese": "声",
+      "pinyin": "shēng",
+      "meaning": "tiếng",
+      "exampleSentence": "我听到一声狗叫。 (Tôi nghe thấy một tiếng chó sủa.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fc08dm661jb63f2",
+      "chinese": "声调",
+      "pinyin": "shēngdiào",
+      "meaning": "thanh điệu",
+      "exampleSentence": "汉语声调很难。 (Thanh điệu tiếng Hán rất khó.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fda8dm6rlwx7fm5",
+      "chinese": "夏雨",
+      "pinyin": "Xià Yǔ",
+      "meaning": "Hạ Vũ (tên riêng)",
+      "exampleSentence": "夏雨过后，天气凉快了。 (Sau cơn mưa mùa hè, thời tiết đã mát mẻ hơn.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fd08dm6ssqvs7gt",
+      "chinese": "多的是",
+      "pinyin": "duō de shì",
+      "meaning": "nhiều lắm, rất nhiều",
+      "exampleSentence": "好看的书多的是。 (Có rất nhiều sách hay.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f708dm6gc70vx5s",
+      "chinese": "夜",
+      "pinyin": "yè",
+      "meaning": "đêm",
+      "exampleSentence": "今夜月亮很圆。 (Đêm nay trăng rất tròn.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fcy8dm61qwpspgw",
+      "chinese": "够",
+      "pinyin": "gòu",
+      "meaning": "đủ, khá",
+      "exampleSentence": "你的汉语说得够好了。 (Tiếng Hán của bạn nói đủ tốt rồi.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f9t8dm67eo6i950",
+      "chinese": "大使",
+      "pinyin": "dàshǐ",
+      "meaning": "đại sứ",
+      "exampleSentence": "他是一位很棒的大使。 (Ông ấy là một đại sứ rất tuyệt vời.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f9s8dm6n7xcgimy",
+      "chinese": "大使馆",
+      "pinyin": "dàshǐguǎn",
+      "meaning": "đại sứ quán",
+      "exampleSentence": "我要去大使馆办签证。 (Tôi phải đến đại sứ quán để làm visa.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f9n8dm6ppsaqvmj",
+      "chinese": "大约",
+      "pinyin": "dàyuē",
+      "meaning": "khoảng chừng",
+      "exampleSentence": "大约五点我们见面。 (Khoảng năm giờ chúng ta gặp nhau.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fcb8dm6hsehz4s3",
+      "chinese": "大衣",
+      "pinyin": "dàyī",
+      "meaning": "áo khoác dài",
+      "exampleSentence": "外面很冷，快穿上你的大衣。 (Bên ngoài rất lạnh, mau mặc áo khoác của bạn vào.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f698dm614kmm8fx",
+      "chinese": "天气",
+      "pinyin": "tiānqì",
+      "meaning": "thời tiết",
+      "exampleSentence": "天气越来越冷了。 (Thời tiết ngày càng lạnh hơn.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fby8dm68hclcgtb",
+      "chinese": "头发",
+      "pinyin": "tóufa",
+      "meaning": "tóc",
+      "exampleSentence": "她的头发很长。 (Tóc của cô ấy rất dài.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20fae8dm6lh3l8732",
+      "chinese": "好",
+      "pinyin": "hǎo",
+      "meaning": "rất, khá",
+      "exampleSentence": "他今天好高兴啊！ (Hôm nay anh ấy vui quá!)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f8h8dm6t3dw2qja",
+      "chinese": "好事",
+      "pinyin": "hǎoshì",
+      "meaning": "việc tốt, chuyện tốt",
+      "exampleSentence": "发生了一件好事，我很高兴。 (Một chuyện tốt đã xảy ra, tôi rất vui.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fau8dm6i9owbcfp",
+      "chinese": "好听",
+      "pinyin": "hǎotīng",
+      "meaning": "hay, dễ nghe",
+      "exampleSentence": "这首歌真好听。 (Bài hát này thật hay.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fca8dm6gjsajgt7",
+      "chinese": "好好儿",
+      "pinyin": "hǎohāor",
+      "meaning": "cẩn thận, kỹ lưỡng",
+      "exampleSentence": "他好好儿地看书，不打扰别人。 (Anh ấy đọc sách một cách nghiêm túc, không làm phiền người khác.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t40fg28dm6btkx5cif",
+      "chinese": "婚礼",
+      "pinyin": "hūnlǐ",
+      "meaning": "lễ cưới",
+      "exampleSentence": "他们的婚礼很热闹。 (Đám cưới của họ rất náo nhiệt.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fc18dm62onfqhdq",
+      "chinese": "孔子",
+      "pinyin": "Kǒngzǐ",
+      "meaning": "Khổng Tử",
+      "exampleSentence": "孔子是中国有名的思想家。 (Khổng Tử là một nhà tư tưởng nổi tiếng của Trung Quốc.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f718dm6abvg90co",
+      "chinese": "季节",
+      "pinyin": "jìjié",
+      "meaning": "mùa",
+      "exampleSentence": "我最喜欢秋天这个季节。 (Mùa thu là mùa tôi thích nhất.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fes8dm6d74s9apx",
+      "chinese": "学期",
+      "pinyin": "xuéqī",
+      "meaning": "học kỳ",
+      "exampleSentence": "下个学期我有很多课。 (Học kỳ tới tôi có rất nhiều môn học.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fbk8dm6vgvhiy1k",
+      "chinese": "安排",
+      "pinyin": "ānpái",
+      "meaning": "sắp xếp",
+      "exampleSentence": "我把会议时间安排好了。 (Tôi đã sắp xếp xong thời gian họp rồi.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t40fgd8dm6dqqxy84a",
+      "chinese": "客人",
+      "pinyin": "kèrén",
+      "meaning": "khách",
+      "exampleSentence": "欢迎客人来我们家。 (Chào mừng khách đến nhà chúng tôi.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f7q8dm6u25a2xpe",
+      "chinese": "家乡",
+      "pinyin": "jiāxiāng",
+      "meaning": "quê hương",
+      "exampleSentence": "我的家乡在一个小城市。 (Quê hương của tôi ở một thành phố nhỏ.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f6g8dm6aix3ln7q",
+      "chinese": "家庭",
+      "pinyin": "jiātíng",
+      "meaning": "gia đình",
+      "exampleSentence": "我的家庭很幸福。 (Gia đình tôi rất hạnh phúc.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fb88dm6ch9x8ouy",
+      "chinese": "导游",
+      "pinyin": "dǎoyóu",
+      "meaning": "hướng dẫn viên",
+      "exampleSentence": "他把旅行计划告诉了导游。 (Anh ấy đã nói kế hoạch du lịch cho hướng dẫn viên du lịch.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f8r8dm6r734vr5f",
+      "chinese": "将来",
+      "pinyin": "jiānglái",
+      "meaning": "tương lai, sau này",
+      "exampleSentence": "将来我想当老师。 (Trong tương lai, tôi muốn trở thành giáo viên.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30ffv8dm6m5d90nbl",
+      "chinese": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "meaning": "chàng trai",
+      "exampleSentence": "那个小伙子很努力。 (Chàng trai đó rất chăm chỉ.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30far8dm6rqpqwad4",
+      "chinese": "小提琴",
+      "pinyin": "xiǎotíqín",
+      "meaning": "đàn violin",
+      "exampleSentence": "我姐姐会拉小提琴。 (Chị gái tôi biết chơi đàn violin.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fei8dm6f4pw45rv",
+      "chinese": "小说",
+      "pinyin": "xiǎoshuō",
+      "meaning": "tiểu thuyết",
+      "exampleSentence": "我喜欢看中国小说。 (Tôi thích đọc tiểu thuyết Trung Quốc.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f7v8dm667797kk8",
+      "chinese": "尤其",
+      "pinyin": "yóuqí",
+      "meaning": "đặc biệt là",
+      "exampleSentence": "我喜欢吃水果，尤其是苹果。 (Tôi thích ăn trái cây, đặc biệt là táo.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f6e8dm6ea6odngy",
+      "chinese": "屋子",
+      "pinyin": "wūzi",
+      "meaning": "phòng, nhà",
+      "exampleSentence": "这个屋子很干净。 (Căn phòng này rất sạch sẽ.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f9e8dm6lq3ihht4",
+      "chinese": "展览",
+      "pinyin": "zhǎnlǎn",
+      "meaning": "triển lãm; trưng bày",
+      "exampleSentence": "我去看了一个艺术展览。 (Tôi đã đi xem một triển lãm nghệ thuật.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f9d8dm6y9uwr3tc",
+      "chinese": "展览馆",
+      "pinyin": "zhǎnlǎnguǎn",
+      "meaning": "nhà triển lãm",
+      "exampleSentence": "这个展览馆很大。 (Bảo tàng triển lãm này rất lớn.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30ffl8dm6of1qymk8",
+      "chinese": "左右",
+      "pinyin": "zuǒyòu",
+      "meaning": "khoảng",
+      "exampleSentence": "这里有十个人左右。 (Ở đây có khoảng mười người.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t40fga8dm6xeq8chhe",
+      "chinese": "帅",
+      "pinyin": "shuài",
+      "meaning": "đẹp trai, bảnh bao",
+      "exampleSentence": "他看起来很帅。 (Anh ấy trông rất đẹp trai.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f9r8dm6vtstfi7o",
+      "chinese": "师傅",
+      "pinyin": "shīfu",
+      "meaning": "thầy, thợ",
+      "exampleSentence": "师傅，请问这个怎么做？ (Thưa thầy, xin hỏi cái này làm thế nào ạ?)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fbn8dm6nmopw2uj",
+      "chinese": "希望",
+      "pinyin": "xīwàng",
+      "meaning": "hy vọng",
+      "exampleSentence": "我希望你能来参加。 (Tôi hy vọng bạn có thể đến tham gia.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fbm8dm6wo7fqwtf",
+      "chinese": "帮",
+      "pinyin": "bāng",
+      "meaning": "giúp",
+      "exampleSentence": "请你帮我拿一下包。 (Làm ơn giúp tôi cầm cái túi này một chút.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fbl8dm6rk94vubw",
+      "chinese": "帮助",
+      "pinyin": "bāngzhù",
+      "meaning": "giúp đỡ",
+      "exampleSentence": "他很乐意帮助我们。 (Anh ấy rất sẵn lòng giúp đỡ chúng tôi.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30ffs8dm67gm4vv2i",
+      "chinese": "干",
+      "pinyin": "gàn",
+      "meaning": "làm",
+      "exampleSentence": "你周末喜欢干什么？ (Bạn thích làm gì vào cuối tuần?)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f6t8dm6uc2lxdm2",
+      "chinese": "年轻",
+      "pinyin": "niánqīng",
+      "meaning": "trẻ",
+      "exampleSentence": "年轻人都喜欢听流行音乐。 (Người trẻ tuổi đều thích nghe nhạc pop.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f6d8dm6szrdkkla",
+      "chinese": "度",
+      "pinyin": "dù",
+      "meaning": "độ",
+      "exampleSentence": "今天气温是二十度。 (Nhiệt độ hôm nay là hai mươi độ.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f9j8dm6jpjct58i",
+      "chinese": "座位",
+      "pinyin": "zuòwèi",
+      "meaning": "chỗ ngồi",
+      "exampleSentence": "请找一个空座位坐下。 (Xin hãy tìm một chỗ trống để ngồi.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f608dm6butijx58",
+      "chinese": "建筑",
+      "pinyin": "jiànzhù",
+      "meaning": "kiến trúc, xây dựng",
+      "exampleSentence": "这座建筑被设计得很特别。 (Tòa nhà này được thiết kế rất đặc biệt.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f8v8dm67pzhx701",
+      "chinese": "开会",
+      "pinyin": "kāi huì",
+      "meaning": "họp, hội họp",
+      "exampleSentence": "经理正在开会。 (Giám đốc đang họp.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f7l8dm6j59206xf",
+      "chinese": "开放",
+      "pinyin": "kāifàng",
+      "meaning": "mở cửa, cởi mở",
+      "exampleSentence": "这个公园每天都开放。 (Công viên này mở cửa mỗi ngày.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t20f9g8dm6rjzx51n3",
+      "chinese": "开车",
+      "pinyin": "kāi chē",
+      "meaning": "lái xe",
+      "exampleSentence": "他每天开车去上班。 (Anh ấy lái xe đi làm mỗi ngày.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fe38dm6ie08ehrr",
+      "chinese": "引起",
+      "pinyin": "yǐnqǐ",
+      "meaning": "gây ra, khơi dậy",
+      "exampleSentence": "他的话引起了大家的笑声。 (Lời nói của anh ấy đã gây ra tiếng cười của mọi người.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fah8dm6uhag4278",
+      "chinese": "弟",
+      "pinyin": "dì",
+      "meaning": "em trai",
+      "exampleSentence": "我弟弟今年五岁。 (Em trai tôi năm nay năm tuổi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f798dm6ui0avsat",
+      "chinese": "得",
+      "pinyin": "de",
+      "meaning": "trợ từ kết quả",
+      "exampleSentence": "他汉语说得很好。 (Anh ấy nói tiếng Hán rất tốt.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30ff88dm6o9pc3i2x",
+      "chinese": "忽然",
+      "pinyin": "hūrán",
+      "meaning": "bỗng nhiên",
+      "exampleSentence": "天气忽然变冷了。 (Thời tiết đột nhiên trở lạnh.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30ff98dm6qjuly6bj",
+      "chinese": "想起来",
+      "pinyin": "xiǎng qǐlai",
+      "meaning": "nhớ ra",
+      "exampleSentence": "我忽然想起来一件事。 (Tôi đột nhiên nhớ ra một chuyện.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f6f8dm6jxaqsght",
+      "chinese": "感觉",
+      "pinyin": "gǎnjué",
+      "meaning": "cảm giác",
+      "exampleSentence": "我感觉有点儿累。 (Tôi cảm thấy hơi mệt.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f9c8dm68c9rstev",
+      "chinese": "慢",
+      "pinyin": "màn",
+      "meaning": "chậm",
+      "exampleSentence": "这趟火车开得很慢。 (Chuyến tàu này chạy rất chậm.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fd68dm66xbsz3bc",
+      "chinese": "成",
+      "pinyin": "chéng",
+      "meaning": "thành; hoàn thành",
+      "exampleSentence": "他的梦想终于成了。 (Giấc mơ của anh ấy cuối cùng đã thành hiện thực.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ffm8dm6e809t9jy",
+      "chinese": "戴",
+      "pinyin": "dài",
+      "meaning": "đeo; đội",
+      "exampleSentence": "她喜欢戴帽子出门。 (Cô ấy thích đội mũ khi ra ngoài.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fc88dm6s9ppgwap",
+      "chinese": "手提包",
+      "pinyin": "shǒutíbāo",
+      "meaning": "túi xách tay",
+      "exampleSentence": "她有一个新手提包。 (Cô ấy có một chiếc túi xách mới.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20fab8dm6lbatlxcb",
+      "chinese": "扎针",
+      "pinyin": "zhā zhēn",
+      "meaning": "châm cứu",
+      "exampleSentence": "他害怕被扎针。 (Anh ấy sợ bị tiêm/châm kim.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fba8dm6qb0d79sb",
+      "chinese": "打工",
+      "pinyin": "dǎ gōng",
+      "meaning": "làm thêm",
+      "exampleSentence": "我想去打工挣点钱。 (Tôi muốn đi làm thêm để kiếm ít tiền.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30ffw8dm6jwnt09cl",
+      "chinese": "扛",
+      "pinyin": "káng",
+      "meaning": "vác",
+      "exampleSentence": "他扛着一个大箱子。 (Anh ấy đang vác một cái hộp lớn.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fcm8dm6ds43225o",
+      "chinese": "承认",
+      "pinyin": "chéngrèn",
+      "meaning": "thừa nhận",
+      "exampleSentence": "他承认得很快，没有犹豫。 (Anh ấy thừa nhận rất nhanh, không hề do dự.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fef8dm60q8lzf83",
+      "chinese": "抽",
+      "pinyin": "chōu",
+      "meaning": "rút, kéo",
+      "exampleSentence": "他从包里抽出一支笔。 (Anh ấy rút một cây bút từ trong túi ra.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fep8dm6e5a7qj5b",
+      "chinese": "拍",
+      "pinyin": "pāi",
+      "meaning": "quay phim, vỗ",
+      "exampleSentence": "他喜欢拍风景照片。 (Anh ấy thích chụp ảnh phong cảnh.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30ffc8dm6nhoxpnrj",
+      "chinese": "拔",
+      "pinyin": "bá",
+      "meaning": "rút",
+      "exampleSentence": "他把插头拔掉了。 (Anh ấy đã rút phích cắm ra.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fdz8dm6f2z756ko",
+      "chinese": "拥挤",
+      "pinyin": "yōngjǐ",
+      "meaning": "đông đúc, chen chúc",
+      "exampleSentence": "车站里人很多，非常拥挤。 (Trong nhà ga có rất nhiều người, rất đông đúc.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t40fg48dm6n7pyxohr",
+      "chinese": "挂",
+      "pinyin": "guà",
+      "meaning": "treo, mắc",
+      "exampleSentence": "把衣服挂起来。 (Treo quần áo lên.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20fa78dm69ay7bx13",
+      "chinese": "按摩",
+      "pinyin": "ànmó",
+      "meaning": "mát xa",
+      "exampleSentence": "我想去做按摩。 (Tôi muốn đi mát-xa.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30feg8dm64awqh2t7",
+      "chinese": "挑",
+      "pinyin": "tiāo",
+      "meaning": "chọn, lựa",
+      "exampleSentence": "她挑了一件漂亮的衣服。 (Cô ấy đã chọn một bộ quần áo đẹp.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f928dm66gomypo1",
+      "chinese": "捎",
+      "pinyin": "shāo",
+      "meaning": "tiện mang",
+      "exampleSentence": "你能帮我把这本书捎给他吗？ (Bạn có thể giúp tôi mang cuốn sách này cho anh ấy không?)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f878dm65toawj0k",
+      "chinese": "捡",
+      "pinyin": "jiǎn",
+      "meaning": "nhặt, lượm",
+      "exampleSentence": "他弯下腰，捡起地上的笔。 (Anh ấy cúi người xuống, nhặt cây bút trên mặt đất.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fdr8dm6f3edzm24",
+      "chinese": "掉",
+      "pinyin": "diào",
+      "meaning": "rơi",
+      "exampleSentence": "他的钥匙从口袋里掉了出来。 (Chìa khóa của anh ấy rơi ra khỏi túi.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30ff48dm64w5n7pbz",
+      "chinese": "提",
+      "pinyin": "tí",
+      "meaning": "xách, nâng",
+      "exampleSentence": "他提着一个大箱子。 (Anh ấy đang xách một cái hộp lớn.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30ffb8dm6qxnrs7gi",
+      "chinese": "插",
+      "pinyin": "chā",
+      "meaning": "cắm",
+      "exampleSentence": "他把花插在瓶子里。 (Anh ấy cắm hoa vào bình.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30ffx8dm62nunr60v",
+      "chinese": "摄像机",
+      "pinyin": "shèxiàngjī",
+      "meaning": "máy quay phim",
+      "exampleSentence": "他把摄像机放桌子上了。 (Anh ấy đặt máy quay lên bàn.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t40fg68dm6sulr582k",
+      "chinese": "摆",
+      "pinyin": "bǎi",
+      "meaning": "bày, đặt",
+      "exampleSentence": "她把花摆在桌子上。 (Cô ấy đặt hoa lên bàn.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fdq8dm65qx5hxtl",
+      "chinese": "摔",
+      "pinyin": "shuāi",
+      "meaning": "rơi, ngã",
+      "exampleSentence": "我不小心把手机摔坏了。 (Tôi vô tình làm rơi vỡ điện thoại.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fdp8dm6d9ffodrs",
+      "chinese": "摔跤",
+      "pinyin": "shuāi jiāo",
+      "meaning": "ngã",
+      "exampleSentence": "他走路时不小心摔了一跤。 (Anh ấy vô tình bị ngã khi đang đi bộ.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20fa48dm6jh4095ib",
+      "chinese": "摸",
+      "pinyin": "mō",
+      "meaning": "sờ, chạm",
+      "exampleSentence": "不要摸那只猫。 (Đừng chạm vào con mèo đó.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fbi8dm6umfdl8m1",
+      "chinese": "收集",
+      "pinyin": "shōují",
+      "meaning": "thu thập",
+      "exampleSentence": "我喜欢收集旧照片。 (Tôi thích sưu tầm ảnh cũ.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f7k8dm6ctyf269b",
+      "chinese": "改革",
+      "pinyin": "gǎigé",
+      "meaning": "cải cách",
+      "exampleSentence": "国家正在进行改革。 (Đất nước đang tiến hành cải cách.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fc48dm6or2v9cro",
+      "chinese": "放",
+      "pinyin": "fàng",
+      "meaning": "đặt, để",
+      "exampleSentence": "请你把书放在桌子上。 (Xin hãy đặt sách lên bàn.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fdf8dm6xoju3lba",
+      "chinese": "放大",
+      "pinyin": "fàngdà",
+      "meaning": "phóng to",
+      "exampleSentence": "请把照片放大一点。 (Xin hãy phóng to bức ảnh một chút.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fbr8dm685oh80i2",
+      "chinese": "故乡",
+      "pinyin": "gùxiāng",
+      "meaning": "quê hương",
+      "exampleSentence": "他每年都会回故乡。 (Anh ấy về quê hương mỗi năm.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fb38dm6hhuvo3xc",
+      "chinese": "故宫",
+      "pinyin": "Gùgōng",
+      "meaning": "Tử Cấm Thành",
+      "exampleSentence": "故宫非常大，值得一看。 (Cố Cung rất lớn, rất đáng để xem.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f8w8dm6yncqqtzb",
+      "chinese": "教学",
+      "pinyin": "jiàoxué",
+      "meaning": "giảng dạy, giáo dục",
+      "exampleSentence": "这所学校的教学质量很好。 (Chất lượng giảng dạy của trường này rất tốt.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fb18dm6r8fb8lub",
+      "chinese": "敦煌",
+      "pinyin": "Dūnhuáng",
+      "meaning": "Đôn Hoàng",
+      "exampleSentence": "敦煌是一个很美的地方。 (Đôn Hoàng là một nơi rất đẹp.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fdl8dm6xag4l17o",
+      "chinese": "整",
+      "pinyin": "zhěng",
+      "meaning": "toàn bộ",
+      "exampleSentence": "我整天都在学习中文。 (Tôi học tiếng Trung cả ngày.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f9m8dm6fu1mctky",
+      "chinese": "文物",
+      "pinyin": "wénwù",
+      "meaning": "văn vật",
+      "exampleSentence": "这些文物很有历史。 (Những di vật này rất có giá trị lịch sử.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t40fg78dm6a8yfwnmq",
+      "chinese": "新娘",
+      "pinyin": "xīnniáng",
+      "meaning": "cô dâu",
+      "exampleSentence": "新娘穿得很漂亮。 (Cô dâu mặc rất đẹp.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t40fg98dm6qsn2hq7a",
+      "chinese": "新郎",
+      "pinyin": "xīnláng",
+      "meaning": "chú rể",
+      "exampleSentence": "新郎长得很帅。 (Chú rể rất đẹp trai.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20fa98dm6ifbyy7a7",
+      "chinese": "方法",
+      "pinyin": "fāngfǎ",
+      "meaning": "phương pháp",
+      "exampleSentence": "这个方法越来越好。 (Phương pháp này ngày càng tốt hơn.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f7u8dm6dfbxm2gy",
+      "chinese": "旅游",
+      "pinyin": "lǚyóu",
+      "meaning": "du lịch",
+      "exampleSentence": "我们计划明年去中国旅游。 (Chúng tôi dự định đi du lịch Trung Quốc vào năm tới.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fbd8dm6fmh5go87",
+      "chinese": "旅行社",
+      "pinyin": "lǚxíngshè",
+      "meaning": "công ty du lịch",
+      "exampleSentence": "我在旅行社订了一个团。 (Tôi đã đặt một tour du lịch ở công ty du lịch.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f6h8dm6udopdawz",
+      "chinese": "旅馆",
+      "pinyin": "lǚguǎn",
+      "meaning": "khách sạn",
+      "exampleSentence": "我们住在这家旅馆。 (Chúng tôi ở tại khách sạn này.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f6z8dm6i3nccxqu",
+      "chinese": "时差",
+      "pinyin": "shíchā",
+      "meaning": "chênh lệch múi giờ",
+      "exampleSentence": "这里和中国有八小时时差。 (Ở đây có múi giờ chênh lệch tám tiếng so với Trung Quốc.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fcw8dm6uy5j7tbm",
+      "chinese": "暂停",
+      "pinyin": "zàntíng",
+      "meaning": "tạm dừng, ngưng",
+      "exampleSentence": "比赛被暂停了。 (Trận đấu đã bị tạm dừng.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f5t8dm60e90sbgp",
+      "chinese": "暑假",
+      "pinyin": "shǔjià",
+      "meaning": "kỳ nghỉ hè",
+      "exampleSentence": "暑假我想去海边玩。 (Nghỉ hè tôi muốn đi chơi biển.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f668dm6odyia40o",
+      "chinese": "暖和",
+      "pinyin": "nuǎnhuo",
+      "meaning": "ấm áp, ấm cúng",
+      "exampleSentence": "房间里很暖和，外面很冷。 (Trong phòng rất ấm áp, bên ngoài rất lạnh.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f688dm6a2c93j7n",
+      "chinese": "暖气",
+      "pinyin": "nuǎnqì",
+      "meaning": "hệ thống sưởi",
+      "exampleSentence": "屋子里有暖气，很暖和。 (Trong phòng có lò sưởi, rất ấm áp.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fat8dm62yk80wsl",
+      "chinese": "曲",
+      "pinyin": "qǔ",
+      "meaning": "giai điệu",
+      "exampleSentence": "这首曲子很好听。 (Bản nhạc này rất hay.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f638dm6nslh12zn",
+      "chinese": "更",
+      "pinyin": "gèng",
+      "meaning": "càng, hơn nữa",
+      "exampleSentence": "这件衣服比那件更贵。 (Chiếc áo này đắt hơn chiếc kia.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20fad8dm6sbuv33ue",
+      "chinese": "曾经",
+      "pinyin": "céngjīng",
+      "meaning": "từng, đã từng",
+      "exampleSentence": "我曾经去过北京。 (Tôi đã từng đến Bắc Kinh.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f5x8dm6225wk0tp",
+      "chinese": "最",
+      "pinyin": "zuì",
+      "meaning": "nhất",
+      "exampleSentence": "这是我最喜欢的一本书。 (Đây là cuốn sách tôi thích nhất.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fd58dm6809yxruz",
+      "chinese": "最后",
+      "pinyin": "zuìhòu",
+      "meaning": "cuối cùng",
+      "exampleSentence": "他最后还是决定不去了。 (Cuối cùng thì anh ấy vẫn quyết định không đi.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f6v8dm6cua2k0ys",
+      "chinese": "有些",
+      "pinyin": "yǒuxiē",
+      "meaning": "một số",
+      "exampleSentence": "有些人喜欢古典音乐。 (Một số người thích nhạc cổ điển.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f7r8dm625nkzfpf",
+      "chinese": "有名",
+      "pinyin": "yǒumíng",
+      "meaning": "nổi tiếng",
+      "exampleSentence": "这个地方越来越有名了。 (Nơi này ngày càng nổi tiếng.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30ffi8dm6szbp2sel",
+      "chinese": "服务员",
+      "pinyin": "fúwùyuán",
+      "meaning": "nhân viên phục vụ",
+      "exampleSentence": "服务员，请给我一杯水。 (Phục vụ, làm ơn cho tôi một cốc nước.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fcp8dm6q59n4h4e",
+      "chinese": "期间",
+      "pinyin": "qījiān",
+      "meaning": "giai đoạn, thời kỳ",
+      "exampleSentence": "假期期间，我去了北京。 (Trong kỳ nghỉ, tôi đã đi Bắc Kinh.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f8p8dm6qq5a3exj",
+      "chinese": "未婚夫",
+      "pinyin": "wèihūnfū",
+      "meaning": "chồng chưa cưới",
+      "exampleSentence": "这是我的未婚夫。 (Đây là vị hôn phu của tôi.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f8q8dm6unq5pgrw",
+      "chinese": "未婚妻",
+      "pinyin": "wèihūnqī",
+      "meaning": "vợ chưa cưới",
+      "exampleSentence": "他准备和他的未婚妻结婚。 (Anh ấy chuẩn bị kết hôn với vị hôn thê của mình.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30faq8dm68lwu6zqc",
+      "chinese": "极了",
+      "pinyin": "jí le",
+      "meaning": "cực kỳ",
+      "exampleSentence": "今天的晚餐好吃极了。 (Bữa tối nay ngon tuyệt vời.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f838dm66jmz02gn",
+      "chinese": "树",
+      "pinyin": "shù",
+      "meaning": "cây",
+      "exampleSentence": "公园里有很多高大的树。 (Trong công viên có rất nhiều cây cao lớn.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f828dm6tc3fgicc",
+      "chinese": "树叶",
+      "pinyin": "shùyè",
+      "meaning": "lá cây",
+      "exampleSentence": "秋天到了，树叶都变黄了。 (Mùa thu đến rồi, lá cây đều đã chuyển sang màu vàng.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30feb8dm6e6p9ql19",
+      "chinese": "样",
+      "pinyin": "yàng",
+      "meaning": "loại, kiểu",
+      "exampleSentence": "你喜欢什么样子的衣服？ (Bạn thích kiểu quần áo nào?)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30feo8dm6qvg6syim",
+      "chinese": "根据",
+      "pinyin": "gēnjù",
+      "meaning": "căn cứ vào, dựa vào",
+      "exampleSentence": "根据天气预报，明天会下雨。 (Theo dự báo thời tiết, ngày mai trời sẽ mưa.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t40fg88dm6gghrbfe9",
+      "chinese": "棉袄",
+      "pinyin": "mián'ǎo",
+      "meaning": "áo bông",
+      "exampleSentence": "天气冷了，穿上棉袄吧。 (Trời lạnh rồi, mặc áo khoác bông vào đi.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fd88dm67s0v6wv1",
+      "chinese": "棒",
+      "pinyin": "bàng",
+      "meaning": "tuyệt",
+      "exampleSentence": "他唱歌唱得真棒！ (Anh ấy hát thật tuyệt vời!)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ff28dm6siue4e8x",
+      "chinese": "楼梯",
+      "pinyin": "lóutī",
+      "meaning": "cầu thang",
+      "exampleSentence": "我们走楼梯上去吧。 (Chúng ta hãy đi cầu thang lên đi.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fd98dm6a7xlvxxh",
+      "chinese": "欧洲",
+      "pinyin": "Ōuzhōu",
+      "meaning": "Châu Âu",
+      "exampleSentence": "我想去欧洲旅行。 (Tôi muốn đi du lịch châu Âu.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f6s8dm6lc95wfrn",
+      "chinese": "歌曲",
+      "pinyin": "gēqǔ",
+      "meaning": "bài hát",
+      "exampleSentence": "他把这首歌曲唱得很好听。 (Anh ấy hát bài hát này rất hay.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f6u8dm6xc3dig1x",
+      "chinese": "歌词",
+      "pinyin": "gēcí",
+      "meaning": "lời bài hát",
+      "exampleSentence": "这首歌的歌词写得很好。 (Lời bài hát này được viết rất hay.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fcl8dm61vtx0izj",
+      "chinese": "正常",
+      "pinyin": "zhèngcháng",
+      "meaning": "bình thường",
+      "exampleSentence": "他的身体很正常，没有问题。 (Cơ thể của anh ấy rất bình thường, không có vấn đề gì.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ff58dm654zm9fts",
+      "chinese": "步",
+      "pinyin": "bù",
+      "meaning": "bước",
+      "exampleSentence": "他一步一步地走向前。 (Anh ấy từng bước một đi về phía trước.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f8k8dm6ta37it9j",
+      "chinese": "母亲",
+      "pinyin": "mǔqīn",
+      "meaning": "mẹ, mẫu thân",
+      "exampleSentence": "母亲的爱是世界上最伟大的。 (Tình yêu của mẹ là vĩ đại nhất trên thế giới.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f5v8dm65cojjrn7",
+      "chinese": "比",
+      "pinyin": "bǐ",
+      "meaning": "so với, hơn",
+      "exampleSentence": "他比我高一点儿。 (Anh ấy cao hơn tôi một chút.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f6q8dm6hebu4j09",
+      "chinese": "民歌",
+      "pinyin": "míngē",
+      "meaning": "dân ca",
+      "exampleSentence": "我很喜欢听中国民歌。 (Tôi rất thích nghe dân ca Trung Quốc.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t40fgg8dm6ztw98pq3",
+      "chinese": "气氛",
+      "pinyin": "qìfēn",
+      "meaning": "không khí, bầu không khí",
+      "exampleSentence": "晚会的气氛非常好。 (Không khí của buổi tiệc rất tốt.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f6b8dm6pnkegrpn",
+      "chinese": "气温",
+      "pinyin": "qìwēn",
+      "meaning": "nhiệt độ",
+      "exampleSentence": "今天气温很低。 (Nhiệt độ hôm nay rất thấp.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fde8dm6z8tv9tmb",
+      "chinese": "油画",
+      "pinyin": "yóuhuà",
+      "meaning": "tranh sơn dầu",
+      "exampleSentence": "这幅油画很漂亮。 (Bức tranh sơn dầu này rất đẹp.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20faa8dm6xo83imqu",
+      "chinese": "治",
+      "pinyin": "zhì",
+      "meaning": "chữa trị",
+      "exampleSentence": "他的病被治好了。 (Bệnh của anh ấy đã được chữa khỏi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f9k8dm60js07jvz",
+      "chinese": "注意",
+      "pinyin": "zhùyì",
+      "meaning": "chú ý",
+      "exampleSentence": "请注意安全！ (Xin hãy chú ý an toàn!)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30faz8dm6zktcmqm0",
+      "chinese": "泰山",
+      "pinyin": "Tài Shān",
+      "meaning": "núi Thái Sơn",
+      "exampleSentence": "我们打算去爬泰山。 (Chúng tôi dự định đi leo núi Thái Sơn.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fdc8dm6upr9nfmr",
+      "chinese": "洗",
+      "pinyin": "xǐ",
+      "meaning": "rửa",
+      "exampleSentence": "我把衣服洗了。 (Tôi đã giặt quần áo.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fbt8dm6yem8p95f",
+      "chinese": "活动",
+      "pinyin": "huódòng",
+      "meaning": "hoạt động",
+      "exampleSentence": "我们周末有什么活动？ (Cuối tuần chúng ta có hoạt động gì không?)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f6r8dm6kxjdgksi",
+      "chinese": "流行",
+      "pinyin": "liúxíng",
+      "meaning": "phổ biến, thịnh hành",
+      "exampleSentence": "这首歌越来越流行了。 (Bài hát này ngày càng trở nên phổ biến.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fay8dm6h896mnz5",
+      "chinese": "海南岛",
+      "pinyin": "Hǎinán Dǎo",
+      "meaning": "đảo Hải Nam",
+      "exampleSentence": "海南岛很暖和。 (Đảo Hải Nam rất ấm áp.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fc38dm6ufraisym",
+      "chinese": "深圳",
+      "pinyin": "Shēnzhèn",
+      "meaning": "Thâm Quyến",
+      "exampleSentence": "深圳越来越漂亮了。 (Thâm Quyến ngày càng đẹp hơn.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f9q8dm6cd6sd2g9",
+      "chinese": "清楚",
+      "pinyin": "qīngchu",
+      "meaning": "rõ ràng",
+      "exampleSentence": "他把事情说得很清楚。 (Anh ấy nói rõ ràng mọi chuyện.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f7o8dm6qqew30ct",
+      "chinese": "滑冰",
+      "pinyin": "huá bīng",
+      "meaning": "trượt băng",
+      "exampleSentence": "冬天的时候我喜欢滑冰。 (Vào mùa đông tôi thích trượt băng.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f7p8dm67umaqew5",
+      "chinese": "滑雪",
+      "pinyin": "huá xuě",
+      "meaning": "trượt tuyết",
+      "exampleSentence": "很多人喜欢冬天去滑雪。 (Nhiều người thích đi trượt tuyết vào mùa đông.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f648dm6mjwgblnk",
+      "chinese": "漂亮",
+      "pinyin": "piàoliang",
+      "meaning": "đẹp, xinh đẹp",
+      "exampleSentence": "她打扮得非常漂亮。 (Cô ấy ăn mặc rất đẹp.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fap8dm6b4go79rn",
+      "chinese": "演奏",
+      "pinyin": "yǎnzòu",
+      "meaning": "biểu diễn",
+      "exampleSentence": "她钢琴演奏得很好。 (Cô ấy chơi piano rất giỏi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t40fg58dm634zr1qkh",
+      "chinese": "灯笼",
+      "pinyin": "dēnglong",
+      "meaning": "đèn lồng",
+      "exampleSentence": "门前挂着红灯笼。 (Trước cửa treo những chiếc đèn lồng đỏ.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fag8dm6nfu0fz6s",
+      "chinese": "烤",
+      "pinyin": "kǎo",
+      "meaning": "nướng",
+      "exampleSentence": "妈妈在烤面包。 (Mẹ đang nướng bánh mì.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20faf8dm6mt3vk33x",
+      "chinese": "烤鸭",
+      "pinyin": "kǎoyā",
+      "meaning": "vịt quay",
+      "exampleSentence": "北京烤鸭很好吃。 (Vịt quay Bắc Kinh rất ngon.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f728dm62rfps7ju",
+      "chinese": "热",
+      "pinyin": "rè",
+      "meaning": "nóng",
+      "exampleSentence": "夏天越来越热了。 (Mùa hè ngày càng nóng hơn.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t40fgc8dm6e18n3fk3",
+      "chinese": "热情",
+      "pinyin": "rèqíng",
+      "meaning": "nhiệt tình",
+      "exampleSentence": "她是一个很热情的人。 (Cô ấy là một người rất nhiệt tình.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t40fg38dm6itipjm7o",
+      "chinese": "热闹",
+      "pinyin": "rènao",
+      "meaning": "náo nhiệt, sôi động",
+      "exampleSentence": "街上越来越热闹了。 (Con phố ngày càng trở nên náo nhiệt hơn.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fdb8dm6v8v9lsmc",
+      "chinese": "照",
+      "pinyin": "zhào",
+      "meaning": "theo, chiếu",
+      "exampleSentence": "阳光照在地上。 (Ánh nắng mặt trời chiếu xuống đất.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f9i8dm6g8i4ye52",
+      "chinese": "照相",
+      "pinyin": "zhào xiàng",
+      "meaning": "chụp ảnh",
+      "exampleSentence": "我们一起照相吧！ (Chúng ta cùng chụp ảnh đi!)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f9h8dm6b6eka9ts",
+      "chinese": "照相机",
+      "pinyin": "zhàoxiàngjī",
+      "meaning": "máy ảnh",
+      "exampleSentence": "我的照相机很新。 (Máy ảnh của tôi rất mới.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f7n8dm6fgce2gmg",
+      "chinese": "爱",
+      "pinyin": "ài",
+      "meaning": "yêu, thích",
+      "exampleSentence": "我爱我的家人。 (Tôi yêu gia đình của tôi.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f998dm68hts7coo",
+      "chinese": "爱人",
+      "pinyin": "àiren",
+      "meaning": "vợ/chồng",
+      "exampleSentence": "我的爱人是老师。 (Vợ/Chồng tôi là giáo viên.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f8l8dm6bxr9e4g1",
+      "chinese": "父亲",
+      "pinyin": "fùqīn",
+      "meaning": "cha, bố",
+      "exampleSentence": "我的父亲常常给我讲故事。 (Cha tôi thường kể chuyện cho tôi nghe.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f6n8dm6ckam50hs",
+      "chinese": "现代",
+      "pinyin": "xiàndài",
+      "meaning": "hiện đại",
+      "exampleSentence": "现代社会发展得很快。 (Xã hội hiện đại phát triển rất nhanh.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fch8dm6qr9xy85i",
+      "chinese": "球迷",
+      "pinyin": "qiúmí",
+      "meaning": "người hâm mộ thể thao",
+      "exampleSentence": "他越来越像个真正的球迷了。 (Anh ấy ngày càng giống một người hâm mộ thực thụ.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20fa38dm6q5dt3km0",
+      "chinese": "甜",
+      "pinyin": "tián",
+      "meaning": "ngọt",
+      "exampleSentence": "这个蛋糕很甜。 (Cái bánh này rất ngọt.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fcr8dm67hnmq8x3",
+      "chinese": "生病",
+      "pinyin": "shēng bìng",
+      "meaning": "bị bệnh, ốm",
+      "exampleSentence": "他昨天生病了。 (Anh ấy bị ốm hôm qua.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fez8dm6hnpzc6zp",
+      "chinese": "电梯",
+      "pinyin": "diàntī",
+      "meaning": "thang máy",
+      "exampleSentence": "电梯坏了，不能用。 (Thang máy bị hỏng, không thể sử dụng được.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f8f8dm6s8559ot7",
+      "chinese": "电池",
+      "pinyin": "diànchí",
+      "meaning": "pin, ắc quy",
+      "exampleSentence": "你需要给手机换电池吗？ (Bạn có cần thay pin cho điện thoại không?)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f7g8dm6byv19kxb",
+      "chinese": "画册",
+      "pinyin": "huàcè",
+      "meaning": "sách ảnh, album",
+      "exampleSentence": "她送给我一本画册。 (Cô ấy tặng tôi một cuốn album ảnh.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fcs8dm6ropvdnkw",
+      "chinese": "白天",
+      "pinyin": "báitiān",
+      "meaning": "ban ngày",
+      "exampleSentence": "白天我都在工作。 (Ban ngày tôi đều làm việc.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30faj8dm6brpxku5r",
+      "chinese": "白薯",
+      "pinyin": "báishǔ",
+      "meaning": "khoai lang",
+      "exampleSentence": "我喜欢吃烤白薯。 (Tôi thích ăn khoai lang nướng.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30feq8dm6ppdt5lic",
+      "chinese": "盒",
+      "pinyin": "hé",
+      "meaning": "hộp",
+      "exampleSentence": "我买了一盒牛奶。 (Tôi đã mua một hộp sữa.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30few8dm6ztzoev9a",
+      "chinese": "盘",
+      "pinyin": "pán",
+      "meaning": "đĩa",
+      "exampleSentence": "我吃了两盘饺子。 (Tôi đã ăn hai đĩa bánh bao.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fbz8dm6aob9hcsc",
+      "chinese": "眼睛",
+      "pinyin": "yǎnjing",
+      "meaning": "mắt",
+      "exampleSentence": "他的眼睛很大。 (Mắt của anh ấy rất to.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fdm8dm6cghbjtez",
+      "chinese": "眼镜",
+      "pinyin": "yǎnjìng",
+      "meaning": "kính mắt",
+      "exampleSentence": "我的眼镜摔坏了，需要买新的。 (Kính của tôi bị vỡ rồi, cần mua cái mới.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fc68dm6mdjpahi6",
+      "chinese": "着",
+      "pinyin": "zháo",
+      "meaning": "trợ từ kết quả",
+      "exampleSentence": "我找到我的钥匙了。 (Tôi đã tìm thấy chìa khóa của mình rồi.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ffn8dm6scdxzccu",
+      "chinese": "着",
+      "pinyin": "zhe",
+      "meaning": "trợ từ tiếp diễn",
+      "exampleSentence": "他笑着对我说。 (Anh ấy cười và nói với tôi.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f898dm61tevho85",
+      "chinese": "着呢",
+      "pinyin": "zhene",
+      "meaning": "trợ từ mức độ",
+      "exampleSentence": "外面冷着呢，多穿点儿衣服。 (Bên ngoài lạnh lắm đấy, mặc thêm quần áo vào đi.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f888dm6hzlw6dja",
+      "chinese": "着急",
+      "pinyin": "zháojí",
+      "meaning": "lo lắng, vội vã",
+      "exampleSentence": "你别着急，我马上就到。 (Bạn đừng lo lắng/vội vàng, tôi sẽ đến ngay thôi.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f7h8dm6yqi9i8z9",
+      "chinese": "研究",
+      "pinyin": "yánjiū",
+      "meaning": "nghiên cứu",
+      "exampleSentence": "他研究得很认真。 (Anh ấy nghiên cứu rất nghiêm túc.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fb98dm6d8mpmojx",
+      "chinese": "研究生",
+      "pinyin": "yánjiūshēng",
+      "meaning": "học viên cao học",
+      "exampleSentence": "他是一名大学研究生。 (Anh ấy là một nghiên cứu sinh đại học.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f8x8dm6zkzjj3l2",
+      "chinese": "研讨",
+      "pinyin": "yántǎo",
+      "meaning": "nghiên cứu, thảo luận",
+      "exampleSentence": "我们一起研讨这个问题。 (Chúng ta cùng nhau thảo luận vấn đề này.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f8y8dm6wpqinqbs",
+      "chinese": "研讨会",
+      "pinyin": "yántǎohuì",
+      "meaning": "hội thảo, tọa đàm",
+      "exampleSentence": "明天有一个重要的研讨会。 (Ngày mai có một hội thảo quan trọng.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fdi8dm62oguo1g7",
+      "chinese": "碰",
+      "pinyin": "pèng",
+      "meaning": "va chạm",
+      "exampleSentence": "我不小心碰到了桌子。 (Tôi vô tình chạm vào cái bàn.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f8o8dm6hz47mhiv",
+      "chinese": "离婚",
+      "pinyin": "lí hūn",
+      "meaning": "ly hôn, ly dị",
+      "exampleSentence": "他们去年离婚了。 (Họ đã ly hôn vào năm ngoái.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fcj8dm6m8dnrorc",
+      "chinese": "程度",
+      "pinyin": "chéngdù",
+      "meaning": "mức độ",
+      "exampleSentence": "为了提高汉语程度，他努力学习。 (Để nâng cao trình độ tiếng Hán, anh ấy đã nỗ lực học tập.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ffp8dm68o6tzqiu",
+      "chinese": "穿",
+      "pinyin": "chuān",
+      "meaning": "mặc",
+      "exampleSentence": "他今天穿了一件白衬衫。 (Hôm nay anh ấy mặc một chiếc áo sơ mi trắng.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fc78dm6akel41lb",
+      "chinese": "签证",
+      "pinyin": "qiānzhèng",
+      "meaning": "thị thực",
+      "exampleSentence": "我需要办理签证。 (Tôi cần làm visa.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fcz8dm6jw4el9jc",
+      "chinese": "算",
+      "pinyin": "suàn",
+      "meaning": "tính, coi như",
+      "exampleSentence": "这不算什么大问题。 (Đây không phải là vấn đề lớn gì.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fct8dm6s897upga",
+      "chinese": "精神",
+      "pinyin": "jīngshén",
+      "meaning": "tinh thần, sức sống",
+      "exampleSentence": "他今天看起来很有精神。 (Hôm nay anh ấy trông rất có tinh thần.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fal8dm69gqjx8z2",
+      "chinese": "糖",
+      "pinyin": "táng",
+      "meaning": "đường, kẹo",
+      "exampleSentence": "请给我一块糖。 (Làm ơn cho tôi một viên kẹo.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fak8dm6lfvrrf9d",
+      "chinese": "糖葫芦",
+      "pinyin": "tánghúlu",
+      "meaning": "kẹo hồ lô",
+      "exampleSentence": "她喜欢吃糖葫芦。 (Cô ấy thích ăn kẹo hồ lô.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fex8dm6ebnmkuou",
+      "chinese": "累",
+      "pinyin": "lèi",
+      "meaning": "mệt mỏi",
+      "exampleSentence": "我今天工作得很累。 (Hôm nay tôi làm việc rất mệt.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f868dm66urtfmsj",
+      "chinese": "红叶",
+      "pinyin": "hóngyè",
+      "meaning": "lá đỏ",
+      "exampleSentence": "秋天到了，红叶很漂亮。 (Mùa thu đến rồi, lá đỏ rất đẹp.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30feu8dm6noyn1t7b",
+      "chinese": "纸",
+      "pinyin": "zhǐ",
+      "meaning": "giấy",
+      "exampleSentence": "请给我一张纸。 (Xin hãy cho tôi một tờ giấy.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fet8dm6s5erkc6x",
+      "chinese": "纸箱",
+      "pinyin": "zhǐxiāng",
+      "meaning": "thùng giấy",
+      "exampleSentence": "他把书放进纸箱里。 (Anh ấy đặt sách vào trong thùng carton.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fbe8dm69hjceixx",
+      "chinese": "组织",
+      "pinyin": "zǔzhī",
+      "meaning": "tổ chức",
+      "exampleSentence": "学校把春游组织得很好。 (Trường học đã tổ chức chuyến dã ngoại mùa xuân rất tốt.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20fac8dm6agusoj12",
+      "chinese": "细",
+      "pinyin": "xì",
+      "meaning": "mảnh, mịn",
+      "exampleSentence": "她细心地写字。 (Cô ấy viết chữ một cách cẩn thận.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f9x8dm68d8yjfjw",
+      "chinese": "经历",
+      "pinyin": "jīnglì",
+      "meaning": "kinh nghiệm, trải nghiệm",
+      "exampleSentence": "我经历过很多事情。 (Tôi đã trải qua rất nhiều chuyện.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fbh8dm69u5c2tqh",
+      "chinese": "经常",
+      "pinyin": "jīngcháng",
+      "meaning": "thường xuyên",
+      "exampleSentence": "我经常在公园跑步。 (Tôi thường chạy bộ trong công viên.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f808dm6zb6y0yub",
+      "chinese": "经营",
+      "pinyin": "jīngyíng",
+      "meaning": "kinh doanh, điều hành",
+      "exampleSentence": "他把饭店经营得很好。 (Anh ấy kinh doanh nhà hàng rất tốt.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f8z8dm6i9whfvwq",
+      "chinese": "经过",
+      "pinyin": "jīngguò",
+      "meaning": "đi qua, trải qua",
+      "exampleSentence": "经过讨论，我们决定了。 (Sau khi thảo luận, chúng tôi đã quyết định.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f8n8dm66p81fp7l",
+      "chinese": "结婚",
+      "pinyin": "jié hūn",
+      "meaning": "kết hôn, cưới",
+      "exampleSentence": "他们准备明年结婚。 (Họ chuẩn bị kết hôn vào năm tới.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30ff08dm6w0vganki",
+      "chinese": "维修",
+      "pinyin": "wéixiū",
+      "meaning": "sửa chữa, bảo trì",
+      "exampleSentence": "电梯正在维修中。 (Thang máy đang được bảo trì.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f7j8dm6g70bs6vv",
+      "chinese": "老",
+      "pinyin": "lǎo",
+      "meaning": "già, cũ",
+      "exampleSentence": "这是一件很老的衣服。 (Đây là một bộ quần áo rất cũ.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fbv8dm69hgdqqay",
+      "chinese": "老外",
+      "pinyin": "lǎowài",
+      "meaning": "người nước ngoài",
+      "exampleSentence": "很多老外喜欢吃中国菜。 (Nhiều người nước ngoài thích ăn món ăn Trung Quốc.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fbf8dm64yjtj6go",
+      "chinese": "老板",
+      "pinyin": "lǎobǎn",
+      "meaning": "ông chủ",
+      "exampleSentence": "我们老板对员工很好。 (Ông chủ của chúng tôi rất tốt với nhân viên.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20fa58dm6v572pfx6",
+      "chinese": "脉",
+      "pinyin": "mài",
+      "meaning": "mạch",
+      "exampleSentence": "医生在给他摸脉。 (Bác sĩ đang bắt mạch cho anh ấy.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fbs8dm60jmnfqtf",
+      "chinese": "自由",
+      "pinyin": "zìyóu",
+      "meaning": "tự do",
+      "exampleSentence": "你可以自由选择。 (Bạn có thể tự do lựa chọn.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20fa18dm6104uewty",
+      "chinese": "苦",
+      "pinyin": "kǔ",
+      "meaning": "đắng",
+      "exampleSentence": "中药的味道有点儿苦。 (Vị thuốc Bắc hơi đắng.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20fa68dm6qni38dt6",
+      "chinese": "药方",
+      "pinyin": "yàofāng",
+      "meaning": "đơn thuốc",
+      "exampleSentence": "医生给我开了药方。 (Bác sĩ đã kê đơn thuốc cho tôi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fcx8dm6mw2nh1vs",
+      "chinese": "营业",
+      "pinyin": "yíngyè",
+      "meaning": "kinh doanh, mở cửa",
+      "exampleSentence": "这家商店正在营业。 (Cửa hàng này đang mở cửa.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f858dm6yeywk541",
+      "chinese": "落",
+      "pinyin": "luò",
+      "meaning": "rơi, rụng",
+      "exampleSentence": "秋天，树叶一片片地落下来。 (Mùa thu, lá cây rơi từng chiếc một.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fcf8dm60doh1gt2",
+      "chinese": "落",
+      "pinyin": "là",
+      "meaning": "để quên",
+      "exampleSentence": "他把书落在家里了。 (Anh ấy đã để quên sách ở nhà.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f8a8dm69xi6jefu",
+      "chinese": "表",
+      "pinyin": "biǎo",
+      "meaning": "đồng hồ, bảng",
+      "exampleSentence": "我把表放在桌子上了。 (Tôi đã đặt đồng hồ lên bàn rồi.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30ffr8dm6u50bsatv",
+      "chinese": "裙子",
+      "pinyin": "qúnzi",
+      "meaning": "váy",
+      "exampleSentence": "她喜欢穿漂亮的裙子。 (Cô ấy thích mặc những chiếc váy đẹp.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fb08dm67rary0kb",
+      "chinese": "西安",
+      "pinyin": "Xī'ān",
+      "meaning": "Tây An",
+      "exampleSentence": "西安有很多历史。 (Tây An có rất nhiều lịch sử.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30ffq8dm6wav8vavr",
+      "chinese": "西服",
+      "pinyin": "xīfú",
+      "meaning": "vest; âu phục",
+      "exampleSentence": "他穿着一套西服。 (Anh ấy đang mặc một bộ vest.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f9o8dm6wxg0jvyt",
+      "chinese": "要求",
+      "pinyin": "yāoqiú",
+      "meaning": "yêu cầu",
+      "exampleSentence": "老师要求我们认真学习。 (Giáo viên yêu cầu chúng tôi học tập nghiêm túc.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fdx8dm6h2rj8d4f",
+      "chinese": "规则",
+      "pinyin": "guīzé",
+      "meaning": "quy tắc",
+      "exampleSentence": "我们都要遵守交通规则。 (Chúng ta đều phải tuân thủ luật giao thông.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30ffz8dm6hv7o39w9",
+      "chinese": "讲话",
+      "pinyin": "jiǎng huà",
+      "meaning": "nói chuyện, phát biểu",
+      "exampleSentence": "老师正在讲话。 (Giáo viên đang nói chuyện.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f8e8dm6pbeje27q",
+      "chinese": "该",
+      "pinyin": "gāi",
+      "meaning": "nên, phải",
+      "exampleSentence": "我们该出发了，不然会迟到。 (Chúng ta nên xuất phát rồi, nếu không sẽ bị muộn.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fcu8dm64dzwnvzj",
+      "chinese": "贴",
+      "pinyin": "tiē",
+      "meaning": "dán, dán lên",
+      "exampleSentence": "请把照片贴在这里。 (Xin hãy dán ảnh vào đây.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f9w8dm6mjhhpmfi",
+      "chinese": "赵",
+      "pinyin": "Zhào",
+      "meaning": "họ Triệu",
+      "exampleSentence": "赵老师是我的老师。 (Thầy Triệu là giáo viên của tôi.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fe48dm6q5eb1g9i",
+      "chinese": "赶快",
+      "pinyin": "gǎnkuài",
+      "meaning": "mau lên, nhanh chóng",
+      "exampleSentence": "天气要变冷了，你赶快多穿衣服。 (Trời sắp trở lạnh rồi, bạn mau mặc thêm quần áo đi.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30fdj8dm6vokv6bin",
+      "chinese": "起",
+      "pinyin": "qǐ",
+      "meaning": "vụ, lần",
+      "exampleSentence": "昨天发生了一起交通事故。 (Hôm qua đã xảy ra một vụ tai nạn giao thông.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t30ffa8dm6tej1e3ps",
+      "chinese": "起来",
+      "pinyin": "qǐlai",
+      "meaning": "dậy, lên",
+      "exampleSentence": "大家都站起来欢迎他。 (Mọi người đều đứng dậy chào đón anh ấy.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f988dm6atucs3d5",
+      "chinese": "趟",
+      "pinyin": "tàng",
+      "meaning": "chuyến; lượt",
+      "exampleSentence": "我今天去了趟超市。 (Hôm nay tôi đã đi siêu thị một chuyến.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f968dm6phtrmmvq",
+      "chinese": "辛苦",
+      "pinyin": "xīnkǔ",
+      "meaning": "vất vả",
+      "exampleSentence": "他每天工作得很辛苦。 (Anh ấy làm việc rất vất vả mỗi ngày.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fd48dm6ae4fmkem",
+      "chinese": "辞职",
+      "pinyin": "cí zhí",
+      "meaning": "từ chức",
+      "exampleSentence": "她因为工作太累而辞职了。 (Cô ấy đã nghỉ việc vì công việc quá mệt mỏi.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t20f9y8dm64yv8el7i",
+      "chinese": "过",
+      "pinyin": "guò",
+      "meaning": "trợ từ kinh nghiệm",
+      "exampleSentence": "我吃过这个菜。 (Tôi đã ăn món này rồi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f618dm6nodh759y",
+      "chinese": "过去",
+      "pinyin": "guòqù",
+      "meaning": "quá khứ",
+      "exampleSentence": "过去这里有很多老房子。 (Trước đây ở đây có rất nhiều nhà cũ.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f938dm6zat8lszt",
+      "chinese": "过去",
+      "pinyin": "guòqu",
+      "meaning": "đi qua",
+      "exampleSentence": "他向老师走了过去。 (Anh ấy đi về phía giáo viên.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f948dm6s9upowwi",
+      "chinese": "过来",
+      "pinyin": "guòlai",
+      "meaning": "lại đây",
+      "exampleSentence": "请你过来帮我一下。 (Xin bạn lại đây giúp tôi một chút.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f5u8dm6y4x68sd6",
+      "chinese": "还",
+      "pinyin": "hái",
+      "meaning": "vẫn, còn",
+      "exampleSentence": "他还没吃晚饭呢。 (Anh ấy vẫn chưa ăn tối.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fav8dm647wzv68l",
+      "chinese": "还",
+      "pinyin": "huán",
+      "meaning": "còn, lại",
+      "exampleSentence": "请把书还给我。 (Xin hãy trả sách lại cho tôi.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f8s8dm6c8voaizo",
+      "chinese": "这样",
+      "pinyin": "zhèyàng",
+      "meaning": "như thế này",
+      "exampleSentence": "这样做可以节省时间。 (Làm như vậy có thể tiết kiệm thời gian.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fem8dm6ilj4x2w6",
+      "chinese": "这里",
+      "pinyin": "zhèli",
+      "meaning": "đây, chỗ này",
+      "exampleSentence": "这里的天气很好。 (Thời tiết ở đây rất tốt.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fe88dm6fvrlxb2y",
+      "chinese": "进去",
+      "pinyin": "jìnqu",
+      "meaning": "đi vào, vào trong",
+      "exampleSentence": "门开了，请大家赶快进去。 (Cửa mở rồi, mọi người mau vào đi.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f8g8dm6fqe81a4m",
+      "chinese": "迟到",
+      "pinyin": "chídào",
+      "meaning": "đến muộn",
+      "exampleSentence": "他最近越来越爱迟到。 (Gần đây anh ấy càng ngày càng thích đi muộn.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f6j8dm6qrq189zh",
+      "chinese": "迷",
+      "pinyin": "mí",
+      "meaning": "người hâm mộ, say mê",
+      "exampleSentence": "他是一个足球迷。 (Anh ấy là một người hâm mộ bóng đá.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t20f8u8dm611ksj3c8",
+      "chinese": "送",
+      "pinyin": "sòng",
+      "meaning": "gửi, đưa, tiễn",
+      "exampleSentence": "我送他一个礼物。 (Tôi tặng anh ấy một món quà.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30feh8dm61sdmi9ih",
+      "chinese": "选",
+      "pinyin": "xuǎn",
+      "meaning": "chọn, lựa",
+      "exampleSentence": "我选了一个红色的杯子。 (Tôi đã chọn một cái cốc màu đỏ.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fcv8dm67wy6mkws",
+      "chinese": "通知",
+      "pinyin": "tōngzhī",
+      "meaning": "thông báo, báo",
+      "exampleSentence": "学校通知我们开会。 (Trường học thông báo cho chúng tôi về cuộc họp.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30fdy8dm6kdswl43i",
+      "chinese": "造成",
+      "pinyin": "zàochéng",
+      "meaning": "gây ra",
+      "exampleSentence": "大雨造成了交通堵塞。 (Mưa lớn đã gây ra tắc nghẽn giao thông.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f6w8dm6u4ld3fte",
+      "chinese": "遥远",
+      "pinyin": "yáoyuǎn",
+      "meaning": "xa xôi",
+      "exampleSentence": "那是一个遥远的地方。 (Đó là một nơi xa xôi.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fdw8dm6u76ankcf",
+      "chinese": "遵守",
+      "pinyin": "zūnshǒu",
+      "meaning": "tuân thủ",
+      "exampleSentence": "我们应该遵守交通规则。 (Chúng ta nên tuân thủ luật giao thông.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f7x8dm6yl0ehdw0",
+      "chinese": "避暑",
+      "pinyin": "bì shǔ",
+      "meaning": "tránh nóng",
+      "exampleSentence": "很多人夏天都来这里避暑。 (Nhiều người đến đây tránh nóng vào mùa hè.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f8t8dm6re3odmtg",
+      "chinese": "那样",
+      "pinyin": "nàyàng",
+      "meaning": "như thế đó",
+      "exampleSentence": "不要那样说话。 (Đừng nói chuyện như vậy.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fen8dm69rztafj8",
+      "chinese": "那里",
+      "pinyin": "nàli",
+      "meaning": "đó, chỗ đó",
+      "exampleSentence": "那里有一个小商店。 (Ở đó có một cửa hàng nhỏ.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20fa88dm61fzmkpcq",
+      "chinese": "针灸",
+      "pinyin": "zhēnjiǔ",
+      "meaning": "châm cứu",
+      "exampleSentence": "针灸是一种中医治疗。 (Châm cứu là một phương pháp điều trị Đông y.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fao8dm64wum5ti6",
+      "chinese": "钢琴",
+      "pinyin": "gāngqín",
+      "meaning": "đàn piano",
+      "exampleSentence": "我想学弹钢琴。 (Tôi muốn học chơi đàn piano.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30ff68dm68dce25g5",
+      "chinese": "钥匙",
+      "pinyin": "yàoshi",
+      "meaning": "chìa khóa",
+      "exampleSentence": "我把钥匙放在桌子上了。 (Tôi đã đặt chìa khóa lên bàn.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30fbo8dm6fcx1h0h4",
+      "chinese": "铁路",
+      "pinyin": "tiělù",
+      "meaning": "đường sắt",
+      "exampleSentence": "这条铁路通向北京。 (Tuyến đường sắt này dẫn đến Bắc Kinh.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t30fco8dm66a3y1rcn",
+      "chinese": "锦标赛",
+      "pinyin": "jǐnbiāosài",
+      "meaning": "giải vô địch",
+      "exampleSentence": "为了赢得锦标赛，他们每天都训练。 (Để giành chiến thắng giải vô địch, họ luyện tập mỗi ngày.)",
+      "notes": "我的护照你找到了没有"
+    },
+    {
+      "id": "cmqvh89t30ffj8dm6wdzow3qx",
+      "chinese": "长",
+      "pinyin": "zhǎng",
+      "meaning": "dài; cao",
+      "exampleSentence": "他长高了很多。 (Anh ấy đã cao lên rất nhiều.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fb48dm6n8hmldtr",
+      "chinese": "长城",
+      "pinyin": "Chángchéng",
+      "meaning": "Vạn Lý Trường Thành",
+      "exampleSentence": "很多人都想去长城看看。 (Rất nhiều người muốn đi Vạn Lý Trường Thành xem thử.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f958dm682dkvm5g",
+      "chinese": "门口",
+      "pinyin": "ménkǒu",
+      "meaning": "cửa ra vào",
+      "exampleSentence": "他在门口等你。 (Anh ấy đang đợi bạn ở cửa.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fdd8dm6js9409nf",
+      "chinese": "闭",
+      "pinyin": "bì",
+      "meaning": "đóng",
+      "exampleSentence": "请闭上眼睛。 (Xin hãy nhắm mắt lại.)",
+      "notes": "我的眼镜摔坏了"
+    },
+    {
+      "id": "cmqvh89t20f918dm6c1jd7nwj",
+      "chinese": "问好",
+      "pinyin": "wèn hǎo",
+      "meaning": "chào hỏi",
+      "exampleSentence": "请你替我向你父母问好。 (Xin bạn thay tôi gửi lời hỏi thăm đến bố mẹ bạn.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f778dm6xguayyid",
+      "chinese": "雪",
+      "pinyin": "xuě",
+      "meaning": "tuyết",
+      "exampleSentence": "今天的雪下得很大。 (Tuyết hôm nay rơi rất nhiều.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fbg8dm6n5satb6p",
+      "chinese": "需要",
+      "pinyin": "xūyào",
+      "meaning": "cần",
+      "exampleSentence": "你还需要什么吗？ (Bạn còn cần gì nữa không?)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f7z8dm66333ubkj",
+      "chinese": "靠",
+      "pinyin": "kào",
+      "meaning": "dựa vào, tựa",
+      "exampleSentence": "他靠自己的努力获得了成功。 (Anh ấy đã thành công nhờ nỗ lực của bản thân.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t30fel8dm6ehh3ffob",
+      "chinese": "音像",
+      "pinyin": "yīnxiàng",
+      "meaning": "âm thanh hình ảnh",
+      "exampleSentence": "这家音像店很大。 (Cửa hàng băng đĩa này rất lớn.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f6a8dm6bka4yu5i",
+      "chinese": "预报",
+      "pinyin": "yùbào",
+      "meaning": "dự báo",
+      "exampleSentence": "天气预报说明天有雨。 (Dự báo thời tiết nói ngày mai có mưa.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t40fgb8dm6i1rgrdhc",
+      "chinese": "领带",
+      "pinyin": "lǐngdài",
+      "meaning": "cà vạt",
+      "exampleSentence": "他喜欢打领带。 (Anh ấy thích đeo cà vạt.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t30fb28dm6m941l3a5",
+      "chinese": "颐和园",
+      "pinyin": "Yíhéyuán",
+      "meaning": "Cung điện Mùa Hè",
+      "exampleSentence": "颐和园的景色越来越美了。 (Cảnh sắc của Di Hòa Viên ngày càng đẹp hơn.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t20f758dm664vgsyhc",
+      "chinese": "风",
+      "pinyin": "fēng",
+      "meaning": "gió",
+      "exampleSentence": "今天风很大，很冷。 (Hôm nay gió rất to, rất lạnh.)",
+      "notes": "我们那儿的冬天跟北京一样冷"
+    },
+    {
+      "id": "cmqvh89t30fbp8dm6o4zn0gvh",
+      "chinese": "风光",
+      "pinyin": "fēngguāng",
+      "meaning": "phong cảnh",
+      "exampleSentence": "我们去看看那里的风光吧。 (Chúng ta hãy đi xem phong cảnh ở đó đi.)",
+      "notes": "我是跟旅游团一起来的"
+    },
+    {
+      "id": "cmqvh89t20f7s8dm6shbq63hb",
+      "chinese": "风景",
+      "pinyin": "fēngjǐng",
+      "meaning": "phong cảnh",
+      "exampleSentence": "这里的风景非常美。 (Phong cảnh ở đây rất đẹp.)",
+      "notes": "冬天快要到了"
+    },
+    {
+      "id": "cmqvh89t20f6i8dm6uo1x6r71",
+      "chinese": "饭店",
+      "pinyin": "fàndiàn",
+      "meaning": "khách sạn, nhà hàng",
+      "exampleSentence": "我们去饭店吃饭吧。 (Chúng ta đi nhà hàng ăn cơm đi.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30fev8dm6h8w4oi57",
+      "chinese": "饭馆",
+      "pinyin": "fànguǎn",
+      "meaning": "nhà hàng",
+      "exampleSentence": "这家饭馆的菜很好吃。 (Món ăn của nhà hàng này rất ngon.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t20f9v8dm6d0lb06k6",
+      "chinese": "香港",
+      "pinyin": "Xiānggǎng",
+      "meaning": "Hồng Kông",
+      "exampleSentence": "香港是一个大城市。 (Hồng Kông là một thành phố lớn.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f9b8dm6w4ibdn46",
+      "chinese": "马上",
+      "pinyin": "mǎshàng",
+      "meaning": "ngay lập tức",
+      "exampleSentence": "请你马上过来。 (Xin bạn hãy đến ngay lập tức.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t20f6c8dm6mk9vwr37",
+      "chinese": "高",
+      "pinyin": "gāo",
+      "meaning": "cao",
+      "exampleSentence": "他的个子比我高。 (Anh ấy cao hơn tôi.)",
+      "notes": "我比你更喜欢音乐"
+    },
+    {
+      "id": "cmqvh89t30ffe8dm6wn1kvlft",
+      "chinese": "鲁迅",
+      "pinyin": "Lǔ Xùn",
+      "meaning": "Lỗ Tấn",
+      "exampleSentence": "鲁迅是中国很有名的作家。 (Lỗ Tấn là một nhà văn rất nổi tiếng của Trung Quốc.)",
+      "notes": "钥匙忘拔下来了"
+    },
+    {
+      "id": "cmqvh89t30ffy8dm64i8xhfia",
+      "chinese": "麦克风",
+      "pinyin": "màikèfēng",
+      "meaning": "micro",
+      "exampleSentence": "请用麦克风讲话。 (Xin hãy nói vào micrô.)",
+      "notes": "会议厅的门开着呢"
+    },
+    {
+      "id": "cmqvh89t20f978dm63vfwiuzo",
+      "chinese": "麻烦",
+      "pinyin": "máfán",
+      "meaning": "phiền phức",
+      "exampleSentence": "麻烦你开一下门。 (Làm ơn mở cửa giúp tôi.)",
+      "notes": "快上来吧，要开车了"
+    },
+    {
+      "id": "cmqvh89t30fb58dm61eb7538l",
+      "chinese": "黄河",
+      "pinyin": "Huáng Hé",
+      "meaning": "Sông Hoàng Hà",
+      "exampleSentence": "黄河水越来越黄了。 (Nước sông Hoàng Hà ngày càng vàng hơn.)",
+      "notes": "我听过钢琴协奏曲《黄河》"
+    },
+    {
+      "id": "cmqvh89t30fbx8dm6x5vfw42l",
+      "chinese": "鼻子",
+      "pinyin": "bízi",
+      "meaning": "mũi",
+      "exampleSentence": "她的鼻子很高。 (Mũi của cô ấy rất cao.)",
+      "notes": "我是跟旅游团一起来的"
+    }
+  ]
+}
