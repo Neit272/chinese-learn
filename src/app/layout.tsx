@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { ColorSchemeScript, MantineProvider, createTheme, AppShell } from "@mantine/core";
+import { ColorSchemeScript, MantineProvider, createTheme, AppShell, AppShellMain } from "@mantine/core";
 import { QueryProvider } from "@/lib/query";
 import { BottomNav } from "@/components/layout/bottom-nav";
 import { PageTransition } from "@/components/page-transition";
@@ -42,7 +42,9 @@ export default function RootLayout({
         <MantineProvider theme={theme} defaultColorScheme="light">
           <QueryProvider>
             <AppShell footer={{ height: 64 }} padding="md">
-              <PageTransition>{children}</PageTransition>
+              <AppShellMain>
+                <PageTransition>{children}</PageTransition>
+              </AppShellMain>
               <BottomNav />
             </AppShell>
           </QueryProvider>

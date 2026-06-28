@@ -4,7 +4,7 @@ import { useState, useRef, useEffect, useCallback, useMemo } from "react";
 import { useRouter } from "next/navigation";
 import { Container, Title, Text, Button, Group, Card, Progress, Badge } from "@mantine/core";
 import { useMantineColorScheme } from "@mantine/core";
-import { IconRotate, IconPlayerPlay, IconCheck, IconX, IconArrowLeft, IconArrowRight } from "@tabler/icons-react";
+import { IconRotate, IconPlayerPlay, IconArrowLeft, IconArrowRight } from "@tabler/icons-react";
 import HanziWriter from "hanzi-writer";
 
 interface CardItem {
@@ -60,8 +60,8 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
 
   const colors = useMemo(
     () => isDark
-      ? { strokeColor: "#e64980", drawingColor: "#e64980", highlightColor: "#e64980", outlineColor: "#f49bb3" }
-      : { strokeColor: "#333", drawingColor: "#000", highlightColor: "#e64980", outlineColor: "#CCC" },
+      ? { strokeColor: "#e64980", drawingColor: "#e64980", highlightColor: "#e03131", outlineColor: "#f49bb3" }
+      : { strokeColor: "#333", drawingColor: "#000", highlightColor: "#e03131", outlineColor: "#CCC" },
     [isDark]
   );
 
@@ -70,6 +70,7 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
     writerRef.current.quiz({
       showHintAfterMisses: 2,
       highlightOnComplete: true,
+      highlightCompleteColor: "#51cf66",
       leniency: 1.5,
       onComplete: (summary) => {
         const passed = summary.totalMistakes <= 3;
@@ -173,10 +174,12 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
   };
 
   const handlePrevChar = () => {
+    setFeedback(null);
     if (charIndex > 0) setCharIndex((i) => i - 1);
   };
 
   const handleNextChar = () => {
+    setFeedback(null);
     if (charIndex < chars.length - 1) {
       setCharIndex((i) => i + 1);
     } else if (cardIndex >= cards.length - 1) {
@@ -238,7 +241,7 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
   }
 
   return (
-    <Container size="sm" py="lg">
+    <Container size="sm" py="lg" pb={100}>
       <Group justify="space-between" mb="md">
         <Button
           variant="subtle"
@@ -275,7 +278,10 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
           ))}
         </Group>
         <Text size="sm" c="dimmed">
-          {card.pinyin} — {card.meaning}
+          {card.pinyin}
+        </Text>
+        <Text size="sm" c="dimmed">
+          {card.meaning}
         </Text>
         {chars.length > 1 && (
           <Badge size="sm" color="pink" variant="light" mt="xs">
@@ -319,28 +325,6 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
           Viết lại
         </Button>
       </Group>
-
-      {feedback === "correct" && (
-        <Card withBorder radius="md" p="sm" mb="sm" bg="green.0" bd="green.6">
-          <Group gap="xs">
-            <IconCheck size={18} color="var(--mantine-color-green-6)" />
-            <Text c="green.7" fw={500}>
-              Đúng!
-            </Text>
-          </Group>
-        </Card>
-      )}
-
-      {feedback === "wrong" && (
-        <Card withBorder radius="md" p="sm" mb="sm" bg="red.0" bd="red.6">
-          <Group gap="xs">
-            <IconX size={18} color="var(--mantine-color-red-6)" />
-            <Text c="red.7" fw={500}>
-              Chưa đúng, thử lại thẻ sau.
-            </Text>
-          </Group>
-        </Card>
-      )}
 
       {feedback && (
         <Group mt="md">

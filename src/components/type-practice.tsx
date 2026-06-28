@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import { Container, Title, Text, Button, Group, Card, Progress, TextInput } from "@mantine/core";
-import { IconRotate, IconCheck, IconX, IconArrowRight } from "@tabler/icons-react";
+import { IconRotate, IconArrowRight } from "@tabler/icons-react";
 
 interface CardItem {
   id: string;
@@ -36,7 +36,7 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
   const [cards, setCards] = useState<CardItem[]>(deck.cards);
   const [index, setIndex] = useState(0);
   const [input, setInput] = useState("");
-  const [result, setResult] = useState<"correct" | "wrong" | null>(null);
+  const [inputState, setInputState] = useState<"idle" | "correct" | "wrong">("idle");
   const [score, setScore] = useState(0);
   const [done, setDone] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -51,14 +51,19 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
   const card = cards[index];
 
   const handleCheck = () => {
-    if (result || !card) return;
+    if (inputState !== "idle" || !card) return;
     const isCorrect = normalize(input) === normalize(card.chinese);
-    setResult(isCorrect ? "correct" : "wrong");
-    if (isCorrect) setScore((s) => s + 1);
+    if (isCorrect) {
+      setInputState("correct");
+      setScore((s) => s + 1);
+    } else {
+      setInput(card.chinese);
+      setInputState("wrong");
+    }
   };
 
   const handleNext = () => {
-    setResult(null);
+    setInputState("idle");
     setInput("");
     if (index >= cards.length - 1) {
       setDone(true);
@@ -156,37 +161,32 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
         onChange={(e) => setInput(e.currentTarget.value)}
         onKeyDown={(e) => {
           if (e.key === "Enter") {
-            if (result) handleNext();
+            if (inputState !== "idle") handleNext();
             else handleCheck();
           }
         }}
-        error={result === "wrong"}
-        disabled={!!result}
-        styles={{ input: { textAlign: "center", fontSize: "20px" } }}
+        disabled={inputState !== "idle"}
+        styles={{
+          input: {
+            textAlign: "center",
+            fontSize: "24px",
+            fontWeight: 700,
+            borderColor: inputState === "correct"
+              ? "var(--mantine-color-green-6)"
+              : inputState === "wrong"
+              ? "var(--mantine-color-red-6)"
+              : undefined,
+            color: inputState === "correct"
+              ? "var(--mantine-color-green-6)"
+              : inputState === "wrong"
+              ? "var(--mantine-color-red-6)"
+              : undefined,
+          },
+        }}
         mb="sm"
       />
 
-      {result === "correct" && (
-        <Card withBorder radius="md" p="sm" mb="sm" bg="green.0" bd="green.6">
-          <Group gap="xs">
-            <IconCheck size={18} color="var(--mantine-color-green-6)" />
-            <Text c="green.7" fw={500}>Đúng!</Text>
-          </Group>
-        </Card>
-      )}
-
-      {result === "wrong" && (
-        <Card withBorder radius="md" p="sm" mb="sm" bg="red.0" bd="red.6">
-          <Group gap="xs">
-            <IconX size={18} color="var(--mantine-color-red-6)" />
-            <Text c="red.7" fw={500}>
-              Sai. Đáp án: <strong>{card.chinese}</strong>
-            </Text>
-          </Group>
-        </Card>
-      )}
-
-      {result && (
+      {inputState !== "idle" && (
         <Button
           fullWidth
           mt="md"
@@ -197,7 +197,7 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
         </Button>
       )}
 
-      {!result && (
+      {inputState === "idle" && (
         <Button fullWidth mt="md" onClick={handleCheck}>
           Kiểm tra
         </Button>
