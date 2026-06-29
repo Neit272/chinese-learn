@@ -2,8 +2,9 @@
 
 import { useState, useRef, useEffect } from "react";
 import { useRouter } from "next/navigation";
-import { Container, Title, Text, Button, Group, Card, Progress, TextInput } from "@mantine/core";
-import { IconRotate, IconArrowRight } from "@tabler/icons-react";
+import { Container, Title, Text, Button, Group, Card, Progress, TextInput, ActionIcon } from "@mantine/core";
+import { IconRotate, IconArrowRight, IconVolume } from "@tabler/icons-react";
+import { useAudio } from "@/hooks/use-audio";
 
 interface CardItem {
   id: string;
@@ -33,6 +34,7 @@ function normalize(str: string): string {
 
 export function TypePractice({ deck }: { deck: DeckItem }) {
   const router = useRouter();
+  const { playWord } = useAudio();
   const [cards, setCards] = useState<CardItem[]>(deck.cards);
   const [index, setIndex] = useState(0);
   const [input, setInput] = useState("");
@@ -145,9 +147,19 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
       />
 
       <Card withBorder radius="lg" padding="xl" mb="lg" ta="center">
-        <Text size="lg" fw={500} mb={4}>
-          {card.meaning}
-        </Text>
+        <Group justify="center" gap="xs" mb={4}>
+          <Text size="lg" fw={500}>
+            {card.meaning}
+          </Text>
+          <ActionIcon
+            variant="subtle"
+            color="pink"
+            size="sm"
+            onClick={() => playWord(card.chinese)}
+          >
+            <IconVolume size={16} />
+          </ActionIcon>
+        </Group>
         <Text size="sm" c="dimmed">
           {card.pinyin}
         </Text>

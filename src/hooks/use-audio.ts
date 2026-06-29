@@ -26,7 +26,7 @@ export function useAudio() {
   }, []);
 
   const playWord = useCallback(
-    (word: string, gender: "male" | "female" = "male") => {
+    (word: string, gender: "male" | "female" = "female") => {
       const entry = audioMap[word];
       const filename = entry?.[gender];
       if (filename) {
