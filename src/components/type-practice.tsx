@@ -147,22 +147,27 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
       />
 
       <Card withBorder radius="lg" padding="xl" mb="lg" ta="center">
-        <Group justify="center" gap="xs" mb={4}>
-          <Text size="lg" fw={500}>
-            {card.meaning}
+        <Text size="lg" fw={500} mb={4}>
+          {card.meaning}
+        </Text>
+        <Text size="sm" c="dimmed" mb={inputState !== "idle" ? "xs" : 0}>
+          {card.pinyin}
+        </Text>
+        {inputState !== "idle" && (
+          <Text fz={28} fw={700} c={inputState === "correct" ? "green.6" : "red.6"} mt="xs">
+            {card.chinese}
           </Text>
+        )}
+        <Group justify="center" mt="xs">
           <ActionIcon
             variant="subtle"
             color="pink"
-            size="sm"
+            size="md"
             onClick={() => playWord(card.chinese)}
           >
-            <IconVolume size={16} />
+            <IconVolume size={18} />
           </ActionIcon>
         </Group>
-        <Text size="sm" c="dimmed">
-          {card.pinyin}
-        </Text>
       </Card>
 
       <TextInput
