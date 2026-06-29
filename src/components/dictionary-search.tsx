@@ -10,9 +10,11 @@ import {
   Drawer,
   Stack,
   Divider,
+  ActionIcon,
 } from "@mantine/core";
-import { IconSearch } from "@tabler/icons-react";
+import { IconSearch, IconVolume } from "@tabler/icons-react";
 import { highlightVocab } from "@/components/highlight-vocab";
+import { useAudio } from "@/hooks/use-audio";
 
 interface CardResult {
   id: string;
@@ -28,6 +30,7 @@ export function DictionarySearch() {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<CardResult[]>([]);
   const [selected, setSelected] = useState<CardResult | null>(null);
+  const { playWord } = useAudio();
 
   useEffect(() => {
     if (!query.trim()) {
@@ -71,9 +74,22 @@ export function DictionarySearch() {
           onClick={() => setSelected(card)}
         >
           <Group justify="space-between" mb={2}>
-            <Text fw={600} size="md">
-              {card.chinese}
-            </Text>
+            <Group gap="xs">
+              <Text fw={600} size="md">
+                {card.chinese}
+              </Text>
+              <ActionIcon
+                variant="subtle"
+                color="pink"
+                size="sm"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  playWord(card.chinese);
+                }}
+              >
+                <IconVolume size={16} />
+              </ActionIcon>
+            </Group>
             <Badge size="xs" variant="light" color="pink">
               {card.deck.name}
             </Badge>
@@ -96,7 +112,19 @@ export function DictionarySearch() {
         onClose={() => setSelected(null)}
         position="bottom"
         size="60%"
-        title={selected?.chinese}
+        title={
+          <Group gap="xs">
+            <Text>{selected?.chinese}</Text>
+            <ActionIcon
+              variant="subtle"
+              color="pink"
+              size="sm"
+              onClick={() => selected && playWord(selected.chinese)}
+            >
+              <IconVolume size={16} />
+            </ActionIcon>
+          </Group>
+        }
       >
         {selected && (
           <Stack gap="sm">

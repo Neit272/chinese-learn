@@ -3,10 +3,11 @@
 import { useState, useRef, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence } from "motion/react";
-import { Container, Text, Button, Progress, Group, Card } from "@mantine/core";
-import { IconArrowLeft, IconArrowRight, IconRotate } from "@tabler/icons-react";
+import { Container, Text, Button, Progress, Group, Card, ActionIcon } from "@mantine/core";
+import { IconArrowLeft, IconArrowRight, IconRotate, IconVolume } from "@tabler/icons-react";
 import { getQualityFromSwipe } from "@/lib/sm2";
 import { highlightVocab } from "@/components/highlight-vocab";
+import { useAudio } from "@/hooks/use-audio";
 
 interface CardItem {
   id: string;
@@ -189,6 +190,8 @@ export function StudySession({ deck }: { deck: DeckItem }) {
     );
   }
 
+  const { playWord } = useAudio();
+
   return (
     <Container size="sm" py="lg">
       <Group justify="space-between" mb="md">
@@ -256,9 +259,22 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                   textAlign: "center",
                 }}
               >
-                <Text fz={36} fw={700}>
-                  {currentCard.chinese}
-                </Text>
+                <Group gap="xs" justify="center" wrap="nowrap">
+                  <Text fz={36} fw={700}>
+                    {currentCard.chinese}
+                  </Text>
+                  <ActionIcon
+                    variant="subtle"
+                    color="pink"
+                    size="lg"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      playWord(currentCard.chinese);
+                    }}
+                  >
+                    <IconVolume size={22} />
+                  </ActionIcon>
+                </Group>
                 <Text size="sm" c="dimmed" mt="xl">
                     Chạm để xem
                 </Text>
@@ -280,9 +296,22 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                   textAlign: "center",
                 }}
               >
-                <Text fz={36} fw={700} mb="sm">
-                  {currentCard.chinese}
-                </Text>
+                <Group gap="xs" justify="center" wrap="nowrap">
+                  <Text fz={36} fw={700}>
+                    {currentCard.chinese}
+                  </Text>
+                  <ActionIcon
+                    variant="subtle"
+                    color="pink"
+                    size="lg"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      playWord(currentCard.chinese);
+                    }}
+                  >
+                    <IconVolume size={22} />
+                  </ActionIcon>
+                </Group>
                 <Text size="lg" c="dimmed" mb={4}>
                   {currentCard.pinyin}
                 </Text>

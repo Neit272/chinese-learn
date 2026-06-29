@@ -70,7 +70,6 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
     writerRef.current.quiz({
       showHintAfterMisses: 2,
       highlightOnComplete: true,
-      highlightCompleteColor: "#51cf66",
       leniency: 1.5,
       onComplete: (summary) => {
         const passed = summary.totalMistakes <= 3;

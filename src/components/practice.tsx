@@ -2,8 +2,9 @@
 
 import { useState, useMemo } from "react";
 import { useRouter } from "next/navigation";
-import { Container, Title, Text, Button, Group, Card, Progress } from "@mantine/core";
-import { IconRotate } from "@tabler/icons-react";
+import { Container, Title, Text, Button, Group, Card, Progress, ActionIcon } from "@mantine/core";
+import { IconRotate, IconVolume } from "@tabler/icons-react";
+import { useAudio } from "@/hooks/use-audio";
 
 interface CardItem {
   id: string;
@@ -29,6 +30,7 @@ function shuffle<T>(arr: T[]): T[] {
 
 export function Practice({ deck }: { deck: DeckItem }) {
   const router = useRouter();
+  const { playWord } = useAudio();
   const [questions] = useState(() => {
     return shuffle(deck.cards).slice(0, Math.min(deck.cards.length, 10));
   });
@@ -141,9 +143,19 @@ export function Practice({ deck }: { deck: DeckItem }) {
         mb="xl"
       />
 
-      <Text ta="center" size="lg" mb="lg">
-        &quot;{question.chinese}&quot; nghĩa là gì?
-      </Text>
+      <Group justify="center" gap="xs" mb="lg">
+        <Text ta="center" size="lg">
+          &quot;{question.chinese}&quot; nghĩa là gì?
+        </Text>
+        <ActionIcon
+          variant="subtle"
+          color="pink"
+          size="lg"
+          onClick={() => playWord(question.chinese)}
+        >
+          <IconVolume size={20} />
+        </ActionIcon>
+      </Group>
 
       {options.map((choice) => (
         <Card

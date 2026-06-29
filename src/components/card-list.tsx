@@ -1,7 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { Card, Text, Group, Drawer, Stack, Divider } from "@mantine/core";
+import { Card, Text, Group, Drawer, Stack, Divider, ActionIcon } from "@mantine/core";
+import { IconVolume } from "@tabler/icons-react";
+import { useAudio } from "@/hooks/use-audio";
 
 interface CardItem {
   id: string;
@@ -14,6 +16,8 @@ interface CardItem {
 
 export function CardList({ cards }: { cards: CardItem[] }) {
   const [selected, setSelected] = useState<CardItem | null>(null);
+
+  const { playWord } = useAudio();
 
   if (cards.length === 0) {
     return (
@@ -37,10 +41,21 @@ export function CardList({ cards }: { cards: CardItem[] }) {
           style={{ cursor: "pointer" }}
           onClick={() => setSelected(card)}
         >
-          <Group gap="xs" wrap="nowrap" align="baseline">
+          <Group gap="xs" wrap="nowrap" align="center">
             <Text fw={600} size="md" style={{ minWidth: 60 }}>
               {card.chinese}
             </Text>
+            <ActionIcon
+              variant="subtle"
+              color="pink"
+              size="sm"
+              onClick={(e) => {
+                e.stopPropagation();
+                playWord(card.chinese);
+              }}
+            >
+              <IconVolume size={16} />
+            </ActionIcon>
             <Text c="dimmed" size="sm" style={{ minWidth: 80 }}>
               {card.pinyin}
             </Text>
@@ -56,7 +71,19 @@ export function CardList({ cards }: { cards: CardItem[] }) {
         onClose={() => setSelected(null)}
         position="bottom"
         size="60%"
-        title={selected?.chinese}
+        title={
+          <Group gap="xs">
+            <Text>{selected?.chinese}</Text>
+            <ActionIcon
+              variant="subtle"
+              color="pink"
+              size="sm"
+              onClick={() => selected && playWord(selected.chinese)}
+            >
+              <IconVolume size={16} />
+            </ActionIcon>
+          </Group>
+        }
       >
         {selected && (
           <Stack gap="sm">
