@@ -180,3 +180,49 @@ When working on this project:
 8. Primary color is `pink` (NOT grape/magenta) — set `theme.primaryColor: 'pink'` in MantineProvider
 9. No emojis anywhere — use `@tabler/icons-react` for all icons
 10. Bottom sheets with Mantine Drawer `position="bottom"` instead of modals
+
+## Baolingo Audio Integration
+
+Audio files from Baolingo.app extracted via public API and stored locally:
+
+| Item | Value |
+|---|---|
+| Cards extracted | 15,531 from 23 decks |
+| Audio files downloaded | 46,588 (46,441 OK, 147 missing) |
+| Storage location | `data/baolingo_audio/phonetics/` and `data/baolingo_audio/examples/` |
+| Word map | `data/baolingo_audio/word_audio_map.json` |
+
+### How to re-extract (if needed)
+```bash
+node download_audio.mjs    # resume download of missing files
+```
+
+To re-extract card data from Baolingo API:
+```bash
+npx playwright install chromium
+node baolingo_extract_inc.mjs   # saves to /tmp/baolingo_extract_*
+```
+
+### Key API endpoints (Baolingo — all public!)
+| Endpoint | Description |
+|---|---|
+| `GET /api/vocabulary/public` | All decks (encrypted) |
+| `GET /api/vocabulary/public/{deckId}/groups` | Groups for a deck (encrypted) |
+| `GET /api/vocabulary/public/{deckId}/groups/{groupId}/cards` | Cards in a group (encrypted) |
+
+### AES Decryption
+- Static AES-256-GCM key (base64): `9WhqeKWE76hZhDdtLY2DsIQjt3gWNmNajMYoiaZbSqk=`
+- IV = first 12 bytes of base64-decoded data; ciphertext = rest
+- Key derivation: HMAC-SHA256 with salt `"parroto.kr.2026.salt.v1"` from secret `ea` matrix
+
+### Audio URL pattern
+```
+https://assets.baolingo.app/decks/{deckId}/audio/phonetics/{cardId}_{gender}_{hash}.mp3
+https://assets.baolingo.app/decks/{deckId}/audio/examples/{cardId}_example_{hash}.mp3
+```
+
+### Audio integration in app
+- `src/hooks/use-audio.ts` — client hook (`playWord()`)
+- `src/app/api/audio/[filename]/route.ts` — serves MP3 from `data/baolingo_audio/`
+- `src/app/api/audio-map/route.ts` — returns word → filename JSON map
+- Speaker buttons (IconVolume) added to: study session, card list, practice quiz, dictionary
