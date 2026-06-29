@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useEffect, useState } from "react";
+import { useAudioPrefs } from "@/hooks/use-audio-prefs";
 
 interface AudioMap {
   [word: string]: { male: string; female: string };
@@ -20,15 +21,17 @@ function loadAudioMap(): Promise<AudioMap> {
 export function useAudio() {
   const [audioMap, setAudioMap] = useState<AudioMap>({});
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const gender = useAudioPrefs((s) => s.gender);
 
   useEffect(() => {
     loadAudioMap().then(setAudioMap);
   }, []);
 
   const playWord = useCallback(
-    (word: string, gender: "male" | "female" = "female") => {
+    (word: string, override?: "male" | "female") => {
+      const g = override ?? gender;
       const entry = audioMap[word];
-      const filename = entry?.[gender];
+      const filename = entry?.[g];
       if (filename) {
         const url = `/api/audio/${filename}`;
         if (audioRef.current) {
@@ -38,7 +41,7 @@ export function useAudio() {
         audioRef.current.play().catch(() => {});
       }
     },
-    [audioMap]
+    [audioMap, gender]
   );
 
   return { playWord, hasAudio: Object.keys(audioMap).length > 0 };

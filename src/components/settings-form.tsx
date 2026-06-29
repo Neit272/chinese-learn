@@ -1,9 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import { Card, TextInput, Slider, Switch, Group, Text, Button } from "@mantine/core";
-import { IconUser, IconCalendarClock, IconMoon } from "@tabler/icons-react";
+import { Card, TextInput, Slider, Switch, Group, Text, Button, SegmentedControl } from "@mantine/core";
+import { IconUser, IconCalendarClock, IconMoon, IconVolume } from "@tabler/icons-react";
 import { useMantineColorScheme } from "@mantine/core";
+import { useAudioPrefs } from "@/hooks/use-audio-prefs";
 
 interface UserData {
   id: string;
@@ -13,6 +14,7 @@ interface UserData {
 
 export function SettingsForm({ user }: { user: UserData | null }) {
   const { colorScheme, setColorScheme } = useMantineColorScheme();
+  const { gender, setGender } = useAudioPrefs();
   const [name, setName] = useState(user?.name ?? "");
   const [limit, setLimit] = useState(user?.newCardLimit ?? 20);
   const [saved, setSaved] = useState(false);
@@ -83,6 +85,25 @@ export function SettingsForm({ user }: { user: UserData | null }) {
             color="pink"
           />
         </Group>
+      </Card>
+
+      <Card withBorder radius="md" padding="md" mb="md">
+        <Group gap="xs" mb="md">
+          <IconVolume size={18} color="var(--mantine-color-pink-5)" />
+          <Text size="sm" fw={500}>
+            Giọng đọc
+          </Text>
+        </Group>
+        <SegmentedControl
+          value={gender}
+          onChange={(v) => setGender(v as "male" | "female")}
+          data={[
+            { value: "male", label: "Nam" },
+            { value: "female", label: "Nữ" },
+          ]}
+          fullWidth
+          color="pink"
+        />
       </Card>
 
       <Button fullWidth color="pink" onClick={handleSave}>
