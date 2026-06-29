@@ -60,8 +60,8 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
 
   const colors = useMemo(
     () => isDark
-      ? { strokeColor: "#e64980", drawingColor: "#e64980", highlightColor: "#e03131", outlineColor: "#f49bb3" }
-      : { strokeColor: "#333", drawingColor: "#000", highlightColor: "#e03131", outlineColor: "#CCC" },
+      ? { strokeColor: "#e64980", drawingColor: "#e64980", highlightColor: "#e03131", highlightCompleteColor: "#51cf66", outlineColor: "#f49bb3" }
+      : { strokeColor: "#333", drawingColor: "#000", highlightColor: "#e03131", highlightCompleteColor: "#51cf66", outlineColor: "#CCC" },
     [isDark]
   );
 
@@ -97,7 +97,7 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
           outlineColor: colors.outlineColor,
           drawingColor: colors.drawingColor,
           highlightColor: colors.highlightColor,
-          highlightCompleteColor: colors.highlightColor,
+          highlightCompleteColor: colors.highlightCompleteColor,
           drawingWidth: 8,
           strokeWidth: 3,
           showCharacter: false,

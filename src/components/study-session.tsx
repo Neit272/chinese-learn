@@ -259,23 +259,23 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                   textAlign: "center",
                 }}
               >
-                <Group gap="xs" justify="center" wrap="nowrap">
-                  <Text fz={36} fw={700}>
-                    {currentCard.chinese}
-                  </Text>
-                  <ActionIcon
-                    variant="subtle"
-                    color="pink"
-                    size="lg"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      playWord(currentCard.chinese);
-                    }}
-                  >
-                    <IconVolume size={22} />
-                  </ActionIcon>
-                </Group>
-                <Text size="sm" c="dimmed" mt="xl">
+                <Text fz={36} fw={700}>
+                  {currentCard.chinese}
+                </Text>
+                <ActionIcon
+                  variant="subtle"
+                  color="pink"
+                  size="lg"
+                  mt={-4}
+                  mb="md"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    playWord(currentCard.chinese);
+                  }}
+                >
+                  <IconVolume size={22} />
+                </ActionIcon>
+                <Text size="sm" c="dimmed">
                     Chạm để xem
                 </Text>
               </Card>
@@ -296,22 +296,22 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                   textAlign: "center",
                 }}
               >
-                <Group gap="xs" justify="center" wrap="nowrap">
-                  <Text fz={36} fw={700}>
-                    {currentCard.chinese}
-                  </Text>
-                  <ActionIcon
-                    variant="subtle"
-                    color="pink"
-                    size="lg"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      playWord(currentCard.chinese);
-                    }}
-                  >
-                    <IconVolume size={22} />
-                  </ActionIcon>
-                </Group>
+                <Text fz={36} fw={700}>
+                  {currentCard.chinese}
+                </Text>
+                <ActionIcon
+                  variant="subtle"
+                  color="pink"
+                  size="lg"
+                  mt={-4}
+                  mb="xs"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    playWord(currentCard.chinese);
+                  }}
+                >
+                  <IconVolume size={22} />
+                </ActionIcon>
                 <Text size="lg" c="dimmed" mb={4}>
                   {currentCard.pinyin}
                 </Text>
