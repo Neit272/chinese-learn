@@ -1,8 +1,9 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { Accordion, Card, Group, Text, Progress, ActionIcon } from "@mantine/core";
+import { Accordion, Card, Group, Text, Progress, ActionIcon, Badge } from "@mantine/core";
 import { IconPlayerPlayFilled } from "@tabler/icons-react";
+import { motion } from "motion/react";
 
 interface DeckItem {
   id: string;
@@ -11,7 +12,11 @@ interface DeckItem {
   hskLevel: string;
   cardCount: number;
   learned: number;
+  dueCount?: number;
 }
+
+const MotionCard = motion.create(Card as any);
+
 
 const GROUP_LABELS: Record<string, string> = {
   HSK_2_0: "HSK 2.0",
@@ -62,7 +67,7 @@ export function DeckList({ decks }: { decks: DeckItem[] }) {
                     : 0;
 
                 return (
-                  <Card
+                  <MotionCard
                     key={deck.id}
                     withBorder
                     radius="md"
@@ -70,36 +75,47 @@ export function DeckList({ decks }: { decks: DeckItem[] }) {
                     padding="md"
                     style={{ cursor: "pointer" }}
                     onClick={() => router.push(`/decks/${deck.id}`)}
+                    whileHover={{ y: -3, scale: 1.01 }}
+                    transition={{ type: "spring", stiffness: 300, damping: 20 }}
                   >
-                    <Group justify="space-between" mb={6}>
+                    <Group justify="space-between" mb={6} wrap="nowrap">
                       <div style={{ flex: 1 }}>
-                        <Text fw={500} size="sm" lineClamp={1}>
-                          {deck.name}
-                        </Text>
-                        {deck.hskLevel && (
-                          <Text size="xs" c="dimmed">
-                            HSK {deck.hskLevel}
+                        <Group gap="xs" align="center" mb={4} wrap="nowrap">
+                          <Text fw={500} size="sm" lineClamp={1}>
+                            {deck.name}
                           </Text>
-                        )}
+                          {deck.hskLevel && (
+                            <Badge color="pink" variant="light" size="xs" radius="sm" style={{ flexShrink: 0 }}>
+                              HSK {deck.hskLevel}
+                            </Badge>
+                          )}
+                        </Group>
                       </div>
-                      <ActionIcon
-                        variant="light"
-                        color="pink"
-                        size="lg"
-                        radius="xl"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          router.push(`/decks/${deck.id}/study`);
-                        }}
-                      >
-                        <IconPlayerPlayFilled size={16} />
-                      </ActionIcon>
+                      <Group gap="xs" wrap="nowrap" style={{ flexShrink: 0 }}>
+                        {deck.dueCount !== undefined && deck.dueCount > 0 && (
+                          <Badge color="red" variant="light" size="xs">
+                            {deck.dueCount} cần ôn
+                          </Badge>
+                        )}
+                        <ActionIcon
+                          variant="light"
+                          color="pink"
+                          size="lg"
+                          radius="xl"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            router.push(`/decks/${deck.id}/study`);
+                          }}
+                        >
+                          <IconPlayerPlayFilled size={16} />
+                        </ActionIcon>
+                      </Group>
                     </Group>
                     <Progress value={pct} color="pink" size="sm" radius="xl" />
                     <Text size="xs" c="dimmed" mt={4}>
                       {deck.learned}/{deck.cardCount} thẻ đã học
                     </Text>
-                  </Card>
+                  </MotionCard>
                 );
               })}
             </Accordion.Panel>

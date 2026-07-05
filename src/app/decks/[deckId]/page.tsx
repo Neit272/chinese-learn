@@ -1,7 +1,6 @@
 import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
-import { Container, Title, Text, Group, TextInput } from "@mantine/core";
-import { IconSearch } from "@tabler/icons-react";
+import { Container, Title, Text, Group } from "@mantine/core";
 import { CardList } from "@/components/card-list";
 import { BackButton, GroupActions, DeckBadge } from "@/components/deck-nav";
 
@@ -51,13 +50,6 @@ export default async function DeckDetailPage({
       <Text size="sm" c="dimmed" mb="md">
         {deck._count.cards} thẻ
       </Text>
-
-      <TextInput
-        placeholder="Tìm thẻ..."
-        leftSection={<IconSearch size={16} />}
-        mb="md"
-        disabled
-      />
 
       <CardList cards={deck.cards} />
     </Container>

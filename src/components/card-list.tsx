@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
-import { Card, Text, Group, Drawer, Stack, Divider, ActionIcon } from "@mantine/core";
-import { IconVolume } from "@tabler/icons-react";
+import { useState, useMemo } from "react";
+import { Card, Text, Group, Drawer, Stack, Divider, ActionIcon, TextInput } from "@mantine/core";
+import { IconVolume, IconSearch } from "@tabler/icons-react";
 import { useAudio } from "@/hooks/use-audio";
 
 interface CardItem {
@@ -16,8 +16,20 @@ interface CardItem {
 
 export function CardList({ cards }: { cards: CardItem[] }) {
   const [selected, setSelected] = useState<CardItem | null>(null);
+  const [search, setSearch] = useState("");
 
   const { playWord } = useAudio();
+
+  const filtered = useMemo(() => {
+    if (!search.trim()) return cards;
+    const q = search.trim().toLowerCase();
+    return cards.filter(
+      (c) =>
+        c.chinese.includes(q) ||
+        c.pinyin.toLowerCase().includes(q) ||
+        c.meaning.toLowerCase().includes(q)
+    );
+  }, [cards, search]);
 
   if (cards.length === 0) {
     return (
@@ -31,7 +43,20 @@ export function CardList({ cards }: { cards: CardItem[] }) {
 
   return (
     <>
-      {cards.map((card) => (
+      <TextInput
+        placeholder="Tìm thẻ..."
+        leftSection={<IconSearch size={16} />}
+        value={search}
+        onChange={(e) => setSearch(e.currentTarget.value)}
+        mb="md"
+      />
+
+      {filtered.length === 0 ? (
+        <Text c="dimmed" ta="center" py="xl" size="sm">
+          Không tìm thấy thẻ nào cho &quot;{search}&quot;
+        </Text>
+      ) : (
+        filtered.map((card) => (
         <Card
           key={card.id}
           withBorder
@@ -64,7 +89,7 @@ export function CardList({ cards }: { cards: CardItem[] }) {
             </Text>
           </Group>
         </Card>
-      ))}
+      )))}
 
       <Drawer
         opened={!!selected}

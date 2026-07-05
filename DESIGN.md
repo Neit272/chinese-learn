@@ -199,7 +199,6 @@
 ```
 
 - Search: debounced, results animate in.
-- Filter chips (multi-select) for HSK level / source deck.
 - Tap result -> bottom sheet: full detail (sentences, source, add-to-deck option).
 - Empty state: "Search for a word" with icon.
 - No results state: "No results found" with suggestion.

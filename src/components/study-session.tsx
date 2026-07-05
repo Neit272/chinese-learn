@@ -1,10 +1,11 @@
 "use client";
 
-import { useState, useRef, useCallback } from "react";
+import { useState, useCallback } from "react";
 import { useRouter } from "next/navigation";
-import { motion, AnimatePresence } from "motion/react";
-import { Container, Text, Button, Progress, Group, Card, ActionIcon } from "@mantine/core";
+import { motion, AnimatePresence, useMotionValue, useTransform, useAnimation } from "motion/react";
+import { Container, Text, Button, Progress, Group, Card, ActionIcon, Stack } from "@mantine/core";
 import { IconArrowLeft, IconArrowRight, IconRotate, IconVolume } from "@tabler/icons-react";
+import { useMediaQuery } from "@mantine/hooks";
 import { getQualityFromSwipe } from "@/lib/sm2";
 import { highlightVocab } from "@/components/highlight-vocab";
 import { useAudio } from "@/hooks/use-audio";
@@ -39,15 +40,33 @@ export function StudySession({ deck }: { deck: DeckItem }) {
   const [flipped, setFlipped] = useState(false);
   const [completed, setCompleted] = useState(false);
   const [stats, setStats] = useState({ correct: 0, total: 0 });
-  const [transitioning, setTransitioning] = useState(false);
 
   const currentCard = queue[currentIndex];
   const totalCards = queue.length + stats.total;
   const doneCards = stats.total;
 
-  const pointerRef = useRef({ startX: 0, dragging: false });
-  const flipRef = useRef<HTMLDivElement>(null);
-  const wasDraggedRef = useRef(false);
+  const isTablet = useMediaQuery("(min-width: 768px)");
+
+  // Framer Motion Drag values
+  const x = useMotionValue(0);
+  const controls = useAnimation();
+
+  const rotate = useTransform(x, [-200, 200], [-15, 15]);
+  const opacity = useTransform(x, [-200, -150, 0, 150, 200], [0.5, 0.9, 1, 0.9, 0.5]);
+
+  // Ánh sáng màu nền động theo cử chỉ kéo (đỏ hồng bên trái, xanh lá bên phải)
+  const bgGlow = useTransform(
+    x,
+    [-150, 0, 150],
+    [
+      "rgba(250, 82, 82, 0.15)", // Đỏ nhạt khi kéo sang trái
+      "rgba(0, 0, 0, 0)",        // Trong suốt ở giữa
+      "rgba(64, 192, 87, 0.15)"  // Xanh lá nhạt khi kéo sang phải
+    ]
+  );
+
+  const rightIndicatorOpacity = useTransform(x, [30, 100], [0, 1]); // Đã thuộc (kéo sang phải)
+  const leftIndicatorOpacity = useTransform(x, [-100, -30], [1, 0]); // Chưa thuộc (kéo sang trái)
 
   const handleReview = useCallback(
     (direction: "left" | "right") => {
@@ -79,62 +98,41 @@ export function StudySession({ deck }: { deck: DeckItem }) {
     [currentCard, currentIndex, queue.length, deck.id]
   );
 
-  const animateOut = useCallback(
-    (direction: "left" | "right", duration = 180) => {
-      if (transitioning || !flipRef.current) return;
-      setTransitioning(true);
-      const tx = direction === "right" ? "100%" : "-100%";
-      flipRef.current.style.transform = `translateX(${tx})`;
-      flipRef.current.style.opacity = "0";
-      flipRef.current.style.transition = `transform ${duration}ms ease, opacity ${duration}ms ease`;
-      setTimeout(() => {
-        handleReview(direction);
-        setTransitioning(false);
-      }, duration);
-    },
-    [handleReview, transitioning]
-  );
-
-  const handlePointerDown = (e: React.PointerEvent) => {
-    if (e.button !== 0 || transitioning) return;
-    pointerRef.current = { startX: e.clientX, dragging: false };
-    e.currentTarget.setPointerCapture(e.pointerId);
-  };
-
-  const handlePointerMove = (e: React.PointerEvent) => {
-    if (!pointerRef.current.dragging && Math.abs(e.clientX - pointerRef.current.startX) < 5) return;
-    pointerRef.current.dragging = true;
-    const dx = e.clientX - pointerRef.current.startX;
-    if (flipRef.current) {
-      flipRef.current.style.transform = `translateX(${dx}px) rotate(${dx * 0.015}deg)`;
-      flipRef.current.style.transition = "none";
-      flipRef.current.style.opacity = `${Math.max(0, 1 - Math.abs(dx) / 350)}`;
-    }
-  };
-
-  const handlePointerUp = (e: React.PointerEvent) => {
-    const dx = e.clientX - pointerRef.current.startX;
-    const wasDragged = pointerRef.current.dragging;
-    wasDraggedRef.current = wasDragged;
-    pointerRef.current.dragging = false;
-
-    if (wasDragged && Math.abs(dx) > 80) {
-      animateOut(dx > 0 ? "right" : "left");
-    } else if (wasDragged) {
-      if (flipRef.current) {
-        flipRef.current.style.transform = "";
-        flipRef.current.style.transition = "transform 0.2s ease, opacity 0.2s ease";
-        flipRef.current.style.opacity = "1";
-      }
+  const handleDragEnd = async (event: any, info: any) => {
+    const threshold = 120;
+    if (info.offset.x > threshold) {
+      // Vuốt sang phải -> Đã thuộc (Good)
+      await controls.start({ x: 300, opacity: 0, transition: { duration: 0.15 } });
+      handleReview("right");
+      x.set(0);
+      controls.set({ x: 0, opacity: 1 });
+    } else if (info.offset.x < -threshold) {
+      // Vuốt sang trái -> Chưa thuộc (Again)
+      await controls.start({ x: -300, opacity: 0, transition: { duration: 0.15 } });
+      handleReview("left");
+      x.set(0);
+      controls.set({ x: 0, opacity: 1 });
+    } else {
+      // Thả ra ở giữa -> Nảy lại bằng hiệu ứng spring
+      controls.start({ x: 0, opacity: 1, transition: { type: "spring", stiffness: 300, damping: 20 } });
     }
   };
 
   const handleFlipToggle = () => {
-    if (!wasDraggedRef.current) {
+    // Chỉ lật nếu không đang kéo
+    if (Math.abs(x.get()) < 5) {
       setFlipped((f) => !f);
     }
-    wasDraggedRef.current = false;
   };
+
+  const forceSwipe = async (direction: "left" | "right") => {
+    const tx = direction === "right" ? 300 : -300;
+    await controls.start({ x: tx, opacity: 0, transition: { duration: 0.15 } });
+    handleReview(direction);
+    x.set(0);
+    controls.set({ x: 0, opacity: 1 });
+  };
+
 
   if (completed) {
     const accuracy =
@@ -192,28 +190,61 @@ export function StudySession({ deck }: { deck: DeckItem }) {
 
   const { playWord } = useAudio();
 
-  return (
-    <Container size="sm" py="lg">
-      <Group justify="space-between" mb="md">
-        <Button
-          variant="subtle"
-          color="gray"
-          leftSection={<IconRotate size={16} />}
-          onClick={() => router.push(`/decks/${deck.id}`)}
-        >
-          Thoát
-        </Button>
-        <Text size="sm" c="dimmed">
-          {doneCards + 1}/{totalCards}
-        </Text>
-      </Group>
-
-      <Progress
-        value={((doneCards + 1) / totalCards) * 100}
-        color="pink"
-        size="sm"
-        mb="xl"
+  const mainContent = (
+    <div style={{ position: "relative", width: "100%", minHeight: 320 }}>
+      {/* Glow nền đổi màu động */}
+      <motion.div
+        style={{
+          position: "absolute",
+          inset: -10,
+          borderRadius: "var(--mantine-radius-lg)",
+          backgroundColor: bgGlow,
+          zIndex: 0,
+          filter: "blur(12px)",
+          pointerEvents: "none",
+        }}
       />
+
+      {/* Nhãn chỉ dẫn vuốt */}
+      <motion.div
+        style={{
+          position: "absolute",
+          left: 20,
+          top: "50%",
+          y: "-50%",
+          opacity: rightIndicatorOpacity,
+          zIndex: 10,
+          pointerEvents: "none",
+          backgroundColor: "var(--mantine-color-green-6)",
+          color: "white",
+          padding: "8px 16px",
+          borderRadius: "var(--mantine-radius-xl)",
+          fontWeight: 600,
+          boxShadow: "0 4px 12px rgba(0,0,0,0.15)",
+        }}
+      >
+        Đã thuộc ✓
+      </motion.div>
+
+      <motion.div
+        style={{
+          position: "absolute",
+          right: 20,
+          top: "50%",
+          y: "-50%",
+          opacity: leftIndicatorOpacity,
+          zIndex: 10,
+          pointerEvents: "none",
+          backgroundColor: "var(--mantine-color-red-6)",
+          color: "white",
+          padding: "8px 16px",
+          borderRadius: "var(--mantine-radius-xl)",
+          fontWeight: 600,
+          boxShadow: "0 4px 12px rgba(0,0,0,0.15)",
+        }}
+      >
+        Chưa thuộc ✗
+      </motion.div>
 
       <AnimatePresence mode="wait">
         <motion.div
@@ -222,17 +253,22 @@ export function StudySession({ deck }: { deck: DeckItem }) {
           animate={{ opacity: 1, scale: 1, transition: { duration: 0.15 } }}
           exit={{ opacity: 0, transition: { duration: 0 } }}
         >
-          <div
-            ref={flipRef}
+          <motion.div
+            drag="x"
+            dragConstraints={{ left: 0, right: 0 }}
+            dragElastic={0.7}
+            onDragEnd={handleDragEnd}
+            animate={controls}
             onClick={handleFlipToggle}
-            onPointerDown={handlePointerDown}
-            onPointerMove={handlePointerMove}
-            onPointerUp={handlePointerUp}
             style={{
+              x,
+              rotate,
+              opacity,
               perspective: "1000px",
               touchAction: "none",
               userSelect: "none",
               cursor: "grab",
+              zIndex: 2,
             }}
           >
             <motion.div
@@ -242,7 +278,7 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                 transformStyle: "preserve-3d",
                 position: "relative",
                 width: "100%",
-                minHeight: 260,
+                minHeight: 280,
               }}
             >
               <Card
@@ -251,22 +287,23 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                 padding="xl"
                 style={{
                   backfaceVisibility: "hidden",
-                  minHeight: 260,
+                  minHeight: 280,
                   display: "flex",
                   flexDirection: "column",
                   alignItems: "center",
                   justifyContent: "center",
                   textAlign: "center",
+                  boxShadow: "var(--mantine-shadow-sm)",
                 }}
               >
-                <Text fz={36} fw={700}>
+                <Text fz={64} fw={500} className="songti-font" style={{ lineHeight: 1.2 }}>
                   {currentCard.chinese}
                 </Text>
                 <ActionIcon
                   variant="subtle"
                   color="pink"
                   size="lg"
-                  mt={-4}
+                  mt={4}
                   mb="md"
                   onClick={(e) => {
                     e.stopPropagation();
@@ -276,7 +313,7 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                   <IconVolume size={22} />
                 </ActionIcon>
                 <Text size="sm" c="dimmed">
-                    Chạm để xem
+                  Chạm để lật thẻ
                 </Text>
               </Card>
 
@@ -294,16 +331,17 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                   alignItems: "center",
                   justifyContent: "center",
                   textAlign: "center",
+                  boxShadow: "var(--mantine-shadow-sm)",
                 }}
               >
-                <Text fz={36} fw={700}>
+                <Text fz={64} fw={500} className="songti-font" style={{ lineHeight: 1.2 }}>
                   {currentCard.chinese}
                 </Text>
                 <ActionIcon
                   variant="subtle"
                   color="pink"
                   size="lg"
-                  mt={-4}
+                  mt={4}
                   mb="xs"
                   onClick={(e) => {
                     e.stopPropagation();
@@ -336,31 +374,132 @@ export function StudySession({ deck }: { deck: DeckItem }) {
                 })()}
               </Card>
             </motion.div>
-          </div>
+          </motion.div>
         </motion.div>
       </AnimatePresence>
+    </div>
+  );
 
-      {flipped && (
-        <Group justify="center" mt="xl" grow>
-          <Button
-            variant="outline"
-            color="red"
-            size="md"
-            leftSection={<IconArrowLeft size={16} />}
-            onClick={() => animateOut("left")}
-          >
-            Chưa thuộc
-          </Button>
-          <Button
-            variant="filled"
-            color="pink"
-            size="md"
-            rightSection={<IconArrowRight size={16} />}
-            onClick={() => animateOut("right")}
-          >
-            Đã thuộc
-          </Button>
-        </Group>
+  return (
+    <Container size={isTablet ? "lg" : "sm"} py="lg">
+      <Group justify="space-between" mb="md">
+        <Button
+          variant="subtle"
+          color="gray"
+          leftSection={<IconRotate size={16} />}
+          onClick={() => router.push(`/decks/${deck.id}`)}
+        >
+          Thoát
+        </Button>
+        <Text size="sm" c="dimmed">
+          {doneCards + 1}/{totalCards}
+        </Text>
+      </Group>
+
+      <Progress
+        value={((doneCards + 1) / totalCards) * 100}
+        color="pink"
+        size="sm"
+        mb="xl"
+      />
+
+      {isTablet ? (
+        <div style={{ display: "flex", gap: "24px", alignItems: "flex-start" }}>
+          <div style={{ width: "30%", flexShrink: 0 }}>
+            <Card withBorder radius="lg" p="md">
+              <Text fw={700} size="lg" mb={2} lineClamp={1}>
+                {deck.name}
+              </Text>
+              <Text size="xs" c="dimmed" mb="md">
+                Đã ôn: {doneCards}/{totalCards} thẻ
+              </Text>
+              <Text fw={600} size="sm" mb="xs">
+                Từ vựng trong bộ
+              </Text>
+              <Stack gap="xs" style={{ maxHeight: "calc(100vh - 320px)", overflowY: "auto", paddingRight: 4 }}>
+                {deck.cards.map((c, idx) => {
+                  const isCurrent = currentCard && c.id === currentCard.id;
+                  return (
+                    <Group
+                      key={c.id}
+                      justify="space-between"
+                      p="xs"
+                      wrap="nowrap"
+                      style={{
+                        borderRadius: "var(--mantine-radius-sm)",
+                        backgroundColor: isCurrent ? "rgba(230, 73, 128, 0.08)" : "transparent",
+                        border: isCurrent ? "1px solid rgba(230, 73, 128, 0.25)" : "1px solid transparent",
+                      }}
+                    >
+                      <div style={{ overflow: "hidden" }}>
+                        <Text fw={isCurrent ? 700 : 500} size="sm" c={isCurrent ? "pink.6" : "inherit"} lineClamp={1}>
+                          {c.chinese}
+                        </Text>
+                        <Text size="xs" c="dimmed" lineClamp={1}>
+                          {c.pinyin}
+                        </Text>
+                      </div>
+                      <Text size="xs" c="dimmed">
+                        {idx + 1}
+                      </Text>
+                    </Group>
+                  );
+                })}
+              </Stack>
+            </Card>
+          </div>
+          <div style={{ flex: 1 }}>
+            {mainContent}
+            {flipped && (
+              <Group justify="center" mt="xl" grow>
+                <Button
+                  variant="outline"
+                  color="red"
+                  size="md"
+                  leftSection={<IconArrowLeft size={16} />}
+                  onClick={() => forceSwipe("left")}
+                >
+                  Chưa thuộc
+                </Button>
+                <Button
+                  variant="filled"
+                  color="pink"
+                  size="md"
+                  rightSection={<IconArrowRight size={16} />}
+                  onClick={() => forceSwipe("right")}
+                >
+                  Đã thuộc
+                </Button>
+              </Group>
+            )}
+          </div>
+        </div>
+      ) : (
+        <>
+          {mainContent}
+          {flipped && (
+            <Group justify="center" mt="xl" grow>
+              <Button
+                variant="outline"
+                color="red"
+                size="md"
+                leftSection={<IconArrowLeft size={16} />}
+                onClick={() => forceSwipe("left")}
+              >
+                Chưa thuộc
+              </Button>
+              <Button
+                variant="filled"
+                color="pink"
+                size="md"
+                rightSection={<IconArrowRight size={16} />}
+                onClick={() => forceSwipe("right")}
+              >
+                Đã thuộc
+              </Button>
+            </Group>
+          )}
+        </>
       )}
     </Container>
   );

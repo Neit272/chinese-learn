@@ -3,6 +3,7 @@ import { ColorSchemeScript, MantineProvider, createTheme, AppShell, AppShellMain
 import { QueryProvider } from "@/lib/query";
 import { BottomNav } from "@/components/layout/bottom-nav";
 import { PageTransition } from "@/components/page-transition";
+import { AmoledProvider } from "@/components/layout/amoled-provider";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -19,6 +20,7 @@ export const viewport: Viewport = {
 
 const theme = createTheme({
   primaryColor: "pink",
+  fontFamily: '"STSong", "Songti SC", "SimSun", "Baidu Songti", Georgia, serif',
   fontSizes: {
     xs: "12px",
     sm: "14px",
@@ -40,8 +42,10 @@ export default function RootLayout({
       </head>
       <body>
         <MantineProvider theme={theme} defaultColorScheme="light">
+          <AmoledProvider />
           <QueryProvider>
             <AppShell footer={{ height: 64 }} padding="md">
+
               <AppShellMain>
                 <PageTransition>{children}</PageTransition>
               </AppShellMain>

@@ -180,6 +180,7 @@ When working on this project:
 8. Primary color is `pink` (NOT grape/magenta) — set `theme.primaryColor: 'pink'` in MantineProvider
 9. No emojis anywhere — use `@tabler/icons-react` for all icons
 10. Bottom sheets with Mantine Drawer `position="bottom"` instead of modals
+11. Always run browser tests or UI verification in headless mode (headless/running in background) to avoid opening external browser windows on the user's system.
 
 ## Baolingo Audio Integration
 

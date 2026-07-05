@@ -5,6 +5,7 @@ import { Card, TextInput, Slider, Switch, Group, Text, Button, SegmentedControl 
 import { IconUser, IconCalendarClock, IconMoon, IconVolume } from "@tabler/icons-react";
 import { useMantineColorScheme } from "@mantine/core";
 import { useAudioPrefs } from "@/hooks/use-audio-prefs";
+import { useAppSettings } from "@/hooks/use-app-settings";
 
 interface UserData {
   id: string;
@@ -15,6 +16,7 @@ interface UserData {
 export function SettingsForm({ user }: { user: UserData | null }) {
   const { colorScheme, setColorScheme } = useMantineColorScheme();
   const { gender, setGender } = useAudioPrefs();
+  const { amoledMode, setAmoledMode } = useAppSettings();
   const [name, setName] = useState(user?.name ?? "");
   const [limit, setLimit] = useState(user?.newCardLimit ?? 20);
   const [saved, setSaved] = useState(false);
@@ -86,6 +88,30 @@ export function SettingsForm({ user }: { user: UserData | null }) {
           />
         </Group>
       </Card>
+
+      {isDark && (
+        <Card withBorder radius="md" padding="md" mb="md">
+          <Group justify="space-between">
+            <Group gap="xs">
+              <IconMoon size={18} color="var(--mantine-color-pink-5)" />
+              <div>
+                <Text size="sm" fw={500}>
+                  Chế độ tối sâu (OLED)
+                </Text>
+                <Text size="xs" c="dimmed">
+                  Nền đen tuyệt đối giúp tiết kiệm pin
+                </Text>
+              </div>
+            </Group>
+            <Switch
+              checked={amoledMode}
+              onChange={(e) => setAmoledMode(e.currentTarget.checked)}
+              color="pink"
+            />
+          </Group>
+        </Card>
+      )}
+
 
       <Card withBorder radius="md" padding="md" mb="md">
         <Group gap="xs" mb="md">
