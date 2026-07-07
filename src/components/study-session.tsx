@@ -3,8 +3,8 @@
 import { useState, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence, useMotionValue, useTransform, useAnimation } from "motion/react";
-import { Container, Text, Button, Progress, Group, Card, ActionIcon, Stack, Badge } from "@mantine/core";
-import { IconRotate, IconVolume, IconFlame, IconSparkles } from "@tabler/icons-react";
+import { Container, Text, Button, Progress, Group, Card, ActionIcon, Stack, Badge, Modal } from "@mantine/core";
+import { IconRotate, IconVolume, IconFlame, IconSparkles, IconSwipe, IconChevronLeft, IconChevronRight } from "@tabler/icons-react";
 import { useMediaQuery } from "@mantine/hooks";
 import { highlightVocab } from "@/components/highlight-vocab";
 import { useAudio } from "@/hooks/use-audio";
@@ -38,7 +38,7 @@ function submitReview(cardId: string, deckId: string, quality: number) {
   });
 }
 
-export function StudySession({ deck, meta, isReviewMode = false }: { deck: DeckItem; meta?: StudyMeta; isReviewMode?: boolean }) {
+export function StudySession({ deck, meta, isReviewMode = false, showGuide = false }: { deck: DeckItem; meta?: StudyMeta; isReviewMode?: boolean; showGuide?: boolean }) {
   const router = useRouter();
   const [queue, setQueue] = useState<CardItem[]>(() => [...deck.cards]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -52,6 +52,7 @@ export function StudySession({ deck, meta, isReviewMode = false }: { deck: DeckI
 
   const isTablet = useMediaQuery("(min-width: 768px)");
   const { playWord } = useAudio();
+  const [guideOpen, setGuideOpen] = useState(showGuide);
 
   // Framer Motion Drag values
   const x = useMotionValue(0);
@@ -107,8 +108,11 @@ export function StudySession({ deck, meta, isReviewMode = false }: { deck: DeckI
     [currentCard, currentIndex, queue.length, deck.id, isReviewMode]
   );
 
+  const dismissGuide = () => setGuideOpen(false);
+
   const handleReview = useCallback(
     (direction: "left" | "right") => {
+      dismissGuide();
       handleReviewWithQuality(direction === "right" ? 4 : 1);
     },
     [handleReviewWithQuality]
@@ -226,6 +230,42 @@ export function StudySession({ deck, meta, isReviewMode = false }: { deck: DeckI
       </Container>
     );
   }
+
+  const guideModal = (
+    <Modal
+      opened={guideOpen}
+      onClose={dismissGuide}
+      withCloseButton={false}
+      centered
+      padding="xl"
+      radius="lg"
+      size="sm"
+    >
+      <Stack ta="center" gap="lg">
+        <IconSwipe size={48} color="var(--mantine-color-pink-5)" style={{ margin: "0 auto" }} />
+        <Text fz="lg" fw={700}>Lật thẻ bằng cử chỉ</Text>
+        <Text size="sm" c="dimmed">
+          Vuốt thẻ sang phải nếu bạn đã thuộc từ này, sang trái nếu chưa thuộc.
+        </Text>
+        <Group justify="center" gap="xl" grow>
+          <Stack ta="center" gap={4}>
+            <IconChevronLeft size={32} color="var(--mantine-color-red-6)" style={{ margin: "0 auto" }} />
+            <Text size="sm" fw={600} c="red.6">Chưa thuộc</Text>
+            <Text size="xs" c="dimmed">Vuốt trái</Text>
+          </Stack>
+          <Stack ta="center" gap={4}>
+            <IconChevronRight size={32} color="var(--mantine-color-green-6)" style={{ margin: "0 auto" }} />
+            <Text size="sm" fw={600} c="green.6">Đã thuộc</Text>
+            <Text size="xs" c="dimmed">Vuốt phải</Text>
+          </Stack>
+        </Group>
+        <Text size="xs" c="dimmed">Chạm vào thẻ để xem pinyin, nghĩa và ví dụ.</Text>
+        <Button fullWidth color="pink" onClick={dismissGuide}>
+          Đã hiểu
+        </Button>
+      </Stack>
+    </Modal>
+  );
 
   const mainContent = (
     <div style={{ position: "relative", width: "100%", minHeight: 320 }}>
@@ -417,82 +457,85 @@ export function StudySession({ deck, meta, isReviewMode = false }: { deck: DeckI
   );
 
   return (
-    <Container size={isTablet ? "lg" : "sm"} py="lg">
-      <Group justify="space-between" mb="md">
-        <Button
-          variant="subtle"
-          color="gray"
-          leftSection={<IconRotate size={16} />}
-          onClick={() => router.push(`/decks/${deck.id}`)}
-        >
-          Thoát
-        </Button>
-        <Text size="sm" c="dimmed">
-          {doneCards + 1}/{totalCards}
-        </Text>
-      </Group>
+    <>
+      {guideModal}
+      <Container size={isTablet ? "lg" : "sm"} py="lg">
+        <Group justify="space-between" mb="md">
+          <Button
+            variant="subtle"
+            color="gray"
+            leftSection={<IconRotate size={16} />}
+            onClick={() => router.push(`/decks/${deck.id}`)}
+          >
+            Thoát
+          </Button>
+          <Text size="sm" c="dimmed">
+            {doneCards + 1}/{totalCards}
+          </Text>
+        </Group>
 
-      <Progress
-        value={((doneCards + 1) / totalCards) * 100}
-        color="pink"
-        size="sm"
-        mb="xl"
-      />
+        <Progress
+          value={((doneCards + 1) / totalCards) * 100}
+          color="pink"
+          size="sm"
+          mb="xl"
+        />
 
-      {isTablet ? (
-        <div style={{ display: "flex", gap: "24px", alignItems: "flex-start" }}>
-          <div style={{ width: "30%", flexShrink: 0 }}>
-            <Card withBorder radius="lg" p="md">
-              <Text fw={700} size="lg" mb={2} lineClamp={1}>
-                {deck.name}
-              </Text>
-              <Text size="xs" c="dimmed" mb="md">
-                Đã ôn: {doneCards}/{totalCards} thẻ
-              </Text>
-              <Text fw={600} size="sm" mb="xs">
-                Từ vựng trong bộ
-              </Text>
-              <Stack gap="xs" style={{ maxHeight: "calc(100vh - 320px)", overflowY: "auto", paddingRight: 4 }}>
-                {deck.cards.map((c, idx) => {
-                  const isCurrent = currentCard && c.id === currentCard.id;
-                  return (
-                    <Group
-                      key={c.id}
-                      justify="space-between"
-                      p="xs"
-                      wrap="nowrap"
-                      style={{
-                        borderRadius: "var(--mantine-radius-sm)",
-                        backgroundColor: isCurrent ? "rgba(230, 73, 128, 0.08)" : "transparent",
-                        border: isCurrent ? "1px solid rgba(230, 73, 128, 0.25)" : "1px solid transparent",
-                      }}
-                    >
-                      <div style={{ overflow: "hidden" }}>
-                        <Text fw={isCurrent ? 700 : 500} size="sm" c={isCurrent ? "pink.6" : "inherit"} lineClamp={1}>
-                          {c.chinese}
+        {isTablet ? (
+          <div style={{ display: "flex", gap: "24px", alignItems: "flex-start" }}>
+            <div style={{ width: "30%", flexShrink: 0 }}>
+              <Card withBorder radius="lg" p="md">
+                <Text fw={700} size="lg" mb={2} lineClamp={1}>
+                  {deck.name}
+                </Text>
+                <Text size="xs" c="dimmed" mb="md">
+                  Đã ôn: {doneCards}/{totalCards} thẻ
+                </Text>
+                <Text fw={600} size="sm" mb="xs">
+                  Từ vựng trong bộ
+                </Text>
+                <Stack gap="xs" style={{ maxHeight: "calc(100vh - 320px)", overflowY: "auto", paddingRight: 4 }}>
+                  {deck.cards.map((c, idx) => {
+                    const isCurrent = currentCard && c.id === currentCard.id;
+                    return (
+                      <Group
+                        key={c.id}
+                        justify="space-between"
+                        p="xs"
+                        wrap="nowrap"
+                        style={{
+                          borderRadius: "var(--mantine-radius-sm)",
+                          backgroundColor: isCurrent ? "rgba(230, 73, 128, 0.08)" : "transparent",
+                          border: isCurrent ? "1px solid rgba(230, 73, 128, 0.25)" : "1px solid transparent",
+                        }}
+                      >
+                        <div style={{ overflow: "hidden" }}>
+                          <Text fw={isCurrent ? 700 : 500} size="sm" c={isCurrent ? "pink.6" : "inherit"} lineClamp={1}>
+                            {c.chinese}
+                          </Text>
+                          <Text size="xs" c="dimmed" lineClamp={1}>
+                            {c.pinyin}
+                          </Text>
+                        </div>
+                        <Text size="xs" c="dimmed">
+                          {idx + 1}
                         </Text>
-                        <Text size="xs" c="dimmed" lineClamp={1}>
-                          {c.pinyin}
-                        </Text>
-                      </div>
-                      <Text size="xs" c="dimmed">
-                        {idx + 1}
-                      </Text>
-                    </Group>
-                  );
-                })}
-              </Stack>
-            </Card>
+                      </Group>
+                    );
+                  })}
+                </Stack>
+              </Card>
+            </div>
+            <div style={{ flex: 1 }}>
+              {mainContent}
+            </div>
           </div>
-          <div style={{ flex: 1 }}>
+        ) : (
+          <>
             {mainContent}
-          </div>
-        </div>
-      ) : (
-        <>
-          {mainContent}
-        </>
-      )}
-    </Container>
+          </>
+        )}
+      </Container>
+    </>
   );
 }

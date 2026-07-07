@@ -1,20 +1,21 @@
 "use client";
 
 import { useState } from "react";
-import { Card, TextInput, Slider, Switch, Group, Text, Button, SegmentedControl } from "@mantine/core";
-import { IconUser, IconCalendarClock, IconMoon, IconVolume } from "@tabler/icons-react";
+import { Card, TextInput, Slider, Switch, Group, Text, Button, SegmentedControl, Avatar } from "@mantine/core";
+import { IconUser, IconCalendarClock, IconMoon, IconVolume, IconLogin, IconLogout } from "@tabler/icons-react";
 import { useMantineColorScheme } from "@mantine/core";
 import { useAudioPrefs } from "@/hooks/use-audio-prefs";
 import { useAppSettings } from "@/hooks/use-app-settings";
+import { signIn, signOut } from "next-auth/react";
 
 interface UserData {
   id: string;
-  name: string;
+  name: string | null;
   newCardLimit: number;
   writingLimit: number;
 }
 
-export function SettingsForm({ user }: { user: UserData | null }) {
+export function SettingsForm({ user, isAuthenticated, userImage }: { user: UserData | null; isAuthenticated: boolean; userImage: string | null }) {
   const { colorScheme, setColorScheme } = useMantineColorScheme();
   const { gender, setGender } = useAudioPrefs();
   const { amoledMode, setAmoledMode } = useAppSettings();
@@ -151,6 +152,41 @@ export function SettingsForm({ user }: { user: UserData | null }) {
           fullWidth
           color="pink"
         />
+      </Card>
+
+      <Card withBorder radius="md" padding="md" mb="md">
+        <Group gap="xs" mb="xs">
+          {isAuthenticated ? (
+            <IconLogout size={18} color="var(--mantine-color-pink-5)" />
+          ) : (
+            <IconLogin size={18} color="var(--mantine-color-pink-5)" />
+          )}
+          <Text size="sm" fw={500}>
+            {isAuthenticated ? "Tài khoản Google" : "Đăng nhập"}
+          </Text>
+        </Group>
+        {isAuthenticated ? (
+          <Group gap="sm">
+            <Avatar src={userImage} radius="xl" size="md" />
+            <div style={{ flex: 1 }}>
+              <Text size="sm">{user?.name}</Text>
+              <Text size="xs" c="dimmed">Đã kết nối Google</Text>
+            </div>
+            <Button variant="outline" color="gray" size="xs" onClick={() => signOut()}>
+              Đăng xuất
+            </Button>
+          </Group>
+        ) : (
+          <Button
+            fullWidth
+            variant="outline"
+            color="pink"
+            leftSection={<IconLogin size={16} />}
+            onClick={() => signIn("google")}
+          >
+            Đăng nhập với Google
+          </Button>
+        )}
       </Card>
 
       <Button fullWidth color="pink" onClick={handleSave} loading={loading} disabled={loading}>

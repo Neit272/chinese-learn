@@ -21,7 +21,6 @@ export default async function Home() {
   const [user, decks, totalCards, dueCount, progress, reviewsThisWeek, learnedToday, dueReviews, allReviews] = await Promise.all([
     prisma.user.findUnique({ where: { id: userId } }),
     prisma.deck.findMany({
-      where: { userId },
       include: { _count: { select: { cards: true } } },
       orderBy: { name: "asc" },
     }),

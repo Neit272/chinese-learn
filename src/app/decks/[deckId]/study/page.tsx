@@ -66,11 +66,19 @@ export default async function StudyPage({
 
   const totalInDeck = await prisma.card.count({ where: { deckId } });
 
+  // Check if user has ever studied this deck (for first-time guide)
+  const hasStudiedDeck = await prisma.review.findFirst({
+    where: { userId, card: { deckId } },
+    select: { id: true },
+  });
+  const showGuide = !hasStudiedDeck;
+
   return (
     <StudySession
       deck={{ ...deck, cards: studyCards }}
       meta={{ dueCount: 0, newCount: studyCards.length, totalInDeck }}
       isReviewMode={isReviewMode}
+      showGuide={showGuide}
     />
   );
 }
