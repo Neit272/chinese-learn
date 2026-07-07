@@ -4,10 +4,12 @@ generator client {
 }
 
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
+  schemas  = ["chinese_learn"]
 }
 
 model User {
+  @@schema("chinese_learn")
   id           String   @id @default(uuid())
   name         String?
   email        String?  @unique
@@ -27,6 +29,7 @@ model User {
 }
 
 model Account {
+  @@schema("chinese_learn")
   id                String  @id @default(cuid())
   userId            String
   type              String
@@ -46,6 +49,7 @@ model Account {
 }
 
 model Session {
+  @@schema("chinese_learn")
   id           String   @id @default(cuid())
   sessionToken String   @unique
   userId       String
@@ -54,6 +58,7 @@ model Session {
 }
 
 model VerificationToken {
+  @@schema("chinese_learn")
   identifier String
   token      String   @unique
   expires    DateTime
@@ -62,6 +67,7 @@ model VerificationToken {
 }
 
 model Deck {
+  @@schema("chinese_learn")
   id          String   @id @default(uuid())
   name        String
   description String   @default("")
@@ -78,6 +84,7 @@ model Deck {
 }
 
 model Card {
+  @@schema("chinese_learn")
   id             String   @id @default(uuid())
   chinese        String
   pinyin         String   @default("")
@@ -94,6 +101,7 @@ model Card {
 }
 
 model Review {
+  @@schema("chinese_learn")
   id          String   @id @default(uuid())
   cardId      String
   userId      String
@@ -111,6 +119,7 @@ model Review {
 }
 
 model WritingReview {
+  @@schema("chinese_learn")
   id        String   @id @default(uuid())
   cardId    String
   userId    String
@@ -124,6 +133,7 @@ model WritingReview {
 }
 
 model GrammarPoint {
+  @@schema("chinese_learn")
   id         String   @id @default(uuid())
   name       String
   chinese    String   @default("")
@@ -136,6 +146,7 @@ model GrammarPoint {
 }
 
 model Progress {
+  @@schema("chinese_learn")
   id           String   @id @default(uuid())
   userId       String
   deckId       String

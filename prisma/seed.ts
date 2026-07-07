@@ -1,13 +1,14 @@
 import { PrismaClient } from "@prisma/client";
-import { PrismaBetterSqlite3 } from "@prisma/adapter-better-sqlite3";
+import { PrismaPg } from "@prisma/adapter-pg";
 import path from "path";
 import fs from "fs";
+import dotenv from "dotenv";
+
+dotenv.config();
 
 const PROJECT_ROOT = process.cwd();
 
-const adapter = new PrismaBetterSqlite3({
-  url: path.join(PROJECT_ROOT, "prisma", "dev.db"),
-});
+const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
 
 const DEMO_USER_ID = "demo-user-0000-0000-000000000000";
@@ -74,25 +75,19 @@ async function seedDeckFile(filePath: string) {
     update: { name },
   });
 
-  for (const card of cards) {
-    await prisma.card.upsert({
-      where: { id: card.id },
-      create: {
-        id: card.id,
-        chinese: card.chinese,
-        pinyin: card.pinyin.replace(/\//g, ""),
-        meaning: card.meaning,
-        exampleSentence: card.exampleSentence,
-        notes: card.notes,
-        deckId: deck.id,
-      },
-      update: {
-        chinese: card.chinese,
-        pinyin: card.pinyin.replace(/\//g, ""),
-        meaning: card.meaning,
-      },
-    });
-  }
+  // Batch: delete existing cards, then insert all at once
+  await prisma.card.deleteMany({ where: { deckId: deck.id } });
+  await prisma.card.createMany({
+    data: cards.map((card) => ({
+      id: card.id,
+      chinese: card.chinese,
+      pinyin: card.pinyin.replace(/\//g, ""),
+      meaning: card.meaning,
+      exampleSentence: card.exampleSentence,
+      notes: card.notes,
+      deckId: deck.id,
+    })),
+  });
 
   return { name, cardsAdded: cards.length };
 }
@@ -102,31 +97,25 @@ async function seedGrammarPoints(filePath: string) {
     fs.readFileSync(filePath, "utf-8")
   ) as GrammarJson;
 
-  for (const item of content.items) {
+  await prisma.grammarPoint.deleteMany();
+
+  const items = content.items.map((item) => {
     let structures = item.structures;
     if (typeof structures === "object") {
       structures = JSON.stringify(structures);
     }
+    return {
+      id: item.id,
+      name: item.name,
+      chinese: item.chinese,
+      slug: item.slug,
+      hskLevel: item.hskLevel.toString(),
+      order: item.order,
+      structures,
+    };
+  });
 
-    await prisma.grammarPoint.upsert({
-      where: { id: item.id },
-      create: {
-        id: item.id,
-        name: item.name,
-        chinese: item.chinese,
-        slug: item.slug,
-        hskLevel: item.hskLevel.toString(),
-        order: item.order,
-        structures,
-      },
-      update: {
-        name: item.name,
-        chinese: item.chinese,
-        hskLevel: item.hskLevel.toString(),
-        structures,
-      },
-    });
-  }
+  await prisma.grammarPoint.createMany({ data: items });
 
   return { grammarPointsAdded: content.items.length };
 }
@@ -150,12 +139,14 @@ async function main() {
     }
 
     if (file.startsWith("hsk") || file.startsWith("hanyu")) {
+      process.stdout.write(`  ${file}: processing...`);
       const result = await seedDeckFile(filePath);
-      console.log(`  ${file}: ${result.cardsAdded} cards`);
+      console.log(` ${result.cardsAdded} cards`);
       totalCards += result.cardsAdded;
     } else if (file === "grammar_points.json") {
+      process.stdout.write(`  ${file}: processing...`);
       const result = await seedGrammarPoints(filePath);
-      console.log(`  ${file}: ${result.grammarPointsAdded} grammar points`);
+      console.log(` ${result.grammarPointsAdded} grammar points`);
     }
   }
 

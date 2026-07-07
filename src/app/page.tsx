@@ -1,6 +1,8 @@
 import { prisma } from "@/lib/prisma";
 import { getUserId } from "@/lib/user";
 import { Container, Title, Text, SimpleGrid, Paper, Group, Stack, Button } from "@mantine/core";
+
+export const dynamic = "force-dynamic";
 import { IconFlame, IconCalendarClock, IconCheck, IconPlus } from "@tabler/icons-react";
 import { DeckList } from "@/components/deck-list";
 import { SealStamp } from "@/components/ui/seal-stamp";
