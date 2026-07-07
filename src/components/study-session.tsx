@@ -3,10 +3,9 @@
 import { useState, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { motion, AnimatePresence, useMotionValue, useTransform, useAnimation } from "motion/react";
-import { Container, Text, Button, Progress, Group, Card, ActionIcon, Stack } from "@mantine/core";
-import { IconArrowLeft, IconArrowRight, IconRotate, IconVolume } from "@tabler/icons-react";
+import { Container, Text, Button, Progress, Group, Card, ActionIcon, Stack, Badge } from "@mantine/core";
+import { IconRotate, IconVolume, IconFlame, IconSparkles } from "@tabler/icons-react";
 import { useMediaQuery } from "@mantine/hooks";
-import { getQualityFromSwipe } from "@/lib/sm2";
 import { highlightVocab } from "@/components/highlight-vocab";
 import { useAudio } from "@/hooks/use-audio";
 
@@ -25,6 +24,12 @@ interface DeckItem {
   cards: CardItem[];
 }
 
+interface StudyMeta {
+  dueCount: number;
+  newCount: number;
+  totalInDeck: number;
+}
+
 function submitReview(cardId: string, deckId: string, quality: number) {
   fetch(`/api/decks/${deckId}/review`, {
     method: "POST",
@@ -33,7 +38,7 @@ function submitReview(cardId: string, deckId: string, quality: number) {
   });
 }
 
-export function StudySession({ deck }: { deck: DeckItem }) {
+export function StudySession({ deck, meta, isReviewMode = false }: { deck: DeckItem; meta?: StudyMeta; isReviewMode?: boolean }) {
   const router = useRouter();
   const [queue, setQueue] = useState<CardItem[]>(() => [...deck.cards]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -46,6 +51,7 @@ export function StudySession({ deck }: { deck: DeckItem }) {
   const doneCards = stats.total;
 
   const isTablet = useMediaQuery("(min-width: 768px)");
+  const { playWord } = useAudio();
 
   // Framer Motion Drag values
   const x = useMotionValue(0);
@@ -68,20 +74,23 @@ export function StudySession({ deck }: { deck: DeckItem }) {
   const rightIndicatorOpacity = useTransform(x, [30, 100], [0, 1]); // Đã thuộc (kéo sang phải)
   const leftIndicatorOpacity = useTransform(x, [-100, -30], [1, 0]); // Chưa thuộc (kéo sang trái)
 
-  const handleReview = useCallback(
-    (direction: "left" | "right") => {
+  const handleReviewWithQuality = useCallback(
+    (quality: number) => {
       if (!currentCard) return;
 
-      const quality = getQualityFromSwipe(direction);
-      submitReview(currentCard.id, deck.id, quality);
+      // In review mode, don't submit to SM-2 (no schedule impact)
+      if (!isReviewMode) {
+        submitReview(currentCard.id, deck.id, quality);
+      }
 
-      if (direction === "right") {
+      if (quality >= 3) {
         setStats((s) => ({ ...s, correct: s.correct + 1 }));
       }
       setStats((s) => ({ ...s, total: s.total + 1 }));
       setFlipped(false);
 
-      if (direction === "left") {
+      // Quality < 3 means "Again" — re-add card to end of queue
+      if (quality < 3) {
         setQueue((q) => {
           const newQ = [...q];
           newQ.push(currentCard);
@@ -89,13 +98,20 @@ export function StudySession({ deck }: { deck: DeckItem }) {
         });
       }
 
-      if (currentIndex >= queue.length - 1) {
+      if (currentIndex >= queue.length - 1 && quality >= 3) {
         setCompleted(true);
       } else {
         setCurrentIndex((i) => i + 1);
       }
     },
-    [currentCard, currentIndex, queue.length, deck.id]
+    [currentCard, currentIndex, queue.length, deck.id, isReviewMode]
+  );
+
+  const handleReview = useCallback(
+    (direction: "left" | "right") => {
+      handleReviewWithQuality(direction === "right" ? 4 : 1);
+    },
+    [handleReviewWithQuality]
   );
 
   const handleDragEnd = async (event: any, info: any) => {
@@ -141,7 +157,7 @@ export function StudySession({ deck }: { deck: DeckItem }) {
     return (
       <Container size="sm" py="xl" ta="center">
         <Text fz="xl" fw={700} mb="lg">
-          Hoàn thành
+          {isReviewMode ? "Đã ôn xong!" : "Hoàn thành"}
         </Text>
         <Group justify="center" mb="xl">
           <Card withBorder p="lg" radius="md">
@@ -161,34 +177,55 @@ export function StudySession({ deck }: { deck: DeckItem }) {
             </Text>
           </Card>
         </Group>
-        <Button
-          variant="light"
-          color="pink"
-          onClick={() => router.push(`/decks/${deck.id}`)}
-        >
-          Về bộ thẻ
-        </Button>
+        <Group justify="center" gap="sm">
+          <Button
+            variant="light"
+            color="pink"
+            onClick={() => router.push("/")}
+          >
+            Quay lại trang chủ
+          </Button>
+          {!isReviewMode && stats.correct < stats.total && (
+            <Button
+              variant="filled"
+              color="pink"
+              onClick={() => {
+                const idsStr = deck.cards.map((c) => c.id).join(",");
+                router.push(`/practice/${deck.id}?ids=${idsStr}`);
+              }}
+            >
+              Kiểm tra từ vừa ôn
+            </Button>
+          )}
+        </Group>
       </Container>
     );
   }
 
-  if (!currentCard) {
+  if (!currentCard || deck.cards.length === 0) {
     return (
       <Container size="sm" py="xl" ta="center">
-        <Text c="dimmed">Không có thẻ nào để học.</Text>
+        <IconSparkles size={48} color="var(--mantine-color-pink-4)" style={{ marginBottom: 16 }} />
+        <Text fz="xl" fw={700} mb="xs">
+          {isReviewMode ? "Đã ôn xong!" : "Tuyệt vời!"}
+        </Text>
+        <Text c="dimmed" mb="lg">
+          {isReviewMode
+            ? "Bạn đã ôn hết các thẻ đến hạn trong bộ này."
+            : meta && meta.totalInDeck > 0
+              ? "Bạn đã ôn hết tất cả thẻ đến hạn. Hẹn gặp lại!"
+              : "Không có thẻ nào trong bộ này."}
+        </Text>
         <Button
           variant="light"
           color="pink"
-          mt="md"
-          onClick={() => router.push(`/decks/${deck.id}`)}
+          onClick={() => router.push("/")}
         >
-          Về bộ thẻ
+          Quay lại trang chủ
         </Button>
       </Container>
     );
   }
-
-  const { playWord } = useAudio();
 
   const mainContent = (
     <div style={{ position: "relative", width: "100%", minHeight: 320 }}>
@@ -205,7 +242,7 @@ export function StudySession({ deck }: { deck: DeckItem }) {
         }}
       />
 
-      {/* Nhãn chỉ dẫn vuốt */}
+      {/* Pills — nằm dưới card (low z-index), lộ ra khi card vuốt đi */}
       <motion.div
         style={{
           position: "absolute",
@@ -213,19 +250,18 @@ export function StudySession({ deck }: { deck: DeckItem }) {
           top: "50%",
           y: "-50%",
           opacity: rightIndicatorOpacity,
-          zIndex: 10,
+          zIndex: 0,
           pointerEvents: "none",
           backgroundColor: "var(--mantine-color-green-6)",
           color: "white",
           padding: "8px 16px",
           borderRadius: "var(--mantine-radius-xl)",
           fontWeight: 600,
-          boxShadow: "0 4px 12px rgba(0,0,0,0.15)",
+          boxShadow: "0 2px 8px rgba(0,0,0,0.12)",
         }}
       >
-        Đã thuộc ✓
+        Đã thuộc
       </motion.div>
-
       <motion.div
         style={{
           position: "absolute",
@@ -233,17 +269,17 @@ export function StudySession({ deck }: { deck: DeckItem }) {
           top: "50%",
           y: "-50%",
           opacity: leftIndicatorOpacity,
-          zIndex: 10,
+          zIndex: 0,
           pointerEvents: "none",
           backgroundColor: "var(--mantine-color-red-6)",
           color: "white",
           padding: "8px 16px",
           borderRadius: "var(--mantine-radius-xl)",
           fontWeight: 600,
-          boxShadow: "0 4px 12px rgba(0,0,0,0.15)",
+          boxShadow: "0 2px 8px rgba(0,0,0,0.12)",
         }}
       >
-        Chưa thuộc ✗
+        Chưa thuộc
       </motion.div>
 
       <AnimatePresence mode="wait">
@@ -268,7 +304,7 @@ export function StudySession({ deck }: { deck: DeckItem }) {
               touchAction: "none",
               userSelect: "none",
               cursor: "grab",
-              zIndex: 2,
+              zIndex: 1,
             }}
           >
             <motion.div
@@ -450,55 +486,11 @@ export function StudySession({ deck }: { deck: DeckItem }) {
           </div>
           <div style={{ flex: 1 }}>
             {mainContent}
-            {flipped && (
-              <Group justify="center" mt="xl" grow>
-                <Button
-                  variant="outline"
-                  color="red"
-                  size="md"
-                  leftSection={<IconArrowLeft size={16} />}
-                  onClick={() => forceSwipe("left")}
-                >
-                  Chưa thuộc
-                </Button>
-                <Button
-                  variant="filled"
-                  color="pink"
-                  size="md"
-                  rightSection={<IconArrowRight size={16} />}
-                  onClick={() => forceSwipe("right")}
-                >
-                  Đã thuộc
-                </Button>
-              </Group>
-            )}
           </div>
         </div>
       ) : (
         <>
           {mainContent}
-          {flipped && (
-            <Group justify="center" mt="xl" grow>
-              <Button
-                variant="outline"
-                color="red"
-                size="md"
-                leftSection={<IconArrowLeft size={16} />}
-                onClick={() => forceSwipe("left")}
-              >
-                Chưa thuộc
-              </Button>
-              <Button
-                variant="filled"
-                color="pink"
-                size="md"
-                rightSection={<IconArrowRight size={16} />}
-                onClick={() => forceSwipe("right")}
-              >
-                Đã thuộc
-              </Button>
-            </Group>
-          )}
         </>
       )}
     </Container>

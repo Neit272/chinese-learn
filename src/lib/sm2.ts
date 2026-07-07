@@ -10,34 +10,34 @@ export function calculateSM2(
   prev: SM2State
 ): SM2State {
   const q = Math.max(0, Math.min(5, Math.round(quality)));
-  const { ease, interval, repetitions } = prev;
+  const { interval, repetitions } = prev;
 
-  let newEase = ease;
   let newInterval: number;
   let newRepetitions: number;
 
   if (q >= 3) {
-    if (repetitions === 0) {
-      newInterval = 1;
-    } else if (repetitions === 1) {
-      newInterval = 6;
-    } else {
-      newInterval = Math.round(interval * ease);
-    }
+    // Known / Passed
     newRepetitions = repetitions + 1;
+    if (newRepetitions === 1) {
+      newInterval = 1;
+    } else if (newRepetitions === 2) {
+      newInterval = 3;
+    } else if (newRepetitions === 3) {
+      newInterval = 7;
+    } else {
+      newInterval = Math.round(interval * 2);
+    }
   } else {
-    newInterval = 1;
+    // Unknown / Failed
     newRepetitions = 0;
+    newInterval = 1;
   }
-
-  newEase = ease + (0.1 - (5 - q) * (0.08 + (5 - q) * 0.02));
-  if (newEase < 1.3) newEase = 1.3;
 
   const nextReview = new Date();
   nextReview.setDate(nextReview.getDate() + newInterval);
 
   return {
-    ease: Math.round(newEase * 100) / 100,
+    ease: 2.5, // Simple static ease
     interval: newInterval,
     repetitions: newRepetitions,
     nextReview,
@@ -47,3 +47,4 @@ export function calculateSM2(
 export function getQualityFromSwipe(direction: "left" | "right"): number {
   return direction === "right" ? 4 : 1;
 }
+

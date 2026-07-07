@@ -1,6 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { getUserId } from "@/lib/user";
-import { Container, Title, Text, SimpleGrid, Paper, Group, ActionIcon, RingProgress, Stack, Tooltip } from "@mantine/core";
+import { Container, Title, Text, SimpleGrid, Paper, Group, Stack, Button } from "@mantine/core";
 import { IconFlame, IconCalendarClock, IconCheck, IconPlus } from "@tabler/icons-react";
 import { DeckList } from "@/components/deck-list";
 import { SealStamp } from "@/components/ui/seal-stamp";
@@ -9,11 +9,7 @@ import isoWeek from "dayjs/plugin/isoWeek";
 
 dayjs.extend(isoWeek);
 
-function getGreeting(name: string): string {
-  const hour = new Date().getHours();
-  const time = hour < 12 ? "sáng" : hour < 18 ? "chiều" : "tối";
-  return `Chào ${name}, buổi ${time} tốt lành!`;
-}
+
 
 export default async function Home() {
   const userId = await getUserId();
@@ -22,7 +18,7 @@ export default async function Home() {
   const endOfWeek = dayjs().endOf("isoWeek").toDate();
   const startOfToday = dayjs().startOf("day").toDate();
 
-  const [user, decks, totalCards, dueCount, progress, reviewsThisWeek, learnedToday, dueReviews] = await Promise.all([
+  const [user, decks, totalCards, dueCount, progress, reviewsThisWeek, learnedToday, dueReviews, allReviews] = await Promise.all([
     prisma.user.findUnique({ where: { id: userId } }),
     prisma.deck.findMany({
       where: { userId },
@@ -42,7 +38,7 @@ export default async function Home() {
     prisma.review.count({
       where: {
         userId,
-        updatedAt: { gte: startOfToday },
+        createdAt: { gte: startOfToday },
       },
     }),
     prisma.review.findMany({
@@ -54,10 +50,37 @@ export default async function Home() {
         card: { select: { deckId: true } },
       },
     }),
+    prisma.review.findMany({
+      where: { userId },
+      select: { updatedAt: true },
+      orderBy: { updatedAt: "desc" },
+    }),
   ]);
 
   const totalLearned = progress.reduce((s, p) => s + p.cardsLearned, 0);
-  const streak = progress.length > 0 ? Math.max(...progress.map((p) => p.streak)) : 0;
+
+  // Dynamic user streak calculation
+  let streak = 0;
+  const reviewDates = allReviews.map((r) => dayjs(r.updatedAt).format("YYYY-MM-DD"));
+  const uniqueDates = Array.from(new Set(reviewDates)).sort((a, b) => b.localeCompare(a));
+  const todayStr = dayjs().format("YYYY-MM-DD");
+  const yesterdayStr = dayjs().subtract(1, "day").format("YYYY-MM-DD");
+
+  if (uniqueDates.length > 0) {
+    if (uniqueDates[0] === todayStr || uniqueDates[0] === yesterdayStr) {
+      streak = 1;
+      let expectedDate = dayjs(uniqueDates[0]);
+      for (let i = 1; i < uniqueDates.length; i++) {
+        expectedDate = expectedDate.subtract(1, "day");
+        const expectedStr = expectedDate.format("YYYY-MM-DD");
+        if (uniqueDates[i] === expectedStr) {
+          streak++;
+        } else {
+          break;
+        }
+      }
+    }
+  }
 
   // Nhóm số từ cần ôn theo deckId
   const dueCountByDeck: Record<string, number> = {};
@@ -73,9 +96,25 @@ export default async function Home() {
   }
 
   const dailyLimit = user?.newCardLimit ?? 20;
-  const dailyProgressPercent = Math.min(100, Math.round((learnedToday / dailyLimit) * 100));
+  const isStudyDisabled = learnedToday >= dailyLimit;
 
-  const decksWithProgress = decks.map((deck) => {
+  // Sắp xếp thứ tự các deck: HSK 3.0 lên đầu, HSK 2.0 tiếp theo, Giáo trình Hán ngữ xuống cuối
+  const groupOrder: Record<string, number> = {
+    "HSK_3_0": 1,
+    "HSK_2_0": 2,
+    "HANYU": 3,
+  };
+
+  const sortedDecks = [...decks].sort((a, b) => {
+    const orderA = groupOrder[a.group] ?? 99;
+    const orderB = groupOrder[b.group] ?? 99;
+    if (orderA !== orderB) {
+      return orderA - orderB;
+    }
+    return a.name.localeCompare(b.name);
+  });
+
+  const decksWithProgress = sortedDecks.map((deck) => {
     const dp = progress.find((p) => p.deckId === deck.id);
     return {
       id: deck.id,
@@ -98,81 +137,128 @@ export default async function Home() {
     { label: "CN", dayNum: 7 },
   ];
 
+  const hour = new Date().getHours();
+  const timeStr = hour < 12 ? "sáng" : hour < 18 ? "chiều" : "tối";
+
   return (
     <Container size="sm" py="lg">
-      <Group justify="space-between" align="center" mb="lg">
-        <Group gap="sm" align="center">
-          <SealStamp text="学" size={32} />
-          <div>
-            <Title order={1} fz="xl">
-              {getGreeting(user?.name ?? "bạn")}
+      <style>{`
+        @keyframes pulse {
+          0% { transform: scale(1); filter: drop-shadow(0 0 2px rgba(230,73,128,0.3)); }
+          50% { transform: scale(1.15); filter: drop-shadow(0 0 8px rgba(230,73,128,0.7)); }
+          100% { transform: scale(1); filter: drop-shadow(0 0 2px rgba(230,73,128,0.3)); }
+        }
+        @keyframes border-pulse {
+          0% { border-color: rgba(230, 73, 128, 0.4); box-shadow: 0 0 0 0 rgba(230, 73, 128, 0.2); }
+          50% { border-color: rgba(230, 73, 128, 0.8); box-shadow: 0 0 0 5px rgba(230, 73, 128, 0); }
+          100% { border-color: rgba(230, 73, 128, 0.4); box-shadow: 0 0 0 0 rgba(230, 73, 128, 0); }
+        }
+        .animate-pulse-flame {
+          animation: pulse 2s infinite ease-in-out;
+        }
+        .animate-today-glow {
+          animation: border-pulse 2s infinite ease-in-out;
+        }
+      `}</style>
+
+      {/* Dashboard Greeting Header */}
+      <Group justify="space-between" align="center" mb="lg" wrap="nowrap">
+        <Group gap="xs" align="center" style={{ minWidth: 0, flex: 1, wrap: "nowrap" }}>
+          <div style={{ flexShrink: 0 }}>
+            <SealStamp text="学" size={32} />
+          </div>
+          <div style={{ minWidth: 0, flex: 1 }}>
+            <Title order={1} fz={{ base: "lg", sm: "xl" }} style={{ 
+              whiteSpace: "nowrap", 
+              overflow: "hidden", 
+              textOverflow: "ellipsis",
+              lineHeight: 1.2
+            }}>
+              Chào {user?.name ?? "bạn"}!
             </Title>
-            <Text c="dimmed" size="sm">
-              Hôm nay học tiếp nhé!
+            <Text c="dimmed" size="xs" style={{ 
+              whiteSpace: "nowrap", 
+              overflow: "hidden", 
+              textOverflow: "ellipsis"
+            }}>
+              Buổi {timeStr} vui vẻ!
             </Text>
           </div>
         </Group>
-        <Tooltip label={`Mục tiêu ngày: ${learnedToday}/${dailyLimit} thẻ`}>
-          <Group gap={6}>
-            <RingProgress
-              size={60}
-              thickness={6}
-              roundCaps
-              sections={[{ value: dailyProgressPercent, color: "pink" }]}
-              label={
-                <Text size="xs" ta="center" fw={700} c="pink.6">
-                  {dailyProgressPercent}%
-                </Text>
-              }
-            />
-          </Group>
-        </Tooltip>
+        
+
       </Group>
 
       {/* Weekly Streak Tracker */}
-      <Paper withBorder p="md" radius="md" mb="md">
-        <Group gap="xs" mb="sm">
-          <IconFlame size={20} color="var(--mantine-color-pink-6)" />
-          <Text size="sm" fw={600}>
-            Lịch sử học tuần này (Streak: {streak} ngày)
-          </Text>
+      <Paper withBorder p="md" radius="md" mb="md" style={{ overflow: "hidden" }}>
+        <Group justify="space-between" align="center" mb="xs">
+          <Group gap="xs">
+            <div className="animate-pulse-flame" style={{ display: "flex", alignItems: "center" }}>
+              <IconFlame size={24} color="var(--mantine-color-pink-6)" style={{ fill: "var(--mantine-color-pink-6)" }} />
+            </div>
+            <div>
+              <Text size="sm" fw={700} style={{ lineHeight: 1.2 }}>
+                Chuỗi học tập
+              </Text>
+              <Text size="xs" c="dimmed">
+                {activeDays.has(dayjs().isoWeekday())
+                  ? "Tuyệt vời! Bạn đã giữ lửa hôm nay"
+                  : "Học ngay hôm nay để giữ chuỗi"}
+              </Text>
+            </div>
+          </Group>
+          <Paper withBorder px="xs" py={2} radius="md" style={{ background: "var(--mantine-color-pink-6)", borderColor: "var(--mantine-color-pink-7)", flexShrink: 0 }}>
+            <Text size="xs" fw={700} c="white">
+              {streak} NGÀY
+            </Text>
+          </Paper>
         </Group>
-        <Group gap="xs" justify="space-between" mt="sm">
+
+        <Group gap={4} justify="space-between" mt="md" wrap="nowrap">
           {weekDays.map((wd) => {
             const isCompleted = activeDays.has(wd.dayNum);
             const isToday = dayjs().isoWeekday() === wd.dayNum;
+            
             return (
               <Stack key={wd.dayNum} gap={4} align="center" style={{ flex: 1 }}>
-                <Text size="xs" c="dimmed" fw={500}>
+                <Text size="xs" c="dimmed" fw={600}>
                   {wd.label}
                 </Text>
+                
                 <div
+                  className={isToday && !isCompleted ? "animate-today-glow" : ""}
                   style={{
-                    width: 32,
-                    height: 32,
+                    width: 34,
+                    height: 34,
                     borderRadius: "50%",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
+                    position: "relative",
                     backgroundColor: isCompleted
                       ? "var(--mantine-color-pink-6)"
                       : "transparent",
-                    border: isToday
-                      ? "2px dashed var(--mantine-color-pink-6)"
+                    border: isToday && !isCompleted
+                      ? "2px dashed var(--mantine-color-pink-5)"
                       : isCompleted
-                      ? "none"
+                      ? "1px solid var(--mantine-color-pink-6)"
                       : "1px solid var(--mantine-color-gray-3)",
                     color: isCompleted
                       ? "white"
                       : isToday
                       ? "var(--mantine-color-pink-6)"
-                      : "inherit",
-                    fontWeight: isToday || isCompleted ? 600 : 400,
-                    fontSize: 12,
-                    boxShadow: isCompleted ? "0 2px 6px rgba(230, 73, 128, 0.3)" : "none",
+                      : "var(--mantine-color-gray-6)",
+                    boxShadow: isCompleted ? "0 2px 6px rgba(230, 73, 128, 0.2)" : "none",
+                    transition: "transform 0.2s ease",
                   }}
                 >
-                  {isCompleted ? "✓" : wd.dayNum === 7 ? "CN" : wd.dayNum + 1}
+                  {isCompleted ? (
+                    <IconFlame size={16} color="white" style={{ fill: "white" }} />
+                  ) : (
+                    <Text size="xs" fw={isToday ? 700 : 400}>
+                      {wd.dayNum === 7 ? "CN" : wd.dayNum + 1}
+                    </Text>
+                  )}
                 </div>
               </Stack>
             );
@@ -180,6 +266,34 @@ export default async function Home() {
         </Group>
       </Paper>
 
+      {dueCount > 0 && (
+        <Paper
+          withBorder
+          p="md"
+          radius="md"
+          mb="md"
+          style={{
+            background: "linear-gradient(135deg, rgba(230, 73, 128, 0.03) 0%, rgba(230, 73, 128, 0) 100%)",
+            borderColor: "rgba(230, 73, 128, 0.2)",
+          }}
+        >
+          <Group justify="space-between" align="center" wrap="nowrap">
+            <div>
+              <Text fw={600} size="sm">Ôn tập tổng hợp hôm nay</Text>
+              <Text size="xs" c="dimmed">Bạn có {dueCount} từ vựng từ tất cả bộ thẻ cần ôn tập.</Text>
+            </div>
+            <Button
+              color="pink"
+              size="xs"
+              radius="md"
+              component="a"
+              href="/study/today"
+            >
+              Ôn ngay
+            </Button>
+          </Group>
+        </Paper>
+      )}
 
       <SimpleGrid cols={{ base: 2 }} spacing="sm" mb="xl">
         <Paper withBorder p="md" radius="md">
@@ -213,26 +327,32 @@ export default async function Home() {
         </Paper>
       </SimpleGrid>
 
+      {totalLearned === 0 && dueCount === 0 && (
+        <Paper
+          withBorder
+          p="lg"
+          radius="md"
+          mb="xl"
+          style={{
+            borderColor: "var(--mantine-color-pink-2)",
+            backgroundColor: "rgba(230, 73, 128, 0.01)",
+          }}
+        >
+          <Text fw={600} size="md" mb={6} c="pink.6">
+            Bắt đầu học tiếng Trung ngay!
+          </Text>
+          <Text size="sm" c="dimmed" style={{ lineHeight: 1.5 }}>
+            Chào mừng bạn đến với Chinese-Learn! Hãy bấm nút học ở bất kỳ bộ thẻ HSK hoặc Giáo trình Hán ngữ nào bên dưới để bắt đầu học những từ vựng đầu tiên nhé.
+          </Text>
+        </Paper>
+      )}
+
       <Text size="sm" fw={600} mb="sm">
         Bộ thẻ của bạn
       </Text>
 
-      <DeckList decks={decksWithProgress} />
+      <DeckList decks={decksWithProgress} isStudyDisabled={isStudyDisabled} />
 
-      <ActionIcon
-        variant="filled"
-        color="pink"
-        size="xl"
-        radius="xl"
-        style={{
-          position: "fixed",
-          bottom: 80,
-          right: 16,
-          zIndex: 100,
-        }}
-      >
-        <IconPlus size={24} />
-      </ActionIcon>
     </Container>
   );
 }

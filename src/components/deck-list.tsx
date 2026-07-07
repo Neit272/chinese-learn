@@ -21,6 +21,7 @@ const MotionCard = motion.create(Card as any);
 const GROUP_LABELS: Record<string, string> = {
   HSK_2_0: "HSK 2.0",
   HSK_3_0: "HSK 3.0",
+  HANYU: "Giáo trình Hán ngữ",
   GIÁO_TRÌNH_HÁN_NGỮ: "Giáo trình Hán ngữ",
 };
 
@@ -34,7 +35,7 @@ function groupDecks(decks: DeckItem[]): Record<string, DeckItem[]> {
   return groups;
 }
 
-export function DeckList({ decks }: { decks: DeckItem[] }) {
+export function DeckList({ decks, isStudyDisabled = false }: { decks: DeckItem[]; isStudyDisabled?: boolean }) {
   const router = useRouter();
 
   if (decks.length === 0) {
@@ -47,8 +48,19 @@ export function DeckList({ decks }: { decks: DeckItem[] }) {
     );
   }
 
+  const groupOrder: Record<string, number> = {
+    HSK_3_0: 1,
+    HSK_2_0: 2,
+    HANYU: 3,
+    GIÁO_TRÌNH_HÁN_NGỮ: 3,
+  };
+
   const grouped = groupDecks(decks);
-  const groupKeys = Object.keys(grouped).sort();
+  const groupKeys = Object.keys(grouped).sort((a, b) => {
+    const orderA = groupOrder[a] ?? 99;
+    const orderB = groupOrder[b] ?? 99;
+    return orderA - orderB;
+  });
 
   return (
     <Accordion variant="separated" defaultValue={groupKeys[0]}>
@@ -102,6 +114,9 @@ export function DeckList({ decks }: { decks: DeckItem[] }) {
                           color="pink"
                           size="lg"
                           radius="xl"
+                          disabled={isStudyDisabled}
+                          style={{ opacity: isStudyDisabled ? 0.5 : 1 }}
+                          title={isStudyDisabled ? "Đã đạt giới hạn từ mới hôm nay" : "Học bộ thẻ này"}
                           onClick={(e) => {
                             e.stopPropagation();
                             router.push(`/decks/${deck.id}/study`);

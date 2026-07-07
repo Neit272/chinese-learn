@@ -32,7 +32,13 @@ function normalize(str: string): string {
   return str.trim().replace(/\s+/g, "");
 }
 
-export function TypePractice({ deck }: { deck: DeckItem }) {
+export function TypePractice({
+  deck,
+  isLimitReached = false,
+}: {
+  deck: DeckItem;
+  isLimitReached?: boolean;
+}) {
   const router = useRouter();
   const { playWord } = useAudio();
   const [cards, setCards] = useState<CardItem[]>(deck.cards);
@@ -52,12 +58,21 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
 
   const card = cards[index];
 
+  const submitWritingReview = (cardId: string) => {
+    fetch("/api/writing/review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ cardId }),
+    }).catch(() => {});
+  };
+
   const handleCheck = () => {
     if (inputState !== "idle" || !card) return;
     const isCorrect = normalize(input) === normalize(card.chinese);
     if (isCorrect) {
       setInputState("correct");
       setScore((s) => s + 1);
+      if (!isLimitReached) submitWritingReview(card.id);
     } else {
       setInput(card.chinese);
       setInputState("wrong");
@@ -81,27 +96,47 @@ export function TypePractice({ deck }: { deck: DeckItem }) {
   if (done) {
     return (
       <Container size="sm" py="xl" ta="center">
-        <Title order={2} mb="lg">
-          Hoàn thành
+        <Title order={2} mb="xs">
+          Hoàn thành tập viết
         </Title>
+        <Text c="dimmed" size="sm" mb="lg">
+          {isLimitReached
+            ? "Bạn đã hoàn thành phiên ôn tập viết chữ Hán."
+            : "Bạn đã hoàn thành tập viết và đạt giới hạn từ mới hôm nay!"}
+        </Text>
         <Group justify="center" mb="xl">
           <Card withBorder p="lg" radius="md">
             <Text fz={32} fw={700} c="pink.6">
               {score}/{cards.length}
             </Text>
             <Text size="sm" c="dimmed">
-              Điểm
+              Từ viết đạt
             </Text>
           </Card>
         </Group>
-        <Group justify="center">
+        <Group justify="center" gap="sm">
           <Button
             variant="light"
             color="pink"
-            onClick={() => router.push(`/decks/${deck.id}`)}
+            onClick={() => router.push("/")}
           >
-            Về bộ thẻ
+            Quay lại trang chủ
           </Button>
+          {score < cards.length && (
+            <Button
+              variant="filled"
+              color="pink"
+              onClick={() => {
+                setIndex(0);
+                setInput("");
+                setInputState("idle");
+                setScore(0);
+                setDone(false);
+              }}
+            >
+              Tập viết lại các từ này
+            </Button>
+          )}
         </Group>
       </Container>
     );

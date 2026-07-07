@@ -11,6 +11,7 @@ interface UserData {
   id: string;
   name: string;
   newCardLimit: number;
+  writingLimit: number;
 }
 
 export function SettingsForm({ user }: { user: UserData | null }) {
@@ -19,12 +20,28 @@ export function SettingsForm({ user }: { user: UserData | null }) {
   const { amoledMode, setAmoledMode } = useAppSettings();
   const [name, setName] = useState(user?.name ?? "");
   const [limit, setLimit] = useState(user?.newCardLimit ?? 20);
+  const [writingLimit, setWritingLimit] = useState(user?.writingLimit ?? 10);
   const [saved, setSaved] = useState(false);
+  const [loading, setLoading] = useState(false);
   const isDark = colorScheme === "dark";
 
   const handleSave = async () => {
-    setSaved(true);
-    setTimeout(() => setSaved(false), 2000);
+    setLoading(true);
+    try {
+      const res = await fetch("/api/settings", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, newCardLimit: limit, writingLimit }),
+      });
+      if (res.ok) {
+        setSaved(true);
+        setTimeout(() => setSaved(false), 2000);
+      }
+    } catch (e) {
+      console.error(e);
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -69,6 +86,31 @@ export function SettingsForm({ user }: { user: UserData | null }) {
       </Card>
 
       <Card withBorder radius="md" padding="md" mb="md">
+        <Group gap="xs" mb="md">
+          <IconCalendarClock size={18} color="var(--mantine-color-pink-5)" />
+          <Text size="sm" fw={500}>
+            Thẻ viết mới mỗi ngày
+          </Text>
+        </Group>
+        <Text ta="center" fz={28} fw={700} c="pink.6" mb="xs">
+          {Math.max(1, writingLimit)}
+        </Text>
+        <Slider
+          min={0}
+          max={100}
+          step={5}
+          value={writingLimit}
+          onChange={setWritingLimit}
+          marks={[
+            { value: 0, label: "1" },
+            { value: 50, label: "50" },
+            { value: 100, label: "100" },
+          ]}
+          mb="xl"
+        />
+      </Card>
+
+      <Card withBorder radius="md" padding="md" mb="md">
         <Group justify="space-between">
           <Group gap="xs">
             <IconMoon size={18} color="var(--mantine-color-pink-5)" />
@@ -89,28 +131,7 @@ export function SettingsForm({ user }: { user: UserData | null }) {
         </Group>
       </Card>
 
-      {isDark && (
-        <Card withBorder radius="md" padding="md" mb="md">
-          <Group justify="space-between">
-            <Group gap="xs">
-              <IconMoon size={18} color="var(--mantine-color-pink-5)" />
-              <div>
-                <Text size="sm" fw={500}>
-                  Chế độ tối sâu (OLED)
-                </Text>
-                <Text size="xs" c="dimmed">
-                  Nền đen tuyệt đối giúp tiết kiệm pin
-                </Text>
-              </div>
-            </Group>
-            <Switch
-              checked={amoledMode}
-              onChange={(e) => setAmoledMode(e.currentTarget.checked)}
-              color="pink"
-            />
-          </Group>
-        </Card>
-      )}
+
 
 
       <Card withBorder radius="md" padding="md" mb="md">
@@ -132,8 +153,8 @@ export function SettingsForm({ user }: { user: UserData | null }) {
         />
       </Card>
 
-      <Button fullWidth color="pink" onClick={handleSave}>
-        {saved ? "Đã lưu" : "Lưu"}
+      <Button fullWidth color="pink" onClick={handleSave} loading={loading} disabled={loading}>
+        {saved ? "Đã lưu thành công" : "Lưu cài đặt"}
       </Button>
     </>
   );

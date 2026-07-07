@@ -2,7 +2,7 @@
   "name": "HSK 3.0 - Cấp 1",
   "group": "HSK_3_0",
   "hskLevel": 1,
-  "cardCount": 541,
+  "cardCount": 540,
   "cards": [
     {
       "id": "cmqvh88ec00bs8dm6v8t6ebor",
@@ -3522,14 +3522,6 @@
       "pinyin": "/xī/",
       "meaning": "Tây",
       "exampleSentence": "火车站的西边有一个公园。 (Phía tây nhà ga có một công viên.)",
-      "notes": "HSK 3.0 - Cấp 1"
-    },
-    {
-      "id": "cmqvh88eb00am8dm6swhti4yi",
-      "chinese": "西边",
-      "pinyin": "/xībiān/",
-      "meaning": "",
-      "exampleSentence": "",
       "notes": "HSK 3.0 - Cấp 1"
     },
     {

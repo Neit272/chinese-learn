@@ -2,7 +2,7 @@
   "name": "HSK 2.0 - Cấp 4",
   "group": "HSK_2_0",
   "hskLevel": 4,
-  "cardCount": 598,
+  "cardCount": 595,
   "cards": [
     {
       "id": "cmqvh89gl0bjn8dm684noqf8h",
@@ -741,14 +741,6 @@
       "notes": "HSK 2.0 - Cấp 4"
     },
     {
-      "id": "cmqvh89gf0b8w8dm6x58lm7m3",
-      "chinese": "分之",
-      "pinyin": "fēn zhī",
-      "meaning": "",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 4"
-    },
-    {
       "id": "cmqvh89gg0b9f8dm6ginuusjj",
       "chinese": "刚刚",
       "pinyin": "gāng gang",
@@ -1201,14 +1193,6 @@
       "chinese": "吸引",
       "pinyin": "xī yǐn",
       "meaning": "Thu hút",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 4"
-    },
-    {
-      "id": "cmqvh89gl0bj88dm69q7fig0j",
-      "chinese": "呀",
-      "pinyin": "ya",
-      "meaning": "",
       "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 4"
     },
@@ -3730,14 +3714,6 @@
       "pinyin": "wǎng qiú",
       "meaning": "quần vợt",
       "exampleSentence": "他喜欢打网球。 Anh ấy thích chơi quần vợt.",
-      "notes": "HSK 2.0 - Cấp 4"
-    },
-    {
-      "id": "cmqvh89gl0bhz8dm6158bloos",
-      "chinese": "网站",
-      "pinyin": "wǎng zhàn",
-      "meaning": "trang web",
-      "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 4"
     },
     {

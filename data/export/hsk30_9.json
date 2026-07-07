@@ -2,16 +2,8 @@
   "name": "HSK 3.0 - Cấp 9",
   "group": "HSK_3_0",
   "hskLevel": 9,
-  "cardCount": 1976,
+  "cardCount": 1690,
   "cards": [
-    {
-      "id": "cmqvh89cj0acm8dm6j578kjqg",
-      "chinese": "一一",
-      "pinyin": "yī yī",
-      "meaning": "one by one; one after another",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
     {
       "id": "cmqvh89cf09qg8dm6spbgocds",
       "chinese": "一体",
@@ -74,14 +66,6 @@
       "pinyin": "yī zǎo",
       "meaning": "sáng sớm, từ sớm",
       "exampleSentence": "考察队一早便启程深入原始森林，探寻稀有物种的踪迹。 (Đoàn khảo sát đã khởi hành từ sáng sớm để đi sâu vào rừng nguyên sinh, tìm kiếm dấu vết của các loài quý hiếm.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09p48dm6yc1tpdyz",
-      "chinese": "一瞬间",
-      "pinyin": "yī shùn jiān",
-      "meaning": "split second",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -197,14 +181,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09cq8dm63rra6vd6",
-      "chinese": "上述",
-      "pinyin": "shàng shù",
-      "meaning": "aforementioned; above-mentioned",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cf09pu8dm6nwrex9la",
       "chinese": "下令",
       "pinyin": "xià lìng",
@@ -301,27 +277,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09wy8dm63coxj7lz",
-      "chinese": "不已",
-      "pinyin": "bù yǐ",
-      "meaning": "endlessly; incessantly",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch09z18dm6289vbw58",
       "chinese": "不惜",
       "pinyin": "bù xī",
       "meaning": "không tiếc, không ngần ngại",
       "exampleSentence": "为实现民族复兴的宏伟目标，吾辈当不惜一切代价，砥砺前行。 (Để đạt được mục tiêu vĩ đại phục hưng dân tộc, thế hệ chúng ta phải không tiếc bất cứ giá nào, kiên cường tiến bước.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09e48dm6dot6rjkk",
-      "chinese": "不适",
-      "pinyin": "bù shì",
-      "meaning": "unwell; indisposed; out of sorts",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -346,14 +306,6 @@
       "pinyin": "zhuān lán",
       "meaning": "Chuyên mục, cột báo",
       "exampleSentence": "这位评论员的专栏文章，常以其犀利的笔触揭示社会症结。 (Các bài viết chuyên mục của nhà bình luận này thường dùng ngòi bút sắc sảo để vạch trần những vấn đề nhức nhối của xã hội.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09qy8dm6n2d5g9wc",
-      "chinese": "专注",
-      "pinyin": "zhuān zhù",
-      "meaning": "to focus; to concentrate; to give one's full attention",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -394,14 +346,6 @@
       "pinyin": "shìjiān",
       "meaning": "trần gian, thế gian",
       "exampleSentence": "世间纷繁复杂，唯有真挚情感方能永恒不朽。 (Thế gian phức tạp và rắc rối, chỉ có tình cảm chân thành mới có thể trường tồn bất diệt.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0abf8dm6m12mp7ag",
-      "chinese": "业",
-      "pinyin": "Yè",
-      "meaning": "surname Ye",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -613,27 +557,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0aan8dm6mr9498pc",
-      "chinese": "之所以",
-      "pinyin": "zhī suǒ yǐ",
-      "meaning": "(after a noun N and before a predicate P) the reason why N P; Example: 我之所以讨厌他 \"the reason why I dislike him (is ...)\"",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ags8dm6c2jm8yxq",
       "chinese": "乌云",
       "pinyin": "wūyún",
       "meaning": "Mây đen, mây giông",
       "exampleSentence": "政治舞台上乌云密布，预示着一场深刻的变革即将到来。 (Mây đen bao phủ sân khấu chính trị, báo hiệu một cuộc cải cách sâu rộng sắp đến.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc098r8dm6j0e9t7gc",
-      "chinese": "乐器",
-      "pinyin": "yuè qì",
-      "meaning": "musical instrument",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -682,22 +610,6 @@
       "pinyin": "xiāng xia",
       "meaning": "nông thôn, thôn quê",
       "exampleSentence": "厌倦都市喧嚣，他毅然决然归隐乡下，寻求心灵宁静。 (Chán ghét sự ồn ào của đô thị, anh ấy kiên quyết về ẩn mình ở vùng quê, tìm kiếm sự bình yên trong tâm hồn.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09cr8dm66jih4s5l",
-      "chinese": "书籍",
-      "pinyin": "shū jí",
-      "meaning": "books; works",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09sz8dm6btea1ivl",
-      "chinese": "书面",
-      "pinyin": "shū miàn",
-      "meaning": "in writing; written",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -754,14 +666,6 @@
       "pinyin": "shì jì",
       "meaning": "thành tích, việc làm",
       "exampleSentence": "革命先烈的光辉事迹，激励着后人砥砺前行，为民族复兴而奋斗。 (Những sự tích vẻ vang của các liệt sĩ cách mạng đã truyền cảm hứng cho thế hệ sau nỗ lực tiến lên, đấu tranh vì sự phục hưng của dân tộc.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc098n8dm6ywqjptn4",
-      "chinese": "事项",
-      "pinyin": "shì xiàng",
-      "meaning": "matter; item",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -858,22 +762,6 @@
       "pinyin": "qīn jìn",
       "meaning": "Thân thiết, gần gũi",
       "exampleSentence": "在纷繁复杂的世界中，人们渴望亲近自然以寻求慰藉。 (Trong một thế giới phức tạp và đầy biến động, con người khao khát được gần gũi với thiên nhiên để tìm kiếm sự an ủi.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09ar8dm6pwic7te3",
-      "chinese": "人为",
-      "pinyin": "rén wéi",
-      "meaning": "artificial; man-made; having human cause or origin; human attempt or effort",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a9o8dm6pvtin1wi",
-      "chinese": "人体",
-      "pinyin": "rén tǐ",
-      "meaning": "human body",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -981,43 +869,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0abg8dm6pby4tivu",
-      "chinese": "从未",
-      "pinyin": "cóng wèi",
-      "meaning": "never",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09l18dm62kbqf006",
-      "chinese": "从来不",
-      "pinyin": "cóng lái bù",
-      "meaning": "never",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0abt8dm6ambhyv63",
-      "chinese": "他人",
-      "pinyin": "tā rén",
-      "meaning": "another person; sb else; other people",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09jp8dm6142r90j9",
       "chinese": "代理人",
       "pinyin": "dài lǐ rén",
       "meaning": "người đại diện, đại lý",
       "exampleSentence": "在复杂的国际谈判中，他作为全权代理人，秉持国家利益，据理力争。 (Trong các cuộc đàm phán quốc tế phức tạp, anh ấy với tư cách là người đại diện toàn quyền, kiên định bảo vệ lợi ích quốc gia, tranh luận có lý lẽ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ad78dm6b7dfn862",
-      "chinese": "以",
-      "pinyin": "yǐ",
-      "meaning": "old variant of 以",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -1058,22 +914,6 @@
       "pinyin": "rèn yì",
       "meaning": "tùy ý, ngẫu nhiên",
       "exampleSentence": "任何组织都不能任意更改既定规章，否则将秩序大乱。 (Không tổ chức nào được phép tùy tiện thay đổi các quy định đã định, nếu không trật tự sẽ bị xáo trộn nghiêm trọng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a5o8dm611iyv2yn",
-      "chinese": "众人",
-      "pinyin": "zhòng rén",
-      "meaning": "everyone",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a4x8dm69xu7fl12",
-      "chinese": "优",
-      "pinyin": "yōu",
-      "meaning": "excellent; superior",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -1237,22 +1077,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09n68dm6ovwzwbjo",
-      "chinese": "体温",
-      "pinyin": "tǐ wēn",
-      "meaning": "(body) temperature",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a788dm6ru1kjbp3",
-      "chinese": "体系",
-      "pinyin": "tǐ xì",
-      "meaning": "system; setup",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0aeq8dm66wirqd3s",
       "chinese": "体裁",
       "pinyin": "tǐcái",
@@ -1285,27 +1109,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09q28dm64ltkylmi",
-      "chinese": "何处",
-      "pinyin": "hé chù",
-      "meaning": "whence; where",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09wf8dm6jarqwcoe",
       "chinese": "何必",
       "pinyin": "hé bì",
       "meaning": "hà tất, cần gì",
       "exampleSentence": "既已明知不可为，又何必劳心费神，徒增困扰？ (Đã biết rõ là không thể làm được, vậy hà tất phải hao tâm tốn sức, chỉ thêm phiền phức?)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a868dm6dru312yf",
-      "chinese": "何时",
-      "pinyin": "hé shí",
-      "meaning": "when",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -1522,14 +1330,6 @@
       "pinyin": "bǎo mǔ",
       "meaning": "bảo mẫu, vú em",
       "exampleSentence": "她不仅是孩子的保姆，更是家庭和谐的守护者。 (Cô ấy không chỉ là bảo mẫu của bọn trẻ, mà còn là người bảo vệ sự hòa thuận trong gia đình.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09pl8dm6gdgiu84g",
-      "chinese": "保管",
-      "pinyin": "bǎo guǎn",
-      "meaning": "to hold in safekeeping; to have in one's care; to guarantee; certainly; surely; custodian; curator",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -1829,38 +1629,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0ab68dm6aouie9yd",
-      "chinese": "公寓",
-      "pinyin": "gōng yù",
-      "meaning": "apartment building; block of flats",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc098t8dm6wqd8yh73",
-      "chinese": "公益",
-      "pinyin": "gōng yì",
-      "meaning": "public good; public welfare; public interest",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09ya8dm60dduywv0",
-      "chinese": "公积金",
-      "pinyin": "gōng jī jīn",
-      "meaning": "official reserves; accumulated fund",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09t08dm6ovcwlxgx",
-      "chinese": "公车",
-      "pinyin": "gōng chē",
-      "meaning": "bus; abbr. for 公共汽车; car belonging to an organization and used by its members (government car, police car, company car etc); abbr. for 公务用车",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09wc8dm6cudn294h",
       "chinese": "共识",
       "pinyin": "gòng shí",
@@ -1922,14 +1690,6 @@
       "pinyin": "jiān",
       "meaning": "kiêm, đồng thời",
       "exampleSentence": "他兼任项目经理与技术总监，可谓一人身兼数职。 (Anh ấy kiêm nhiệm chức vụ quản lý dự án và giám đốc kỹ thuật, có thể nói là một người đảm nhiệm nhiều chức vụ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09ik8dm6o79fkc18",
-      "chinese": "内阁",
-      "pinyin": "nèi gé",
-      "meaning": "(government) cabinet",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -2021,14 +1781,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09jv8dm61rtgpz5b",
-      "chinese": "几率",
-      "pinyin": "jī lǜ",
-      "meaning": "probability; odds",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a1n8dm6lyt5zlcp",
       "chinese": "凤凰",
       "pinyin": "Fèng huáng",
@@ -2082,14 +1834,6 @@
       "pinyin": "chū shǒu",
       "meaning": "Ra tay, hành động",
       "exampleSentence": "在关键时刻，他果断出手，力挽狂澜，避免了更大的损失。 (Vào thời khắc quan trọng, anh ấy đã ra tay quyết đoán, xoay chuyển tình thế, tránh được những tổn thất lớn hơn.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09le8dm6bnaxl40r",
-      "chinese": "出版社",
-      "pinyin": "chū bǎn shè",
-      "meaning": "publishing house",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -2221,22 +1965,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0acd8dm68rwqhdcs",
-      "chinese": "制",
-      "pinyin": "zhì",
-      "meaning": "system; to control; to regulate; variant of 制",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09ew8dm6250ap26a",
-      "chinese": "制品",
-      "pinyin": "zhì pǐn",
-      "meaning": "products; goods",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09xx8dm6wbtemdzt",
       "chinese": "制服",
       "pinyin": "zhì fú",
@@ -2346,22 +2074,6 @@
       "pinyin": "jù qíng",
       "meaning": "cốt truyện, tình tiết",
       "exampleSentence": "这部电影的剧情跌宕起伏，引人入胜。 (Cốt truyện của bộ phim này đầy kịch tính và hấp dẫn.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09oa8dm68cdmvojg",
-      "chinese": "剧组",
-      "pinyin": "jù zǔ",
-      "meaning": "cast and crew; performers and production team",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09sg8dm6x8l2tnfj",
-      "chinese": "剩余",
-      "pinyin": "shèng yú",
-      "meaning": "remainder; surplus",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -2557,14 +2269,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09pm8dm63uc9psa7",
-      "chinese": "卡片",
-      "pinyin": "kǎ piàn",
-      "meaning": "card",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a4z8dm6wycw12q3",
       "chinese": "卡车",
       "pinyin": "kǎ chē",
@@ -2610,14 +2314,6 @@
       "pinyin": "jí",
       "meaning": "tức là, ngay lập tức",
       "exampleSentence": "真正的智慧，即洞悉事物的本质，而非囿于表象。 (Trí tuệ thực sự, tức là nhìn thấu bản chất của sự vật, chứ không phải bị giới hạn bởi vẻ bề ngoài.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0aaj8dm6j4qz0ax5",
-      "chinese": "即便",
-      "pinyin": "jí biàn",
-      "meaning": "even if; even though; right away; immediately",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -2725,30 +2421,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0aay8dm60ufg1sy5",
-      "chinese": "原本",
-      "pinyin": "yuán běn",
-      "meaning": "originally; original",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09ww8dm6hy31yyxh",
-      "chinese": "及其",
-      "pinyin": "jí qí",
-      "meaning": "(conjunction linking two nouns) and its ...; and their ...; and his ...; and her ...",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09vc8dm6zq81vxg9",
-      "chinese": "友情",
-      "pinyin": "yǒu qíng",
-      "meaning": "friendly feelings; friendship",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09fn8dm6bft705si",
       "chinese": "双胞胎",
       "pinyin": "shuāng bāo tāi",
@@ -2794,14 +2466,6 @@
       "pinyin": "fà xíng",
       "meaning": "kiểu tóc",
       "exampleSentence": "她那精心打理的发型，彰显出其不凡的品味与自信。 (Kiểu tóc được chăm chút tỉ mỉ của cô ấy thể hiện gu thẩm mỹ và sự tự tin phi thường của cô.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09vb8dm69tp2dkto",
-      "chinese": "发布会",
-      "pinyin": "fā bù huì",
-      "meaning": "news conference; briefing",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -2906,14 +2570,6 @@
       "pinyin": "dié",
       "meaning": "gấp, chồng",
       "exampleSentence": "面对层层叠叠的挑战，他依然保持着乐观的心态，从容应对。 (Đối mặt với những thách thức chồng chất, anh ấy vẫn giữ thái độ lạc quan và bình tĩnh đối phó.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a7a8dm68566t8se",
-      "chinese": "口味",
-      "pinyin": "kǒu wèi",
-      "meaning": "a person's preferences; tastes (in food); flavor",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -3045,14 +2701,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09x08dm6j0dc6xw4",
-      "chinese": "同伴",
-      "pinyin": "tóng bàn",
-      "meaning": "companion; comrade; fellow",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ad18dm6xk5xpkrs",
       "chinese": "同志",
       "pinyin": "tóng zhì",
@@ -3093,14 +2741,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09ka8dm6bq04t5x8",
-      "chinese": "同类",
-      "pinyin": "tóng lèi",
-      "meaning": "similar; same type; alike",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0afe8dm6opsbvifp",
       "chinese": "同胞",
       "pinyin": "tóngbāo",
@@ -3117,14 +2757,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09ey8dm6p4a8sa00",
-      "chinese": "后代",
-      "pinyin": "hòu dài",
-      "meaning": "descendant; progeny; posterity; later ages; later generations",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09ks8dm643qptqrv",
       "chinese": "后台",
       "pinyin": "hòu tái",
@@ -3138,14 +2770,6 @@
       "pinyin": "hòu bèi",
       "meaning": "dự bị, dự phòng",
       "exampleSentence": "危机时刻，充足的后备力量是保障社会稳定的基石。 (Trong thời điểm khủng hoảng, lực lượng dự bị đầy đủ là nền tảng đảm bảo sự ổn định xã hội.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc097t8dm6aikek6sn",
-      "chinese": "后期",
-      "pinyin": "hòu qī",
-      "meaning": "late stage; later period",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -3325,14 +2949,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a648dm648kk58hv",
-      "chinese": "哎呀",
-      "pinyin": "āi yā",
-      "meaning": "interjection of wonder, shock or admiration",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09xl8dm65kj8ywc5",
       "chinese": "哭泣",
       "pinyin": "kū qì",
@@ -3354,14 +2970,6 @@
       "pinyin": "hēng",
       "meaning": "hừ, ngân nga",
       "exampleSentence": "面对对方的无理指责，他只是轻蔑地哼了一声，不予置评。 (Đối mặt với những lời buộc tội vô lý từ đối phương, anh ấy chỉ khinh thường hừ một tiếng, không đưa ra bất kỳ bình luận nào.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ac18dm62m4xo6i6",
-      "chinese": "唉",
-      "pinyin": "āi",
-      "meaning": "interjection or grunt of agreement or recognition (e.g. yes, it's me!); to sigh",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -3453,14 +3061,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09jw8dm6yvtsl0iq",
-      "chinese": "嗓子",
-      "pinyin": "sǎng zi",
-      "meaning": "throat; voice",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0anp8dm6sop9yw01",
       "chinese": "嘱托",
       "pinyin": "zhǔtuō",
@@ -3474,14 +3074,6 @@
       "pinyin": "zuǐ chún",
       "meaning": "môi",
       "exampleSentence": "她轻启朱唇，娓娓道来那段尘封已久的往事。 (Cô ấy nhẹ nhàng hé môi đỏ, từ từ kể lại câu chuyện xưa đã bị lãng quên từ lâu.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0abn8dm69vytrbnl",
-      "chinese": "嘿",
-      "pinyin": "hēi",
-      "meaning": "hey",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -3597,51 +3189,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a0w8dm660v2oiv4",
-      "chinese": "国土",
-      "pinyin": "guó tǔ",
-      "meaning": "country's territory; national land",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09k98dm60cskofx9",
-      "chinese": "国防",
-      "pinyin": "guó fáng",
-      "meaning": "national defense",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a628dm6ze9m235a",
-      "chinese": "图像",
-      "pinyin": "tú xiàng",
-      "meaning": "image; picture; graphic",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09lz8dm666fcf7ba",
       "chinese": "圈子",
       "pinyin": "quān zi",
       "meaning": "vòng tròn, giới",
       "exampleSentence": "在学术圈子中，声誉与人脉往往相辅相成。 (Trong giới học thuật, danh tiếng và các mối quan hệ thường bổ sung cho nhau.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09c68dm6rdirsub6",
-      "chinese": "土壤",
-      "pinyin": "tǔ rǎng",
-      "meaning": "soil",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09cw8dm61afq0r6o",
-      "chinese": "在线",
-      "pinyin": "zài xiàn",
-      "meaning": "online",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -3770,14 +3322,6 @@
       "pinyin": "jī yú",
       "meaning": "dựa trên, căn cứ vào",
       "exampleSentence": "基于对历史的深刻洞察，他提出了独到的社会发展理论。 (Dựa trên sự thấu hiểu sâu sắc về lịch sử, ông đã đưa ra một lý thuyết phát triển xã hội độc đáo.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ab58dm6jsfr57rg",
-      "chinese": "基因",
-      "pinyin": "jī yīn",
-      "meaning": "gene (loanword)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -3925,14 +3469,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09r08dm6v7yt9cji",
-      "chinese": "备用",
-      "pinyin": "bèi yòng",
-      "meaning": "reserve; spare; alternate; backup",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cf09qm8dm605q0ibi7",
       "chinese": "复合",
       "pinyin": "fù hé",
@@ -3973,27 +3509,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch09z68dm6a3g1cbo1",
-      "chinese": "外婆",
-      "pinyin": "wài pó",
-      "meaning": "(coll.) mother's mother; maternal grandmother",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0afy8dm6c1tzto01",
       "chinese": "外币",
       "pinyin": "wàibì",
       "meaning": "ngoại tệ",
       "exampleSentence": "中央银行审慎管理外币储备，以维护国家经济稳定。 (Ngân hàng trung ương quản lý thận trọng dự trữ ngoại tệ để duy trì sự ổn định kinh tế quốc gia.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09do8dm6u727uavv",
-      "chinese": "外形",
-      "pinyin": "wài xíng",
-      "meaning": "figure; shape; external form; contour",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4013,14 +3533,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a4f8dm662971c2f",
-      "chinese": "外表",
-      "pinyin": "wài biǎo",
-      "meaning": "external; outside; outward appearance",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ag28dm6tonqhm9g",
       "chinese": "外资",
       "pinyin": "wàizī",
@@ -4029,43 +3541,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a0n8dm6j6cx0cti",
-      "chinese": "多余",
-      "pinyin": "duō yú",
-      "meaning": "superfluous; unnecessary; surplus",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0ajg8dm64at8hjvw",
       "chinese": "夜宵",
       "pinyin": "yèxiāo",
       "meaning": "bữa ăn đêm, đồ ăn khuya",
       "exampleSentence": "华灯初上，街边夜宵摊点人头攒动，尽显人间烟火气。 (Khi đèn đường vừa lên, các quán ăn đêm ven đường đông đúc người qua lại, thể hiện rõ nét không khí nhộn nhịp của cuộc sống.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a9s8dm6le478h08",
-      "chinese": "夜晚",
-      "pinyin": "yè wǎn",
-      "meaning": "night",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a438dm670whh558",
-      "chinese": "大厦",
-      "pinyin": "dà shà",
-      "meaning": "(used in the names of grand buildings such as 百老汇大厦 Broadway Mansions (in Shanghai) or 帝国大厦 Empire State Building etc)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09xt8dm6r3glvqb6",
-      "chinese": "大地",
-      "pinyin": "dà dì",
-      "meaning": "earth; mother earth",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4090,14 +3570,6 @@
       "pinyin": "dà piàn",
       "meaning": "phim bom tấn, diện tích lớn",
       "exampleSentence": "窗外是一望无垠的大片农田，生机勃勃，令人心旷神怡。 (Ngoài cửa sổ là một cánh đồng rộng lớn bất tận, tràn đầy sức sống, khiến lòng người thư thái.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc09848dm6pty6grzp",
-      "chinese": "大选",
-      "pinyin": "dà xuǎn",
-      "meaning": "general election",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4189,35 +3661,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09gy8dm61r9g0eec",
-      "chinese": "头晕",
-      "pinyin": "tóu yūn",
-      "meaning": "dizzy",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc09908dm6u5sej91f",
       "chinese": "头衔",
       "pinyin": "tóu xián",
       "meaning": "chức danh, danh hiệu",
       "exampleSentence": "他虽身居高位，享有诸多显赫头衔，却始终保持谦逊本色。 (Mặc dù ông ấy ở vị trí cao, có nhiều chức danh hiển hách, nhưng vẫn luôn giữ bản chất khiêm tốn.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a8j8dm6jc6i64sc",
-      "chinese": "头部",
-      "pinyin": "tóu bù",
-      "meaning": "head",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09k28dm6b2hbblf3",
-      "chinese": "夸",
-      "pinyin": "kuā",
-      "meaning": "used in 克",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4237,14 +3685,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0aad8dm6oizdn70m",
-      "chinese": "奇迹",
-      "pinyin": "qí jì",
-      "meaning": "miracle; miraculous; wonder; marvel",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc09948dm6k7sdh9na",
       "chinese": "契约",
       "pinyin": "qì yuē",
@@ -4258,14 +3698,6 @@
       "pinyin": "bēn",
       "meaning": "chạy, lao về",
       "exampleSentence": "面对挑战，他义无反顾地奔向成功的彼岸。 (Đối mặt với thử thách, anh ấy không chút do dự lao về phía bờ bến thành công.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a6m8dm6v93oetrg",
-      "chinese": "奖品",
-      "pinyin": "jiǎng pǐn",
-      "meaning": "award; prize",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4293,27 +3725,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a0l8dm6xm1tm66w",
-      "chinese": "奥运会",
-      "pinyin": "Aò yùn huì",
-      "meaning": "abbr. for 奥林匹克运动会; Olympic Games; the Olympics",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09od8dm66alxkydq",
       "chinese": "奴隶",
       "pinyin": "nú lì",
       "meaning": "Nô lệ",
       "exampleSentence": "历史的车轮滚滚向前，奴隶制度早已被文明社会所唾弃。 (Bánh xe lịch sử không ngừng lăn về phía trước, chế độ nô lệ từ lâu đã bị xã hội văn minh ruồng bỏ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc09778dm62dx17nwy",
-      "chinese": "好坏",
-      "pinyin": "hǎo huài",
-      "meaning": "good or bad; good and bad; standard; quality; (coll.) very bad",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4325,27 +3741,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09hk8dm65dt7rrd5",
-      "chinese": "好感",
-      "pinyin": "hǎo gǎn",
-      "meaning": "good opinion; favorable impression",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09f08dm61h60naa3",
       "chinese": "好比",
       "pinyin": "hǎo bǐ",
       "meaning": "ví như, giống như",
       "exampleSentence": "知识的积累好比建造高塔，需日积月累方能巍然屹立。 (Việc tích lũy kiến thức giống như xây dựng một tòa tháp cao, cần tích lũy từng ngày mới có thể đứng vững.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a6a8dm69i9bly2e",
-      "chinese": "好笑",
-      "pinyin": "hǎo xiào",
-      "meaning": "laughable; funny; ridiculous",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4397,14 +3797,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a798dm6d3p9wsg5",
-      "chinese": "姿势",
-      "pinyin": "zī shì",
-      "meaning": "posture; position",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cf09ss8dm6g4ginu88",
       "chinese": "姿态",
       "pinyin": "zī tài",
@@ -4434,14 +3826,6 @@
       "pinyin": "niáng",
       "meaning": "mẹ, phụ nữ",
       "exampleSentence": "远嫁女儿每逢佳节，总会心系娘家，遥寄思念。 (Con gái lấy chồng xa, mỗi dịp lễ tết đều nhớ về nhà mẹ đẻ, gửi gắm nỗi nhớ thương.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0aci8dm6h215mra5",
-      "chinese": "婚姻",
-      "pinyin": "hūn yīn",
-      "meaning": "matrimony; wedding; marriage",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4493,14 +3877,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cc096t8dm60xjyfyrw",
-      "chinese": "存放",
-      "pinyin": "cún fàng",
-      "meaning": "to deposit; to store; to leave in sb's care",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0aa78dm6aoz89rci",
       "chinese": "孤单",
       "pinyin": "gū dān",
@@ -4522,14 +3898,6 @@
       "pinyin": "xué yè",
       "meaning": "việc học",
       "exampleSentence": "青年学子当以学业为重，方能不负韶华，报效国家。 (Học sinh, sinh viên trẻ nên đặt việc học lên hàng đầu để không phụ tuổi thanh xuân và cống hiến cho đất nước.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09bw8dm6j1u72pne",
-      "chinese": "学历",
-      "pinyin": "xué lì",
-      "meaning": "educational background; academic qualifications",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4653,22 +4021,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a8d8dm60kgaujyt",
-      "chinese": "实话",
-      "pinyin": "shí huà",
-      "meaning": "truth",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09at8dm63fh73acl",
-      "chinese": "实质",
-      "pinyin": "shí zhì",
-      "meaning": "substance; essence",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09hp8dm6wwdiwvix",
       "chinese": "宠",
       "pinyin": "chǒng",
@@ -4741,14 +4093,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09ta8dm6yl62ijou",
-      "chinese": "害羞",
-      "pinyin": "hài xiū",
-      "meaning": "shy; embarrassed; bashful",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0aco8dm6udpk5rm2",
       "chinese": "家伙",
       "pinyin": "jiā huo",
@@ -4794,14 +4138,6 @@
       "pinyin": "fù wēng",
       "meaning": "phú ông, triệu phú",
       "exampleSentence": "这位白手起家的富翁以其慷慨的捐赠而闻名遐迩。 (Vị tỷ phú tự thân này nổi tiếng với những khoản quyên góp hào phóng của mình.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09ef8dm6dxl3mgx8",
-      "chinese": "富裕",
-      "pinyin": "Fù yù",
-      "meaning": "Fuyu county in Qiqihar 齐齐哈尔, Heilongjiang",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -4853,14 +4189,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09rl8dm6vwby7i6i",
-      "chinese": "导师",
-      "pinyin": "dǎo shī",
-      "meaning": "tutor; teacher; academic advisor",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a8l8dm6n5tmicys",
       "chinese": "导弹",
       "pinyin": "dǎo dàn",
@@ -4909,14 +4237,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09s58dm6f3dygni5",
-      "chinese": "小区",
-      "pinyin": "xiǎo qū",
-      "meaning": "neighborhood; district",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09gq8dm69bl0b7j5",
       "chinese": "小品",
       "pinyin": "xiǎo pǐn",
@@ -4941,14 +4261,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09iv8dm6n71vbzn3",
-      "chinese": "少见",
-      "pinyin": "shǎo jiàn",
-      "meaning": "rare; seldom seen; (formal) it's a rare pleasure to see you",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a8y8dm6i29mpnma",
       "chinese": "尚",
       "pinyin": "Shàng",
@@ -4962,14 +4274,6 @@
       "pinyin": "shàng wèi",
       "meaning": "chưa, vẫn chưa",
       "exampleSentence": "调查结果尚未公布，各方对此事件仍众说纷纭。 (Kết quả điều tra vẫn chưa được công bố, các bên vẫn còn nhiều ý kiến trái chiều về sự việc này.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ab38dm6n9nf6ak3",
-      "chinese": "尴尬",
-      "pinyin": "gān gà",
-      "meaning": "awkward; embarrassed",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -5037,14 +4341,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09yd8dm6qyc45zyk",
-      "chinese": "屋顶",
-      "pinyin": "wū dǐng",
-      "meaning": "roof",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ado8dm6jdkp1qru",
       "chinese": "属相",
       "pinyin": "shǔxiàng",
@@ -5058,14 +4354,6 @@
       "pinyin": "tú shā",
       "meaning": "thảm sát, tàn sát",
       "exampleSentence": "历史昭示我们，种族清洗与大规模屠杀乃是反人类的罪行。 (Lịch sử cho chúng ta thấy rằng thanh lọc sắc tộc và thảm sát quy mô lớn là tội ác chống lại loài người.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a5x8dm60ti33f8l",
-      "chinese": "履行",
-      "pinyin": "lǚ xíng",
-      "meaning": "to fulfill (one's obligations); to carry out (a task); to implement (an agreement); to perform",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -5101,14 +4389,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09or8dm60dc0022m",
-      "chinese": "崭新",
-      "pinyin": "zhǎn xīn",
-      "meaning": "brand new",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0aj28dm6375sv1x5",
       "chinese": "巡回",
       "pinyin": "xúnhuí",
@@ -5141,14 +4421,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09wm8dm6rr3uqkv4",
-      "chinese": "工地",
-      "pinyin": "gōng dì",
-      "meaning": "construction site",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cf09qe8dm677wcd8eb",
       "chinese": "巧合",
       "pinyin": "qiǎo hé",
@@ -5162,14 +4434,6 @@
       "pinyin": "jù rén",
       "meaning": "người khổng lồ, vĩ nhân",
       "exampleSentence": "他是文学史上的一位巨人，其作品影响深远。 (Ông ấy là một người khổng lồ trong lịch sử văn học, các tác phẩm của ông có ảnh hưởng sâu rộng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc096v8dm6k06jxk6r",
-      "chinese": "巨型",
-      "pinyin": "jù xíng",
-      "meaning": "giant; enormous",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -5221,14 +4485,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a558dm6kuxj3r1l",
-      "chinese": "帝国",
-      "pinyin": "dì guó",
-      "meaning": "empire; imperial",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch09z48dm6gdw3mezi",
       "chinese": "席",
       "pinyin": "Xí",
@@ -5258,14 +4514,6 @@
       "pinyin": "chuáng",
       "meaning": "tòa, căn",
       "exampleSentence": "这座古朴的图书馆，共由三幢连体建筑构成，气势恢宏。 (Thư viện cổ kính này được tạo thành từ ba tòa nhà liền kề, mang một vẻ hùng vĩ tráng lệ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch09ys8dm6sw2foow2",
-      "chinese": "平民",
-      "pinyin": "píng mín",
-      "meaning": "ordinary people; commoner; civilian",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -5373,14 +4621,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09tg8dm6nq24q01r",
-      "chinese": "庞大",
-      "pinyin": "páng dà",
-      "meaning": "huge; enormous; tremendous",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a378dm6tfo38fq2",
       "chinese": "废",
       "pinyin": "fèi",
@@ -5405,14 +4645,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a2h8dm67rajv39w",
-      "chinese": "度假",
-      "pinyin": "dù jià",
-      "meaning": "to go on holidays; to spend one's vacation",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09nd8dm6mvl6e5yc",
       "chinese": "廉价",
       "pinyin": "lián jià",
@@ -5426,22 +4658,6 @@
       "pinyin": "Yán",
       "meaning": "kéo dài, trì hoãn",
       "exampleSentence": "优秀文化的精髓，往往能延绵不绝，泽被后世。 (Tinh hoa của nền văn hóa ưu tú thường có thể kéo dài không ngừng, ban phước cho hậu thế.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09mp8dm6bnaxvfbl",
-      "chinese": "建筑物",
-      "pinyin": "jiàn zhù wù",
-      "meaning": "building; structure; edifice",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a9y8dm657pzwlrn",
-      "chinese": "开口",
-      "pinyin": "kāi kǒu",
-      "meaning": "to open one's mouth; to start to talk",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -5549,22 +4765,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09qz8dm62lf7rb7c",
-      "chinese": "弱点",
-      "pinyin": "ruò diǎn",
-      "meaning": "weak point; failing",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09eh8dm6ldi4ap6g",
-      "chinese": "弹性",
-      "pinyin": "tán xìng",
-      "meaning": "flexibility; elasticity",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a0g8dm6cfyjwoxs",
       "chinese": "强制",
       "pinyin": "qiáng zhì",
@@ -5613,14 +4813,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09lf8dm6c31fa061",
-      "chinese": "当今",
-      "pinyin": "dāng jīn",
-      "meaning": "current; present; now; nowadays",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc097j8dm6cu304l3g",
       "chinese": "当心",
       "pinyin": "dāng xīn",
@@ -5642,14 +4834,6 @@
       "pinyin": "dàng zhēn",
       "meaning": "coi thật, thật sự",
       "exampleSentence": "他虽言语戏谑，然我辈岂可当真，贻误事机？ (Mặc dù lời nói của anh ấy chỉ là đùa cợt, nhưng làm sao chúng ta có thể coi là thật mà bỏ lỡ cơ hội?)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09bj8dm6e4k32gz7",
-      "chinese": "当面",
-      "pinyin": "dāng miàn",
-      "meaning": "to sb's face; in sb's presence",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -5749,14 +4933,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0ad28dm6xt93e7h3",
-      "chinese": "德",
-      "pinyin": "Dé",
-      "meaning": "Germany; German; abbr. for 德国",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc098z8dm69whox0tr",
       "chinese": "心事",
       "pinyin": "xīn shì",
@@ -5789,14 +4965,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09pe8dm67ad73diz",
-      "chinese": "心目",
-      "pinyin": "xīn mù",
-      "meaning": "mind",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09f98dm6erecz20x",
       "chinese": "必定",
       "pinyin": "bì dìng",
@@ -5826,14 +4994,6 @@
       "pinyin": "zhìyuàn",
       "meaning": "tình nguyện, nguyện vọng",
       "exampleSentence": "许多青年怀揣报国志愿，投身基层建设。 (Nhiều thanh niên mang trong mình ý chí phụng sự Tổ quốc, dấn thân vào công cuộc xây dựng cơ sở.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09w28dm6vn2y9jz9",
-      "chinese": "忙碌",
-      "pinyin": "máng lù",
-      "meaning": "busy; bustling",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -5893,22 +5053,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09qn8dm6n1sxij24",
-      "chinese": "怀着",
-      "pinyin": "huáizhe",
-      "meaning": "Be with",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09dv8dm6e36ls5qx",
-      "chinese": "怀里",
-      "pinyin": "huái lǐ",
-      "meaning": "embrace; bosom",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0aef8dm6beovmexb",
       "chinese": "态势",
       "pinyin": "tàishì",
@@ -5930,14 +5074,6 @@
       "pinyin": "sīxù",
       "meaning": "dòng suy nghĩ, tư tưởng",
       "exampleSentence": "纷繁的思绪扰乱了他的心绪，难以入眠。 (Những dòng suy nghĩ rối bời đã làm xáo trộn tâm trí anh ta, khiến anh ta khó ngủ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch09zv8dm6eev5dfo4",
-      "chinese": "思路",
-      "pinyin": "sī lù",
-      "meaning": "line of thought; way of thinking",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -6037,14 +5173,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09w68dm68wb0w3e3",
-      "chinese": "恶劣",
-      "pinyin": "è liè",
-      "meaning": "vile; nasty; of very poor quality",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09y38dm64k9gpqkj",
       "chinese": "恶化",
       "pinyin": "è huà",
@@ -6074,14 +5202,6 @@
       "pinyin": "bēi āi",
       "meaning": "buồn bã, đau buồn",
       "exampleSentence": "目睹生灵涂炭，那种深沉的悲哀令人扼腕叹息。 (Chứng kiến cảnh sinh linh lầm than, nỗi bi ai sâu sắc ấy khiến người ta phải thở dài tiếc nuối.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ad38dm636hizpvf",
-      "chinese": "情",
-      "pinyin": "qíng",
-      "meaning": "feeling; emotion; passion; situation",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -6229,14 +5349,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0ad58dm6l47z7qdt",
-      "chinese": "感",
-      "pinyin": "gǎn",
-      "meaning": "to feel; to move; to touch; to affect; feeling; emotion; (suffix) sense of ~",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09cy8dm6dtkn090j",
       "chinese": "感性",
       "pinyin": "gǎn xìng",
@@ -6314,14 +5426,6 @@
       "pinyin": "chéng nián",
       "meaning": "quanh năm",
       "exampleSentence": "这座古老的寺庙成年香火鼎盛，吸引无数信众。 (Ngôi đền cổ này quanh năm hương khói nghi ngút, thu hút vô số tín đồ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a6e8dm6s9dxwc9h",
-      "chinese": "戒指",
-      "pinyin": "jiè zhi",
-      "meaning": "(finger) ring",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -6429,14 +5533,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cc09798dm6q1edm9xa",
-      "chinese": "手势",
-      "pinyin": "shǒu shì",
-      "meaning": "gesture; sign; signal",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc096m8dm61j8qqggu",
       "chinese": "手头",
       "pinyin": "shǒu tóu",
@@ -6466,22 +5562,6 @@
       "pinyin": "shǒu wàn",
       "meaning": "Cổ tay, thủ đoạn",
       "exampleSentence": "他处理外交事务颇有手腕，总能化解危机。 (Anh ấy rất có tài trong việc xử lý các vấn đề ngoại giao, luôn có thể hóa giải khủng hoảng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a688dm6tj6goro7",
-      "chinese": "手臂",
-      "pinyin": "shǒu bì",
-      "meaning": "arm; helper",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09qt8dm6mf8987cu",
-      "chinese": "才华",
-      "pinyin": "cái huá",
-      "meaning": "talent",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -6821,14 +5901,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a0x8dm6sumt4a8l",
-      "chinese": "拦",
-      "pinyin": "lán",
-      "meaning": "to block sb's path; to obstruct; to flag down (a taxi)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09ne8dm6aoy8dxnf",
       "chinese": "拧",
       "pinyin": "níng",
@@ -7101,14 +6173,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09vx8dm6a1btq5sg",
-      "chinese": "损",
-      "pinyin": "sǔn",
-      "meaning": "to decrease; to lose; to damage; to harm; (coll.) to ridicule; to deride; (coll.) caustic; sarcastic; nasty; mean; one of the 64 hexagrams of the Book of Changes: ䷨",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09iy8dm6jioyiw96",
       "chinese": "掀起",
       "pinyin": "xiān qǐ",
@@ -7357,27 +6421,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a668dm66s0guaxc",
-      "chinese": "携带",
-      "pinyin": "xié dài",
-      "meaning": "to carry (on one's person); to support (old); Taiwan pr. [xī dài]",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc09938dm66utkgfw2",
       "chinese": "携手",
       "pinyin": "xié shǒu",
       "meaning": "chung tay, hợp tác",
       "exampleSentence": "为应对全球挑战，各国应携手合作，共谋人类福祉。 (Để đối phó với các thách thức toàn cầu, các quốc gia nên chung tay hợp tác, cùng mưu cầu hạnh phúc cho nhân loại.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a138dm6jlwtttlg",
-      "chinese": "摇滚",
-      "pinyin": "yáo gǔn",
-      "meaning": "rock 'n' roll (music); to rock; to fall off",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -7557,14 +6605,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a9k8dm6wq8cog4q",
-      "chinese": "改革开放",
-      "pinyin": "gǎi gé kāi fàng",
-      "meaning": "to reform and open to the outside world; refers to Deng Xiaoping's policies from around 1980",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a838dm6mgyvntda",
       "chinese": "攻",
       "pinyin": "gōng",
@@ -7618,14 +6658,6 @@
       "pinyin": "xiào lì",
       "meaning": "hiệu lực, hiệu quả",
       "exampleSentence": "他毕生致力于为国家效力，鞠躬尽瘁，死而后已。 (Ông ấy cả đời cống hiến hết mình để phục vụ đất nước, tận tụy đến chết mới thôi.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a4y8dm6afzza2tw",
-      "chinese": "效应",
-      "pinyin": "xiào yìng",
-      "meaning": "effect (scientific phenomenon)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -7709,14 +6741,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09m58dm6d78ifhlq",
-      "chinese": "文物",
-      "pinyin": "wén wù",
-      "meaning": "cultural relic; historical relic",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ab78dm6yuwifbp2",
       "chinese": "斗",
       "pinyin": "Dǒu",
@@ -7762,22 +6786,6 @@
       "pinyin": "shī gōng",
       "meaning": "thi công, xây dựng",
       "exampleSentence": "跨海大桥的施工正按部就班地进行，预计明年竣工。 (Việc thi công cầu vượt biển đang tiến hành theo đúng kế hoạch, dự kiến hoàn thành vào năm tới.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09ml8dm64oxqy64y",
-      "chinese": "旅程",
-      "pinyin": "lǚ chéng",
-      "meaning": "journey; trip",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09np8dm642wc9o7a",
-      "chinese": "旅途",
-      "pinyin": "lǚ tú",
-      "meaning": "journey; trip",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -7901,14 +6909,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09ed8dm6g0wnx8en",
-      "chinese": "日益",
-      "pinyin": "rì yì",
-      "meaning": "day by day; more and more; increasingly; more and more with each passing day",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09dd8dm6tqhydz51",
       "chinese": "日程",
       "pinyin": "rì chéng",
@@ -7933,14 +6933,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0acp8dm6apgylqbj",
-      "chinese": "时尚",
-      "pinyin": "shí shàng",
-      "meaning": "fashion; fad; fashionable",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09ba8dm637k061e9",
       "chinese": "时段",
       "pinyin": "shí duàn",
@@ -7957,22 +6949,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cc099c8dm6n6j74uye",
-      "chinese": "时速",
-      "pinyin": "shí sù",
-      "meaning": "speed per hour",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc097h8dm61i9ey6z0",
-      "chinese": "时间表",
-      "pinyin": "shí jiān biǎo",
-      "meaning": "schedule; timetable",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09g78dm6ow8qn92x",
       "chinese": "时髦",
       "pinyin": "shí máo",
@@ -7986,14 +6962,6 @@
       "pinyin": "wàng",
       "meaning": "thịnh vượng, phát đạt",
       "exampleSentence": "随着政策扶持，新兴产业呈现出蓬勃发展的兴旺景象。 (Với sự hỗ trợ của chính sách, các ngành công nghiệp mới nổi đang cho thấy một cảnh tượng phát triển thịnh vượng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09m18dm60ykk4bl2",
-      "chinese": "昂贵",
-      "pinyin": "áng guì",
-      "meaning": "expensive; costly",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8093,14 +7061,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09bd8dm6y2og4fsu",
-      "chinese": "晚间",
-      "pinyin": "wǎn jiān",
-      "meaning": "evening; night",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ag68dm6t61eg0xr",
       "chinese": "晚霞",
       "pinyin": "wǎnxiá",
@@ -8149,14 +7109,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0ac38dm62cph8bri",
-      "chinese": "曲",
-      "pinyin": "Qū",
-      "meaning": "surname Qu",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09w98dm63r9m0xff",
       "chinese": "曲线",
       "pinyin": "qū xiàn",
@@ -8189,14 +7141,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09mu8dm61lhemuap",
-      "chinese": "有益",
-      "pinyin": "yǒu yì",
-      "meaning": "useful; beneficial; profitable",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a318dm6a2q15yq5",
       "chinese": "服务器",
       "pinyin": "fú wù qì",
@@ -8213,35 +7157,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09sr8dm6je8im2t9",
-      "chinese": "朝着",
-      "pinyin": "cháo zhe",
-      "meaning": "towards",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09ic8dm6bzerht1w",
       "chinese": "期盼",
       "pinyin": "qī pàn",
       "meaning": "mong đợi, hy vọng",
       "exampleSentence": "广大民众对改革的深入发展寄予厚望，期盼社会更加公平。 (Người dân rộng rãi đặt nhiều kỳ vọng vào sự phát triển sâu rộng của cải cách, mong đợi một xã hội công bằng hơn.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ad68dm61amdwgku",
-      "chinese": "未",
-      "pinyin": "wèi",
-      "meaning": "not yet; did not; have not; not; 8th earthly branch: 1-3 p.m., 6th solar month (7th July-6th August), year of the Sheep; ancient Chinese compass point: 210°",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09eq8dm6fgj7mogg",
-      "chinese": "未成年人",
-      "pinyin": "wèi chéng nián rén",
-      "meaning": "minor (i.e. person under 18)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8381,14 +7301,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09tf8dm667hvo2w5",
-      "chinese": "极为",
-      "pinyin": "jí wéi",
-      "meaning": "extremely; exceedingly",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch09zy8dm6ftyadp55",
       "chinese": "极度",
       "pinyin": "jí dù",
@@ -8413,14 +7325,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09rc8dm6nxwbop67",
-      "chinese": "枕头",
-      "pinyin": "zhěn tou",
-      "meaning": "pillow",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0abv8dm6udiw24ta",
       "chinese": "枚",
       "pinyin": "Méi",
@@ -8434,14 +7338,6 @@
       "pinyin": "jià zi",
       "meaning": "giá, kệ; thái độ",
       "exampleSentence": "他虽才华横溢，却因爱摆架子而疏远了同事。 (Mặc dù anh ấy tài năng xuất chúng, nhưng lại xa lánh đồng nghiệp vì thích ra vẻ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09q38dm66mbwena8",
-      "chinese": "柔软",
-      "pinyin": "róu ruǎn",
-      "meaning": "soft",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8485,27 +7381,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09qp8dm6642w1uyk",
-      "chinese": "栏",
-      "pinyin": "lán",
-      "meaning": "fence; railing; hurdle; column or box (of text or other data)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0adp8dm66o21xtj2",
       "chinese": "树干",
       "pinyin": "shùgàn",
       "meaning": "thân cây",
       "exampleSentence": "饱经风霜的古树，其斑驳的树干上刻满了岁月的沧桑。 (Cây cổ thụ phong trần, thân cây loang lổ khắc ghi bao thăng trầm của thời gian.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09ad8dm6o5lh7l1l",
-      "chinese": "树木",
-      "pinyin": "shù mù",
-      "meaning": "tree",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8605,43 +7485,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09n48dm6664lvm83",
-      "chinese": "棋",
-      "pinyin": "qí",
-      "meaning": "variant of 棋",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09u38dm6zsq54nml",
-      "chinese": "棍",
-      "pinyin": "gùn",
-      "meaning": "stick; rod; truncheon",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0afv8dm6zggm6zv4",
       "chinese": "椭圆",
       "pinyin": "tuǒyuán",
       "meaning": "hình elip, hình bầu dục",
       "exampleSentence": "行星绕日轨道呈近似椭圆，此乃开普勒定律之精髓。 (Quỹ đạo của các hành tinh quanh Mặt Trời có hình elip gần đúng, đây là tinh hoa của định luật Kepler.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09e18dm619mj95q1",
-      "chinese": "概率",
-      "pinyin": "gài lǜ",
-      "meaning": "probability (math.)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09so8dm6qug2ae3a",
-      "chinese": "榜样",
-      "pinyin": "bǎng yàng",
-      "meaning": "example; model",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8669,27 +7517,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a7q8dm627nqyfsd",
-      "chinese": "欲望",
-      "pinyin": "yù wàng",
-      "meaning": "desire; longing; appetite; craving",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09eu8dm6v69jzyr8",
       "chinese": "欺诈",
       "pinyin": "qī zhà",
       "meaning": "lừa đảo, gian lận",
       "exampleSentence": "他因涉嫌欺诈客户资产，已被检察机关提起公诉。 (Anh ta đã bị cơ quan kiểm sát truy tố vì nghi ngờ lừa đảo tài sản của khách hàng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09d18dm6pbnllcpt",
-      "chinese": "款式",
-      "pinyin": "kuǎn shì",
-      "meaning": "pattern; style; design",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8741,14 +7573,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a3h8dm6c582upce",
-      "chinese": "正面",
-      "pinyin": "zhèng miàn",
-      "meaning": "front; obverse side; right side; positive; direct; open",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cf09sy8dm640yul0cz",
       "chinese": "步伐",
       "pinyin": "bù fá",
@@ -8762,14 +7586,6 @@
       "pinyin": "bù rù",
       "meaning": "bước vào",
       "exampleSentence": "随着科技的飞速发展，人类社会已然步入智能时代。 (Cùng với sự phát triển nhanh chóng của khoa học công nghệ, xã hội loài người đã bước vào kỷ nguyên thông minh.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09ll8dm65qy2ymfp",
-      "chinese": "步骤",
-      "pinyin": "bù zhòu",
-      "meaning": "procedure; step",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8794,14 +7610,6 @@
       "pinyin": "qí shì",
       "meaning": "phân biệt đối xử",
       "exampleSentence": "我们应坚决反对任何形式的歧视，倡导人人平等。 (Chúng ta nên kiên quyết phản đối mọi hình thức phân biệt đối xử, và ủng hộ sự bình đẳng cho tất cả mọi người.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a3b8dm6f3a8pnlz",
-      "chinese": "歪",
-      "pinyin": "wāi",
-      "meaning": "askew; at a crooked angle; devious; noxious; (coll.) to lie on one's side",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8853,14 +7661,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch09zt8dm602l4hjop",
-      "chinese": "每当",
-      "pinyin": "měi dāng",
-      "meaning": "whenever; every time",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09p08dm6whc2juzk",
       "chinese": "民办",
       "pinyin": "mín bàn",
@@ -8877,43 +7677,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09sb8dm6c9jz4mxj",
-      "chinese": "气味",
-      "pinyin": "qì wèi",
-      "meaning": "odor; scent",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a2k8dm6m2s5s2n9",
       "chinese": "气息",
       "pinyin": "qì xī",
       "meaning": "hơi thở, mùi",
       "exampleSentence": "作品中弥漫着浓郁的古典气息，引人入胜。 (Tác phẩm tràn ngập hơi thở cổ điển đậm đà, rất lôi cuốn.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a228dm67i5ohkqc",
-      "chinese": "气质",
-      "pinyin": "qì zhì",
-      "meaning": "temperament; personality traits; manners",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09ji8dm68a5i72p3",
-      "chinese": "氛围",
-      "pinyin": "fēn wéi",
-      "meaning": "ambience; atmosphere",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a1c8dm69f5eb6kv",
-      "chinese": "氧",
-      "pinyin": "yǎng",
-      "meaning": "oxygen (chemistry)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -8965,30 +7733,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cc098i8dm6pjfx8lz7",
-      "chinese": "水管",
-      "pinyin": "shuǐ guǎn",
-      "meaning": "water pipe",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09qq8dm6nacu9bfm",
-      "chinese": "水面",
-      "pinyin": "shuǐ miàn",
-      "meaning": "water surface",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch09yz8dm6cnjc3cmt",
-      "chinese": "永不",
-      "pinyin": "yǒng bù",
-      "meaning": "never; will never",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09p68dm6g5uby8sc",
       "chinese": "永久",
       "pinyin": "yǒng jiǔ",
@@ -9002,14 +7746,6 @@
       "pinyin": "yǒng héng",
       "meaning": "vĩnh hằng, bất diệt",
       "exampleSentence": "真理的光辉是永恒的，不会因时移世易而有所黯淡。 (Ánh sáng của chân lý là vĩnh hằng, sẽ không vì thời gian và thế sự thay đổi mà phai mờ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0aa28dm695v02cuh",
-      "chinese": "汁",
-      "pinyin": "zhī",
-      "meaning": "juice",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -9050,14 +7786,6 @@
       "pinyin": "jǔ sàng",
       "meaning": "chán nản, thất vọng",
       "exampleSentence": "尽管遭遇失败，他仍未流露出丝毫沮丧之情。 (Mặc dù gặp thất bại, anh ấy vẫn không hề lộ ra chút nào sự chán nản.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09cv8dm6lp73pj1n",
-      "chinese": "河流",
-      "pinyin": "hé liú",
-      "meaning": "river",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -9221,14 +7949,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09cz8dm6slxf8i4i",
-      "chinese": "流程",
-      "pinyin": "liú chéng",
-      "meaning": "course; stream; sequence of processes; work flow in manufacturing",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09vu8dm6ypzzc7ky",
       "chinese": "流血",
       "pinyin": "liú xuè",
@@ -9250,22 +7970,6 @@
       "pinyin": "hún shēn",
       "meaning": "toàn thân, khắp người",
       "exampleSentence": "经过一番激烈争辩，他气得浑身发抖，面色铁青。 (Sau một hồi tranh cãi gay gắt, anh ta tức đến run rẩy khắp người, mặt mày tái mét.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09sp8dm6ywajuey8",
-      "chinese": "浴室",
-      "pinyin": "yù shì",
-      "meaning": "bathroom (room used for bathing)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch09zc8dm67xn0ekqs",
-      "chinese": "海岸",
-      "pinyin": "hǎi àn",
-      "meaning": "coastal; seacoast",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -9349,14 +8053,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09tb8dm6rn853n0h",
-      "chinese": "液体",
-      "pinyin": "yè tǐ",
-      "meaning": "liquid",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09iq8dm6u0iod6n3",
       "chinese": "淘",
       "pinyin": "táo",
@@ -9370,14 +8066,6 @@
       "pinyin": "yūní",
       "meaning": "bùn, phù sa",
       "exampleSentence": "尽管身陷淤泥，他仍力求出淤泥而不染，保持高洁品格。 (Mặc dù bị vùi trong bùn lầy, anh ấy vẫn cố gắng vươn lên từ bùn mà không bị vấy bẩn, giữ gìn phẩm chất cao quý.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09v58dm6m9vetrtp",
-      "chinese": "深夜",
-      "pinyin": "shēn yè",
-      "meaning": "very late at night",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -9402,14 +8090,6 @@
       "pinyin": "Qīng xīn",
       "meaning": "trong lành, tươi mới",
       "exampleSentence": "他的文风清新隽永，为当代文学注入了新的活力。 (Phong cách viết của anh ấy tươi mới và sâu sắc, đã thổi một luồng sinh khí mới vào văn học đương đại.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a7x8dm6za3ry209",
-      "chinese": "清晰",
-      "pinyin": "qīng xī",
-      "meaning": "clear; distinct",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -9677,14 +8357,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0ab98dm60kp8uykp",
-      "chinese": "灰",
-      "pinyin": "huī",
-      "meaning": "ash; dust; lime; gray; discouraged; dejected",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0acl8dm6675o9zkq",
       "chinese": "灵",
       "pinyin": "líng",
@@ -9765,14 +8437,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09fg8dm645744n3p",
-      "chinese": "点心",
-      "pinyin": "diǎn xin",
-      "meaning": "light refreshments; pastry; dim sum (in Cantonese cooking); dessert",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0aj88dm6kpyilyto",
       "chinese": "烟花",
       "pinyin": "yānhuā",
@@ -9805,27 +8469,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch09yt8dm6tfxlhope",
-      "chinese": "焦虑",
-      "pinyin": "jiāo lǜ",
-      "meaning": "anxious; worried; apprehensive",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch09zj8dm67k30sd7m",
       "chinese": "煎",
       "pinyin": "jiān",
       "meaning": "chiên, rán",
       "exampleSentence": "药材需细火慢煎，方能尽释药性，发挥其最大效用。 (Dược liệu cần được sắc nhỏ lửa, từ từ mới có thể giải phóng hết dược tính và phát huy hiệu quả tối đa.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09a88dm6lsmvukq4",
-      "chinese": "煤矿",
-      "pinyin": "méi kuàng",
-      "meaning": "coal mine; coal seam",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -9925,27 +8573,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a6q8dm60snvkcyj",
-      "chinese": "牙齿",
-      "pinyin": "yá chǐ",
-      "meaning": "tooth; dental",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc09818dm6fphomser",
       "chinese": "牢牢",
       "pinyin": "láo láo",
       "meaning": "chắc chắn, vững vàng",
       "exampleSentence": "面对瞬息万变之局势，领导者须牢牢把握战略主动权。 (Đối mặt với tình hình thay đổi nhanh chóng, các nhà lãnh đạo phải nắm chắc quyền chủ động chiến lược.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09nv8dm64iebqjc8",
-      "chinese": "物体",
-      "pinyin": "wù tǐ",
-      "meaning": "object; body; substance",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -10021,14 +8653,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09b98dm6vt1frzcb",
-      "chinese": "犹如",
-      "pinyin": "yóu rú",
-      "meaning": "similar to; like",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a038dm6mbvk4ggs",
       "chinese": "狂欢",
       "pinyin": "kuáng huān",
@@ -10066,22 +8690,6 @@
       "pinyin": "xiáyì",
       "meaning": "nghĩa hẹp",
       "exampleSentence": "严格来说，狭义的文化概念仅指精神文明范畴。 (Nói một cách nghiêm ngặt, khái niệm văn hóa theo nghĩa hẹp chỉ đề cập đến phạm trù văn minh tinh thần.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a7o8dm6b0yha2ex",
-      "chinese": "狮子",
-      "pinyin": "Shī zǐ",
-      "meaning": "Leo (star sign); Shihtzu township in Pingtung County 屏东县, Taiwan",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ac88dm6yzldg2m6",
-      "chinese": "狼",
-      "pinyin": "láng",
-      "meaning": "wolf",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -10141,14 +8749,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09q08dm6z6fxn1fy",
-      "chinese": "王国",
-      "pinyin": "wáng guó",
-      "meaning": "kingdom; realm",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ag78dm6hg0qtdfk",
       "chinese": "王朝",
       "pinyin": "wángcháo",
@@ -10186,22 +8786,6 @@
       "pinyin": "lǐ huì",
       "meaning": "hiểu, để ý",
       "exampleSentence": "他对外界的流言蜚语一概不予理会，专注于自己的研究。 (Anh ấy hoàn toàn không để ý đến những lời đồn đại từ bên ngoài, tập trung vào nghiên cứu của mình.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a5v8dm64gamsbbz",
-      "chinese": "理念",
-      "pinyin": "lǐ niàn",
-      "meaning": "idea; concept; philosophy; theory",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a3z8dm6ljou41vx",
-      "chinese": "理性",
-      "pinyin": "lǐ xìng",
-      "meaning": "reason; rationality; rational",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -10290,14 +8874,6 @@
       "pinyin": "shēng yá",
       "meaning": "sự nghiệp, nghề nghiệp",
       "exampleSentence": "他辉煌的职业生涯，为后人树立了不朽的典范。 (Sự nghiệp lẫy lừng của ông ấy đã tạo nên một tấm gương bất hủ cho thế hệ sau.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ach8dm6c3e9vwe2",
-      "chinese": "生物",
-      "pinyin": "shēng wù",
-      "meaning": "organism; living creature; life form; biological",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -10437,14 +9013,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09ok8dm65fhhm6z2",
-      "chinese": "疲劳",
-      "pinyin": "pí láo",
-      "meaning": "fatigue; wearily; weariness; weary",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09nf8dm61co00r33",
       "chinese": "疲惫",
       "pinyin": "pí bèi",
@@ -10458,22 +9026,6 @@
       "pinyin": "téngài",
       "meaning": "Yêu thương, cưng chiều",
       "exampleSentence": "尽管身居高位，他对自己唯一的孙女仍是百般疼爱，无微不至。 (Mặc dù ở vị trí cao, ông vẫn hết mực yêu thương, chăm sóc chu đáo đến từng chi tiết cho cô cháu gái duy nhất của mình.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09oy8dm6pa7vr4s3",
-      "chinese": "痒",
-      "pinyin": "yǎng",
-      "meaning": "variant of 痒; to itch; to tickle",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a828dm6fwnekufk",
-      "chinese": "痕迹",
-      "pinyin": "hén jì",
-      "meaning": "vestige; mark; trace",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -10613,35 +9165,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09ry8dm6w2jf0574",
-      "chinese": "盛",
-      "pinyin": "Shèng",
-      "meaning": "surname Sheng",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch09yu8dm6mbposd93",
       "chinese": "盛大",
       "pinyin": "shèng dà",
       "meaning": "hoành tráng",
       "exampleSentence": "此次国际文化交流活动以一场盛大的开幕式拉开帷幕。 (Hoạt động giao lưu văn hóa quốc tế lần này đã khai mạc bằng một buổi lễ hoành tráng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09og8dm61cvrygnp",
-      "chinese": "目录",
-      "pinyin": "mù lù",
-      "meaning": "catalog; table of contents; directory (on computer hard drive); list; contents",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09r48dm6vdcham5f",
-      "chinese": "目的地",
-      "pinyin": "mù dì dì",
-      "meaning": "destination (location)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -10813,14 +9341,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a1o8dm6wovbd0m6",
-      "chinese": "睁",
-      "pinyin": "zhēng",
-      "meaning": "to open (one's eyes)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09xh8dm6qwbrxixu",
       "chinese": "瞄准",
       "pinyin": "miáo zhǔn",
@@ -10866,14 +9386,6 @@
       "pinyin": "mǎ",
       "meaning": "xếp, sắp xếp",
       "exampleSentence": "工人将货物整齐地码放在仓库的指定区域。 (Công nhân xếp hàng hóa gọn gàng vào khu vực được chỉ định trong nhà kho.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09xs8dm671cngm3y",
-      "chinese": "砖",
-      "pinyin": "zhuān",
-      "meaning": "variant of 砖",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -10938,14 +9450,6 @@
       "pinyin": "què zhěn",
       "meaning": "chẩn đoán xác định",
       "exampleSentence": "专家团队经过会诊，最终确诊其病症为恶性肿瘤。 (Sau khi hội chẩn, đội ngũ chuyên gia cuối cùng đã chẩn đoán bệnh của anh ấy là u ác tính.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09mw8dm6mm823w8c",
-      "chinese": "碳",
-      "pinyin": "tàn",
-      "meaning": "carbon (chemistry)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -11117,14 +9621,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09dr8dm65lay223a",
-      "chinese": "穆斯林",
-      "pinyin": "Mù sī lín",
-      "meaning": "Muslim",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch09yq8dm6vjev0692",
       "chinese": "空白",
       "pinyin": "kòng bái",
@@ -11173,14 +9669,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09fi8dm6em9i8qc0",
-      "chinese": "窄",
-      "pinyin": "zhǎi",
-      "meaning": "narrow; narrow-minded; badly off",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09pb8dm6l0vlc512",
       "chinese": "窒息",
       "pinyin": "zhì xī",
@@ -11202,14 +9690,6 @@
       "pinyin": "wō",
       "meaning": "tổ, ổ, hang",
       "exampleSentence": "腐败分子在此地结成了一个罪恶的“窝”。 (Các phần tử tham nhũng đã tạo thành một \"ổ\" tội ác tại nơi đây.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09ay8dm6qz7jlbpx",
-      "chinese": "竖",
-      "pinyin": "shù",
-      "meaning": "variant of 竖",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -11341,14 +9821,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0ac48dm63xg3opx0",
-      "chinese": "粉",
-      "pinyin": "fěn",
-      "meaning": "powder; cosmetic face powder; food prepared from starch; noodles or pasta made from any kind of flour; to turn to powder; (dialect) to whitewash; white; pink; (suffix) fan (abbr. for 粉丝); to be a fan of",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0abx8dm6tzbxxftl",
       "chinese": "粉丝",
       "pinyin": "fěn sī",
@@ -11365,22 +9837,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a638dm6a8wazmlw",
-      "chinese": "粒",
-      "pinyin": "lì",
-      "meaning": "grain; granule; classifier for small round things (peas, bullets, peanuts, pills, grains etc)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a9h8dm6e03l565g",
-      "chinese": "粘",
-      "pinyin": "nián",
-      "meaning": "variant of 黏",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09bo8dm6aww326ql",
       "chinese": "粪",
       "pinyin": "fèn",
@@ -11389,35 +9845,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a418dm6ajib0ojg",
-      "chinese": "精心",
-      "pinyin": "jīng xīn",
-      "meaning": "with utmost care; fine; meticulous; detailed",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09uw8dm6jjk1bth9",
-      "chinese": "精确",
-      "pinyin": "jīng què",
-      "meaning": "accurate; precise",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09l28dm6b4tjd5je",
       "chinese": "精神病",
       "pinyin": "jīng shén bìng",
       "meaning": "bệnh tâm thần",
       "exampleSentence": "他的研究致力于探索精神疾病的生物学根源及干预策略。 (Nghiên cứu của anh ấy tập trung vào việc khám phá nguồn gốc sinh học và các chiến lược can thiệp đối với bệnh tâm thần.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09q68dm6afj1s818",
-      "chinese": "精致",
-      "pinyin": "jīng zhì",
-      "meaning": "delicate; fine; exquisite; refined",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -11453,14 +9885,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09te8dm6dz7vxfvv",
-      "chinese": "糖果",
-      "pinyin": "táng guǒ",
-      "meaning": "candy",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0al18dm6k1qav21w",
       "chinese": "糟粕",
       "pinyin": "zāopò",
@@ -11493,14 +9917,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cc09828dm6m0v8f4gg",
-      "chinese": "红灯",
-      "pinyin": "hóng dēng",
-      "meaning": "red light",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a5u8dm6nv6w2lg7",
       "chinese": "纤维",
       "pinyin": "xiān wéi",
@@ -11514,14 +9930,6 @@
       "pinyin": "jí bié",
       "meaning": "cấp độ, cấp bậc",
       "exampleSentence": "提升科研项目的资助级别，是鼓励创新的重要举措。 (Nâng cao cấp độ tài trợ cho các dự án nghiên cứu khoa học là một biện pháp quan trọng để khuyến khích đổi mới.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09bk8dm6orn3marq",
-      "chinese": "纪念日",
-      "pinyin": "jì niàn rì",
-      "meaning": "day of commemoration; memorial day",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -11757,22 +10165,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09tq8dm6oia2yemv",
-      "chinese": "缓慢",
-      "pinyin": "huǎn màn",
-      "meaning": "slow",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc096i8dm6rn3209nu",
-      "chinese": "缓缓",
-      "pinyin": "huǎn huǎn",
-      "meaning": "slowly; unhurriedly; little by little",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09oz8dm6bws76vxg",
       "chinese": "编剧",
       "pinyin": "biān jù",
@@ -11845,30 +10237,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a5r8dm6oj48iczr",
-      "chinese": "罐",
-      "pinyin": "guàn",
-      "meaning": "can; jar; pot",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09vm8dm6feilom4d",
-      "chinese": "罕见",
-      "pinyin": "hǎn jiàn",
-      "meaning": "rare; rarely seen",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0acr8dm6nixohcuo",
-      "chinese": "罗",
-      "pinyin": "Luó",
-      "meaning": "surname Luo",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09y98dm6u28tfqec",
       "chinese": "罩",
       "pinyin": "zhào",
@@ -11893,22 +10261,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09sv8dm6sbq7wbb8",
-      "chinese": "美人",
-      "pinyin": "měi rén",
-      "meaning": "beauty; belle",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a7p8dm63meoe4dn",
-      "chinese": "美味",
-      "pinyin": "měi wèi",
-      "meaning": "delicious; delicious food; delicacy",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a3a8dm6czuw06d7",
       "chinese": "美妙",
       "pinyin": "měi miào",
@@ -11922,14 +10274,6 @@
       "pinyin": "xiūchǐ",
       "meaning": "xấu hổ, hổ thẹn",
       "exampleSentence": "这种背信弃义的行为，令所有正直之士深感羞耻。 (Hành vi bội tín này khiến tất cả những người chính trực cảm thấy vô cùng xấu hổ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09uf8dm68025kgzt",
-      "chinese": "翅膀",
-      "pinyin": "chì bǎng",
-      "meaning": "wing",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12005,14 +10349,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09nu8dm6nrwhi2om",
-      "chinese": "职员",
-      "pinyin": "zhí yuán",
-      "meaning": "office worker; staff member",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0amr8dm6x5pkfcmr",
       "chinese": "职称",
       "pinyin": "zhíchēng",
@@ -12026,14 +10362,6 @@
       "pinyin": "zhínéng",
       "meaning": "chức năng, vai trò",
       "exampleSentence": "随着时代变迁，政府部门的职能亦需与时俱进，方能应对挑战。 (Cùng với sự thay đổi của thời đại, chức năng của các cơ quan chính phủ cũng cần phải cập nhật để có thể đối phó với những thách thức.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a9r8dm6348d79zj",
-      "chinese": "联邦",
-      "pinyin": "lián bāng",
-      "meaning": "federal; federation; commonwealth; federal union; federal state; union",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12053,14 +10381,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09t78dm637iem95d",
-      "chinese": "肝脏",
-      "pinyin": "gān zàng",
-      "meaning": "liver",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a528dm6ylhlufv3",
       "chinese": "股份",
       "pinyin": "gǔ fèn",
@@ -12069,27 +10389,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09kl8dm6bra7vhbi",
-      "chinese": "股市",
-      "pinyin": "gǔ shì",
-      "meaning": "stock market",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc098y8dm6jl8ttkwv",
       "chinese": "肢体",
       "pinyin": "zhī tǐ",
       "meaning": "chi thể, tứ chi",
       "exampleSentence": "舞蹈家通过肢体语言，将深邃的情感表现得淋漓尽致。 (Vũ công thể hiện những cảm xúc sâu sắc một cách trọn vẹn thông qua ngôn ngữ cơ thể.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09dm8dm632pbf58p",
-      "chinese": "肥胖",
-      "pinyin": "féi pàng",
-      "meaning": "fat; obese",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12106,14 +10410,6 @@
       "pinyin": "zhǒng liú",
       "meaning": "khối u, bướu",
       "exampleSentence": "早期发现并精准诊断肿瘤，对于提高患者治愈率至关重要。 (Phát hiện sớm và chẩn đoán chính xác khối u là vô cùng quan trọng để nâng cao tỷ lệ chữa khỏi cho bệnh nhân.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09pd8dm61e7nc7zz",
-      "chinese": "胃口",
-      "pinyin": "wèi kǒu",
-      "meaning": "appetite; liking",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12141,14 +10437,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a3l8dm69lz50uzl",
-      "chinese": "胳膊",
-      "pinyin": "gē bo",
-      "meaning": "arm",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0aii8dm6vutmsrsx",
       "chinese": "胸怀",
       "pinyin": "xiōnghuái",
@@ -12157,35 +10445,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0aa58dm6bws0fzxp",
-      "chinese": "能源",
-      "pinyin": "néng yuán",
-      "meaning": "energy; power source",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a748dm6pypz62l0",
-      "chinese": "脆弱",
-      "pinyin": "cuì ruò",
-      "meaning": "weak; frail",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cg09xi8dm69v2i3zi9",
       "chinese": "脑海",
       "pinyin": "nǎo hǎi",
       "meaning": "trong đầu, tâm trí",
       "exampleSentence": "那段刻骨铭心的经历，至今仍在他的脑海中挥之不去。 (Trải nghiệm khắc cốt ghi tâm đó đến nay vẫn còn mãi trong tâm trí anh ấy.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a9t8dm67mmfl515",
-      "chinese": "脖子",
-      "pinyin": "bó zi",
-      "meaning": "neck",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12210,14 +10474,6 @@
       "pinyin": "qiāng",
       "meaning": "khoang, giọng điệu",
       "exampleSentence": "他的发言带着一股官腔，显得空泛且缺乏实效。 (Bài phát biểu của anh ấy mang một giọng điệu quan cách, có vẻ sáo rỗng và thiếu hiệu quả thực tế.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09s88dm6sc1z74o5",
-      "chinese": "腹部",
-      "pinyin": "fù bù",
-      "meaning": "abdomen; belly; flank",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12317,14 +10573,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09ki8dm64g8ffzdl",
-      "chinese": "至关重要",
-      "pinyin": "zhì guān zhòng yào",
-      "meaning": "extremely important; vital; crucial; essential",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09ak8dm62jerm6kc",
       "chinese": "至此",
       "pinyin": "zhì cǐ",
@@ -12362,14 +10610,6 @@
       "pinyin": "zhì jìng",
       "meaning": "bày tỏ lòng kính trọng, chào",
       "exampleSentence": "我们向那些为科学事业鞠躬尽瘁的学者们致以崇高的敬意。 (Chúng tôi xin gửi lời tri ân sâu sắc nhất đến những học giả đã cống hiến trọn đời cho sự nghiệp khoa học.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc099d8dm6wphinknx",
-      "chinese": "舅舅",
-      "pinyin": "jiù jiu",
-      "meaning": "mother's brother; maternal uncle (informal)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12429,14 +10669,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0aby8dm6rrldaqmc",
-      "chinese": "艘",
-      "pinyin": "sōu",
-      "meaning": "classifier for ships; Taiwan pr. [sāo]",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09i18dm670plhxrt",
       "chinese": "良",
       "pinyin": "liáng",
@@ -12458,14 +10690,6 @@
       "pinyin": "ài zī bìng",
       "meaning": "bệnh AIDS",
       "exampleSentence": "普及艾滋病防治知识，是遏制其蔓延的重要举措。 (Phổ biến kiến thức phòng chống AIDS là một biện pháp quan trọng để ngăn chặn sự lây lan của nó.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09n38dm63p0l1iue",
-      "chinese": "芝士",
-      "pinyin": "zhī shì",
-      "meaning": "cheese (loanword)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12522,14 +10746,6 @@
       "pinyin": "yīngmíng",
       "meaning": "Sáng suốt, anh minh",
       "exampleSentence": "历史证明，那位君主的英明决策挽救了王朝的危局。 (Lịch sử đã chứng minh, những quyết sách anh minh của vị quân chủ đó đã cứu vãn tình thế nguy nan của vương triều.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a358dm6wlqmnnp8",
-      "chinese": "英镑",
-      "pinyin": "Yīng bàng",
-      "meaning": "pound sterling",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12789,35 +11005,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0aac8dm61ca95x60",
-      "chinese": "蛮",
-      "pinyin": "mán",
-      "meaning": "barbarian; bullying; very; quite; rough; reckless",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cf09tr8dm6udbzn6c0",
       "chinese": "蜂蜜",
       "pinyin": "fēng mì",
       "meaning": "mật ong",
       "exampleSentence": "这种稀有花卉所产的蜂蜜，以其醇厚口感而闻名遐迩。 (Mật ong được sản xuất từ loài hoa quý hiếm này nổi tiếng khắp nơi với hương vị đậm đà.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a5g8dm6gzixndvt",
-      "chinese": "蜜",
-      "pinyin": "mì",
-      "meaning": "honey",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09j68dm60w7oucbz",
-      "chinese": "蜜蜂",
-      "pinyin": "mì fēng",
-      "meaning": "bee; honeybee",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12842,14 +11034,6 @@
       "pinyin": "chǔn",
       "meaning": "ngu ngốc, đần độn",
       "exampleSentence": "如此蠢笨的决策，无疑将导致事态恶化，贻害无穷。 (Quyết định ngu ngốc như vậy chắc chắn sẽ dẫn đến tình hình xấu đi, gây hại khôn lường.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a1a8dm65iff083q",
-      "chinese": "血压",
-      "pinyin": "xuè yā",
-      "meaning": "blood pressure",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -12989,14 +11173,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a8r8dm6kciqgmd4",
-      "chinese": "要不",
-      "pinyin": "yào bù",
-      "meaning": "otherwise; or else; how about...?; either... (or...)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09kh8dm6it2ghx1d",
       "chinese": "要命",
       "pinyin": "yào mìng",
@@ -13010,14 +11186,6 @@
       "pinyin": "yàohǎo",
       "meaning": "thân thiết, gắn bó",
       "exampleSentence": "他们因志趣相投而要好，成为莫逆之交。 (Họ trở nên thân thiết vì có cùng sở thích, trở thành bạn bè tri kỷ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc09a38dm6sq8w289o",
-      "chinese": "要点",
-      "pinyin": "yào diǎn",
-      "meaning": "main point; essential",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13037,35 +11205,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a328dm6usy6k925",
-      "chinese": "规矩",
-      "pinyin": "guī ju",
-      "meaning": "lit. compass and set square; fig. established standard; rule; customs; practices; fig. upright and honest; well-behaved",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09pn8dm65ktwlllr",
-      "chinese": "视力",
-      "pinyin": "shì lì",
-      "meaning": "vision; eyesight",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch09zr8dm6llz5sfyg",
       "chinese": "视线",
       "pinyin": "shì xiàn",
       "meaning": "tầm nhìn, đường nhìn",
       "exampleSentence": "穿过层层迷雾，远方的灯塔终于进入了我的视线。 (Xuyên qua lớp lớp sương mù, ngọn hải đăng ở xa cuối cùng cũng lọt vào tầm mắt tôi.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a0s8dm6vxypzfrk",
-      "chinese": "视觉",
-      "pinyin": "shì jué",
-      "meaning": "sight; vision; visual",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13082,14 +11226,6 @@
       "pinyin": "shì yě",
       "meaning": "tầm nhìn, nhãn quan",
       "exampleSentence": "跨文化交流有助于拓展个人视野，提升全球化思维能力。 (Giao lưu đa văn hóa giúp mở rộng tầm nhìn cá nhân và nâng cao khả năng tư duy toàn cầu.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a7b8dm6c62vg3y4",
-      "chinese": "角落",
-      "pinyin": "jiǎo luò",
-      "meaning": "nook; corner",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13149,27 +11285,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09tj8dm6evj2510o",
-      "chinese": "警官",
-      "pinyin": "jǐng guān",
-      "meaning": "constable; police officer",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a098dm6hkfoeooo",
       "chinese": "警惕",
       "pinyin": "jǐng tì",
       "meaning": "cảnh giác, đề phòng",
       "exampleSentence": "我们需时刻警惕潜在风险，防微杜渐，以确保项目顺利推进。 (Chúng ta cần luôn cảnh giác với những rủi ro tiềm ẩn, ngăn chặn từ khi còn nhỏ, để đảm bảo dự án được triển khai suôn sẻ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09kz8dm6oj32yg1a",
-      "chinese": "警车",
-      "pinyin": "jǐng chē",
-      "meaning": "police car",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13186,14 +11306,6 @@
       "pinyin": "jì jiào",
       "meaning": "so đo, tính toán",
       "exampleSentence": "真正有格局的人，从不为蝇头小利而斤斤计较，目光始终长远。 (Người thực sự có tầm nhìn rộng sẽ không bao giờ so đo tính toán vì những lợi ích nhỏ nhặt, tầm nhìn của họ luôn hướng về lâu dài.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09lm8dm69m5v9gzx",
-      "chinese": "订单",
-      "pinyin": "dìng dān",
-      "meaning": "(purchase) order",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13229,14 +11341,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a3o8dm6cke3oojp",
-      "chinese": "议会",
-      "pinyin": "yì huì",
-      "meaning": "parliament; legislative assembly",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0ajs8dm61mdswtuc",
       "chinese": "议题",
       "pinyin": "yìtí",
@@ -13253,27 +11357,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09u18dm6o6in9h7z",
-      "chinese": "许可证",
-      "pinyin": "xǔ kě zhèng",
-      "meaning": "license; authorization; permit",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cj0ais8dm6lqj37s0d",
       "chinese": "许愿",
       "pinyin": "xǔyuàn",
       "meaning": "ước, cầu nguyện",
       "exampleSentence": "在古老的寺庙中，信徒们虔诚地焚香叩拜，许下内心深处的夙愿。 (Trong ngôi chùa cổ kính, các tín đồ thành kính thắp hương bái lạy, cầu nguyện những ước nguyện sâu thẳm trong lòng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09r58dm6owzigyf6",
-      "chinese": "论坛",
-      "pinyin": "lùn tán",
-      "meaning": "forum (for discussion)",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13413,14 +11501,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch09zz8dm6d774bkmr",
-      "chinese": "语气",
-      "pinyin": "yǔ qì",
-      "meaning": "tone; manner of speaking; mood",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc09898dm64excnoy4",
       "chinese": "误导",
       "pinyin": "wù dǎo",
@@ -13533,14 +11613,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a778dm6x9e5qba2",
-      "chinese": "谨慎",
-      "pinyin": "jǐn shèn",
-      "meaning": "cautious; prudent",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a258dm6zietf97y",
       "chinese": "谱",
       "pinyin": "pǔ",
@@ -13573,51 +11645,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a968dm6974788rr",
-      "chinese": "财务",
-      "pinyin": "cái wù",
-      "meaning": "financial affairs",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a8a8dm67ugwr2p7",
       "chinese": "财政",
       "pinyin": "cái zhèng",
       "meaning": "tài chính công",
       "exampleSentence": "健全的财政体系是国家经济稳定运行的基石，至关重要。 (Hệ thống tài chính lành mạnh là nền tảng cho sự vận hành ổn định của nền kinh tế quốc gia, vô cùng quan trọng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09aw8dm6uqislucc",
-      "chinese": "责任感",
-      "pinyin": "zé rèn gǎn",
-      "meaning": "sense of responsibility",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cg09x38dm6aokmsher",
-      "chinese": "货币",
-      "pinyin": "huò bì",
-      "meaning": "currency; monetary; money",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a0m8dm6xk1c3dar",
-      "chinese": "货物",
-      "pinyin": "huò wù",
-      "meaning": "goods; commodity; merchandise",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a7f8dm6u73g9dcq",
-      "chinese": "货车",
-      "pinyin": "huò chē",
-      "meaning": "truck; van; freight wagon",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13781,14 +11813,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a0k8dm6ewfy2amg",
-      "chinese": "走廊",
-      "pinyin": "zǒu láng",
-      "meaning": "corridor; aisle; hallway; passageway; veranda",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ck0aot8dm6en7wyt9z",
       "chinese": "走漏",
       "pinyin": "zǒulòu",
@@ -13842,14 +11866,6 @@
       "pinyin": "pā",
       "meaning": "Nằm sấp, bò",
       "exampleSentence": "侦察兵趴在草丛中，一动不动地观察着敌军的动向。 (Người lính trinh sát nằm sấp trong bụi cỏ, bất động quan sát động tĩnh của quân địch.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0aaw8dm6pqjrs1v0",
-      "chinese": "跟踪",
-      "pinyin": "gēn zōng",
-      "meaning": "to follow sb's tracks; to tail; to shadow; tracking",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -13914,30 +11930,6 @@
       "pinyin": "shēn yǐng",
       "meaning": "bóng dáng, hình bóng",
       "exampleSentence": "在历史长河中，许多仁人志士的身影熠熠生辉。 (Trong dòng chảy dài của lịch sử, bóng dáng của nhiều nhân sĩ yêu nước vẫn tỏa sáng rực rỡ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09k48dm655fdkzuo",
-      "chinese": "身心",
-      "pinyin": "shēn xīn",
-      "meaning": "body and mind; mental and physical",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a758dm663pzj8bo",
-      "chinese": "车祸",
-      "pinyin": "chē huò",
-      "meaning": "traffic accident; car crash",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc098o8dm6yfdhb9ux",
-      "chinese": "车道",
-      "pinyin": "chē dào",
-      "meaning": "traffic lane; driveway",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -14069,14 +12061,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09vp8dm6lcabc7mi",
-      "chinese": "辣椒",
-      "pinyin": "là jiāo",
-      "meaning": "hot pepper; chili",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cf09qf8dm67ya59i7u",
       "chinese": "辩",
       "pinyin": "biàn",
@@ -14165,27 +12149,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cf09q78dm6epvmdajt",
-      "chinese": "进度",
-      "pinyin": "jìn dù",
-      "meaning": "rate of progress",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a1d8dm6yai8guwh",
       "chinese": "进程",
       "pinyin": "jìn chéng",
       "meaning": "tiến trình, quá trình",
       "exampleSentence": "科技创新是推动社会文明进步的必然进程和不竭动力。 (Đổi mới công nghệ là một quá trình tất yếu và động lực không ngừng để thúc đẩy sự tiến bộ của văn minh xã hội.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09li8dm6vikyp2id",
-      "chinese": "远程",
-      "pinyin": "yuǎn chéng",
-      "meaning": "remote; long distance; long range",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -14357,14 +12325,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a618dm6aig792u8",
-      "chinese": "逗",
-      "pinyin": "dòu",
-      "meaning": "to tease (playfully); to entice; (coll.) to joke; (coll.) funny; amusing; to stay; to sojourn; brief pause at the end of a phrase (variant of 读)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09ce8dm6492q2zym",
       "chinese": "通告",
       "pinyin": "tōng gào",
@@ -14477,14 +12437,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09y78dm65j4k7awv",
-      "chinese": "遥远",
-      "pinyin": "yáo yuǎn",
-      "meaning": "distant; remote",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09gc8dm6yssduvg8",
       "chinese": "遮",
       "pinyin": "zhē",
@@ -14565,35 +12517,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a1v8dm6imjw2ra5",
-      "chinese": "酒精",
-      "pinyin": "jiǔ jīng",
-      "meaning": "alcohol; ethanol CH3CH2OH; ethyl alcohol; also written 乙醇; grain alcohol",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ci0a5q8dm6jp16t6nl",
       "chinese": "采",
       "pinyin": "cǎi",
       "meaning": "hái, thu thập, áp dụng",
       "exampleSentence": "此次调研旨在采撷民间智慧，为政策制定提供有益参考。 (Cuộc khảo sát này nhằm mục đích thu thập trí tuệ dân gian, cung cấp tài liệu tham khảo hữu ích cho việc hoạch định chính sách.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc097y8dm6ekwmxnq6",
-      "chinese": "重伤",
-      "pinyin": "zhòng shāng",
-      "meaning": "seriously hurt; serious injury",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc096y8dm6h62ch7xo",
-      "chinese": "重心",
-      "pinyin": "zhòng xīn",
-      "meaning": "center of gravity; central core; main part",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -14626,14 +12554,6 @@
       "pinyin": "yě mán",
       "meaning": "dã man, thô bạo",
       "exampleSentence": "任何野蛮行径都应受到谴责，文明社会不容此类暴行滋生。 (Mọi hành vi dã man đều phải bị lên án, xã hội văn minh không dung thứ cho sự nảy sinh của những hành động bạo lực như vậy.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0abb8dm6cu8bw5fi",
-      "chinese": "金属",
-      "pinyin": "jīn shǔ",
-      "meaning": "metal",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -14677,22 +12597,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ch0a158dm6k1n0v02y",
-      "chinese": "钢",
-      "pinyin": "gāng",
-      "meaning": "steel",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0aab8dm6f60xyjld",
-      "chinese": "钥匙",
-      "pinyin": "yào shi",
-      "meaning": "key",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a198dm6bq0ah6tz",
       "chinese": "钩",
       "pinyin": "gōu",
@@ -14717,30 +12621,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ce09m98dm6x8minll0",
-      "chinese": "铅",
-      "pinyin": "qiān",
-      "meaning": "old variant of 铅",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a5l8dm6rfl6guct",
-      "chinese": "铜",
-      "pinyin": "tóng",
-      "meaning": "copper (chemistry); see also 红铜",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ce09k08dm6ht67lsi5",
-      "chinese": "铝",
-      "pinyin": "lǚ",
-      "meaning": "aluminum (chemistry)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cd09c98dm6tjzi8fm9",
       "chinese": "铲",
       "pinyin": "chǎn",
@@ -14757,27 +12637,11 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09vt8dm656r6uxj5",
-      "chinese": "销量",
-      "pinyin": "xiāo liàng",
-      "meaning": "sales volume",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a2o8dm61g625hwb",
       "chinese": "锁定",
       "pinyin": "suǒ dìng",
       "meaning": "khóa, cố định",
       "exampleSentence": "经过周密部署，警方已锁定犯罪嫌疑人的藏匿地点。 (Sau khi triển khai kỹ lưỡng, cảnh sát đã xác định được địa điểm ẩn náu của nghi phạm.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc099b8dm6rw8zf1vu",
-      "chinese": "锡",
-      "pinyin": "xī",
-      "meaning": "tin (chemistry); to bestow; to confer; to grant; Taiwan pr. [xí]",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -14946,14 +12810,6 @@
       "pinyin": "chén shù",
       "meaning": "trình bày, phát biểu",
       "exampleSentence": "他以严谨的逻辑，向与会者陈述了最新的研究成果。 (Anh ấy đã trình bày những kết quả nghiên cứu mới nhất cho những người tham dự bằng lập luận chặt chẽ.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a768dm6j8kwmtjw",
-      "chinese": "陌生",
-      "pinyin": "mò shēng",
-      "meaning": "strange; unfamiliar",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -15149,14 +13005,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89ci0a7l8dm690vbg349",
-      "chinese": "雾",
-      "pinyin": "wù",
-      "meaning": "fog; mist",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a2f8dm6kkp4efsb",
       "chinese": "震",
       "pinyin": "zhèn",
@@ -15237,22 +13085,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cg09uv8dm665gjpk99",
-      "chinese": "面部",
-      "pinyin": "miàn bù",
-      "meaning": "face (body part)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0ab48dm6wwi59z74",
-      "chinese": "革命",
-      "pinyin": "gé mìng",
-      "meaning": "to withdraw the mandate of heaven (and transition to a new dynasty) (original meaning); revolution; revolutionary; to revolt (against sb or sth); to revolutionize (sth); (separable verb sometimes used in the pattern 革noun的命)",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ce09mt8dm6rzlzac7d",
       "chinese": "靴子",
       "pinyin": "xuē zi",
@@ -15282,14 +13114,6 @@
       "pinyin": "dǐng jí",
       "meaning": "hàng đầu, cao cấp nhất",
       "exampleSentence": "这位科学家凭借其卓越贡献，跻身世界顶级学者之列，备受尊崇。 (Nhờ những đóng góp xuất sắc của mình, nhà khoa học này đã lọt vào hàng ngũ các học giả hàng đầu thế giới và được kính trọng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a918dm6n8jxus3h",
-      "chinese": "顺便",
-      "pinyin": "shùn biàn",
-      "meaning": "conveniently; in passing; without much extra effort",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -15405,14 +13229,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cj0ac78dm62nft6d8d",
-      "chinese": "领域",
-      "pinyin": "lǐng yù",
-      "meaning": "domain; sphere; field; territory; area",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89ch0a168dm6b6m7d2bb",
       "chinese": "颇",
       "pinyin": "Pō",
@@ -15450,38 +13266,6 @@
       "pinyin": "fēng qíng",
       "meaning": "phong tình, nét duyên",
       "exampleSentence": "艺术家笔下，江南水乡的独特风情跃然纸上，令人神往。 (Dưới ngòi bút của nghệ sĩ, phong tình độc đáo của thủy trấn Giang Nam hiện lên sống động trên trang giấy, khiến người ta say đắm.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ci0a608dm6dt1gwbn1",
-      "chinese": "飘",
-      "pinyin": "piāo",
-      "meaning": "variant of 飘",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09g98dm6o2o2tfgc",
-      "chinese": "飞往",
-      "pinyin": "fēi wǎng",
-      "meaning": "Go to",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc097p8dm6f28nbxjw",
-      "chinese": "餐桌",
-      "pinyin": "cān zhuō",
-      "meaning": "dining table; dinner table",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09b38dm664aczcyv",
-      "chinese": "饥饿",
-      "pinyin": "jī è",
-      "meaning": "hunger; starvation; famine",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -15538,30 +13322,6 @@
       "pinyin": "shǒu shì",
       "meaning": "Trang sức, đồ trang sức",
       "exampleSentence": "她佩戴的首饰流光溢彩，尽显东方古典韵味。 (Trang sức cô ấy đeo lấp lánh rực rỡ, thể hiện trọn vẹn nét duyên dáng cổ điển phương Đông.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09eo8dm6qrfns24g",
-      "chinese": "香味",
-      "pinyin": "xiāng wèi",
-      "meaning": "fragrance; bouquet; sweet smell",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a0o8dm6kp1c8uuw",
-      "chinese": "香水",
-      "pinyin": "xiāng shuǐ",
-      "meaning": "perfume; cologne",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cf09sw8dm6o1kivmyi",
-      "chinese": "香烟",
-      "pinyin": "xiāng yān",
-      "meaning": "cigarette; smoke from burning incense",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -15629,22 +13389,6 @@
       "notes": "Cấp 9"
     },
     {
-      "id": "cmqvh89cd09h68dm6cbtqurlf",
-      "chinese": "高尔夫球",
-      "pinyin": "gāo ěr fū qiú",
-      "meaning": "golf; golf ball",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cc096d8dm6u565lshp",
-      "chinese": "高效",
-      "pinyin": "gāo xiào",
-      "meaning": "efficient; highly effective",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
       "id": "cmqvh89cc09698dm6qnpdf12r",
       "chinese": "高明",
       "pinyin": "Gāo míng",
@@ -15658,22 +13402,6 @@
       "pinyin": "gāo guì",
       "meaning": "cao quý, quý phái",
       "exampleSentence": "她举止从容，气质高贵，尽显大家风范。 (Cô ấy cử chỉ điềm đạm, khí chất cao quý, thể hiện rõ phong thái của một người danh giá.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89ch0a458dm6aijtij4q",
-      "chinese": "魂",
-      "pinyin": "hún",
-      "meaning": "old variant of 魂",
-      "exampleSentence": "",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cj0abp8dm61gcbg2ap",
-      "chinese": "魅力",
-      "pinyin": "mèi lì",
-      "meaning": "charm; fascination; glamor; charisma",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -15698,14 +13426,6 @@
       "pinyin": "xiān xuè",
       "meaning": "máu tươi",
       "exampleSentence": "革命先烈以鲜血和生命铸就了民族独立的丰碑。 (Các liệt sĩ cách mạng đã dùng máu và sinh mạng của mình để xây dựng nên tượng đài độc lập dân tộc.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09ci8dm6ecbbus2t",
-      "chinese": "鲨鱼",
-      "pinyin": "shā yú",
-      "meaning": "shark",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {
@@ -15786,14 +13506,6 @@
       "pinyin": "hēi kè",
       "meaning": "hacker",
       "exampleSentence": "恶意黑客频繁攻击政府网站，引发了网络安全危机。 (Tin tặc độc hại thường xuyên tấn công các trang web của chính phủ, gây ra khủng hoảng an ninh mạng.)",
-      "notes": "Cấp 9"
-    },
-    {
-      "id": "cmqvh89cd09bc8dm6rqobt8k7",
-      "chinese": "黑白",
-      "pinyin": "hēi bái",
-      "meaning": "black and white; right and wrong; monochrome",
-      "exampleSentence": "",
       "notes": "Cấp 9"
     },
     {

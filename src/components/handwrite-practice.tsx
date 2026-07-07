@@ -29,7 +29,13 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-export function HandwritePractice({ deck }: { deck: DeckItem }) {
+export function HandwritePractice({
+  deck,
+  isLimitReached = false,
+}: {
+  deck: DeckItem;
+  isLimitReached?: boolean;
+}) {
   const router = useRouter();
   const { colorScheme } = useMantineColorScheme();
   const isDark = colorScheme === "dark";
@@ -177,15 +183,28 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
     if (charIndex > 0) setCharIndex((i) => i - 1);
   };
 
+  const submitWritingReview = (cardId: string) => {
+    fetch("/api/writing/review", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ cardId }),
+    }).catch(() => {});
+  };
+
   const handleNextChar = () => {
     setFeedback(null);
     if (charIndex < chars.length - 1) {
       setCharIndex((i) => i + 1);
-    } else if (cardIndex >= cards.length - 1) {
-      setDone(true);
     } else {
-      setCharIndex(0);
-      setCardIndex((i) => i + 1);
+      // Completed writing all characters of this card
+      if (!isLimitReached) submitWritingReview(card.id);
+      
+      if (cardIndex >= cards.length - 1) {
+        setDone(true);
+      } else {
+        setCharIndex(0);
+        setCardIndex((i) => i + 1);
+      }
     }
   };
 
@@ -197,27 +216,47 @@ export function HandwritePractice({ deck }: { deck: DeckItem }) {
   if (done) {
     return (
       <Container size="sm" py="xl" ta="center">
-        <Title order={2} mb="lg">
-          Hoàn thành
+        <Title order={2} mb="xs">
+          Hoàn thành tập viết
         </Title>
+        <Text c="dimmed" size="sm" mb="lg">
+          {isLimitReached
+            ? "Bạn đã hoàn thành phiên ôn tập viết chữ Hán."
+            : "Bạn đã hoàn thành tập viết và đạt giới hạn từ mới hôm nay!"}
+        </Text>
         <Group justify="center" mb="xl">
           <Card withBorder p="lg" radius="md">
             <Text fz={32} fw={700} c="pink.6">
               {score}/{totalChars}
             </Text>
             <Text size="sm" c="dimmed">
-              Điểm
+              Ký tự viết đạt
             </Text>
           </Card>
         </Group>
-        <Group justify="center">
+        <Group justify="center" gap="sm">
           <Button
             variant="light"
             color="pink"
-            onClick={() => router.push(`/decks/${deck.id}`)}
+            onClick={() => router.push("/")}
           >
-            Về bộ thẻ
+            Quay lại trang chủ
           </Button>
+          {score < totalChars && (
+            <Button
+              variant="filled"
+              color="pink"
+              onClick={() => {
+                setCardIndex(0);
+                setCharIndex(0);
+                setScore(0);
+                setTotalChars(0);
+                setDone(false);
+              }}
+            >
+              Tập viết lại các từ này
+            </Button>
+          )}
         </Group>
       </Container>
     );

@@ -7,7 +7,6 @@ export async function POST(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
 ) {
-  const { id: deckId } = await params;
   const userId = await getUserId();
   const body = await request.json();
   const { cardId, quality } = body;
@@ -18,6 +17,17 @@ export async function POST(
       { status: 400 }
     );
   }
+
+  const card = await prisma.card.findUnique({
+    where: { id: cardId },
+    select: { deckId: true },
+  });
+
+  if (!card) {
+    return NextResponse.json({ error: "Card not found" }, { status: 404 });
+  }
+
+  const deckId = card.deckId;
 
   const existing = await prisma.review.findUnique({
     where: { cardId_userId: { cardId, userId } },
@@ -52,16 +62,33 @@ export async function POST(
     },
   });
 
+  const wasLearnedBefore = existing && existing.repetitions > 0;
+  const isLearnedNow = next.repetitions > 0;
+  let learnedDiff = 0;
+  if (!wasLearnedBefore && isLearnedNow) {
+    learnedDiff = 1;
+  } else if (wasLearnedBefore && !isLearnedNow) {
+    learnedDiff = -1;
+  }
+
+  const cardsTotal = await prisma.card.count({ where: { deckId } });
+  const existingProgress = await prisma.progress.findUnique({
+    where: { userId_deckId: { userId, deckId } },
+  });
+
+  const currentLearned = existingProgress ? existingProgress.cardsLearned : 0;
+  const newLearned = Math.max(0, Math.min(cardsTotal, currentLearned + learnedDiff));
+
   await prisma.progress.upsert({
     where: { userId_deckId: { userId, deckId } },
     create: {
       userId,
       deckId,
-      cardsLearned: quality >= 3 ? 1 : 0,
-      cardsTotal: await prisma.card.count({ where: { deckId } }),
+      cardsLearned: isLearnedNow ? 1 : 0,
+      cardsTotal,
     },
     update: {
-      cardsLearned: { increment: quality >= 3 ? 1 : 0 },
+      cardsLearned: newLearned,
     },
   });
 

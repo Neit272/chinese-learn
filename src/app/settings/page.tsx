@@ -16,7 +16,7 @@ export default async function SettingsPage() {
       </Title>
       <SettingsForm user={user} />
       <Text size="xs" c="dimmed" ta="center" mt="xl">
-        Chinese-Learn v2.0.0
+        Chinese-Learn v3.0.0
       </Text>
     </Container>
   );

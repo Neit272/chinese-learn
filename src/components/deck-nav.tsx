@@ -19,7 +19,15 @@ export function BackButton() {
   );
 }
 
-export function GroupActions({ deckId }: { deckId: string }) {
+export function GroupActions({
+  deckId,
+  isStudyDisabled = false,
+  isWritingDisabled = false,
+}: {
+  deckId: string;
+  isStudyDisabled?: boolean;
+  isWritingDisabled?: boolean;
+}) {
   const router = useRouter();
   return (
     <>
@@ -28,8 +36,10 @@ export function GroupActions({ deckId }: { deckId: string }) {
           leftSection={<IconPlayerPlayFilled size={16} />}
           onClick={() => router.push(`/decks/${deckId}/study`)}
           fullWidth
+          color="pink"
+          title={isStudyDisabled ? "Ôn tập các từ đã học" : "Học từ mới"}
         >
-          Học
+          {isStudyDisabled ? "Ôn" : "Học"}
         </Button>
         <Button
           variant="outline"
@@ -48,8 +58,9 @@ export function GroupActions({ deckId }: { deckId: string }) {
           leftSection={<IconPencil size={16} />}
           onClick={() => router.push(`/practice/${deckId}/type`)}
           fullWidth
+          title={isWritingDisabled ? "Ôn tập viết gõ các từ đã viết" : "Tập viết gõ phím từ mới"}
         >
-          Viết
+          {isWritingDisabled ? "Ôn viết" : "Viết"}
         </Button>
         <Button
           variant="outline"
@@ -57,8 +68,9 @@ export function GroupActions({ deckId }: { deckId: string }) {
           leftSection={<IconWriting size={16} />}
           onClick={() => router.push(`/practice/${deckId}/handwrite`)}
           fullWidth
+          title={isWritingDisabled ? "Ôn tập viết tay các từ đã viết" : "Tập viết tay từ mới"}
         >
-          Tập viết
+          {isWritingDisabled ? "Ôn tập viết" : "Tập viết"}
         </Button>
       </Group>
     </>

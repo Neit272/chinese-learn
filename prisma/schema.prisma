@@ -12,12 +12,14 @@ model User {
   name         String
   email        String   @unique
   newCardLimit Int      @default(20)
+  writingLimit Int      @default(10)
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 
-  decks    Deck[]
-  reviews  Review[]
-  progress Progress[]
+  decks          Deck[]
+  reviews        Review[]
+  writingReviews WritingReview[]
+  progress       Progress[]
 }
 
 model Deck {
@@ -47,8 +49,9 @@ model Card {
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 
-  deck    Deck     @relation(fields: [deckId], references: [id], onDelete: Cascade)
-  reviews Review[]
+  deck           Deck            @relation(fields: [deckId], references: [id], onDelete: Cascade)
+  reviews        Review[]
+  writingReviews WritingReview[]
 }
 
 model Review {
@@ -61,6 +64,19 @@ model Review {
   nextReview  DateTime @default(now())
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
+
+  card Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([cardId, userId])
+}
+
+model WritingReview {
+  id        String   @id @default(uuid())
+  cardId    String
+  userId    String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
 
   card Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)

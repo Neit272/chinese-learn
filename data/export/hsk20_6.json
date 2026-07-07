@@ -2,7 +2,7 @@
   "name": "HSK 2.0 - Cấp 6",
   "group": "HSK_2_0",
   "hskLevel": 6,
-  "cardCount": 2500,
+  "cardCount": 2487,
   "cards": [
     {
       "id": "cmqvh89oy0e9r8dm6feoej42j",
@@ -1025,14 +1025,6 @@
       "chinese": "人格",
       "pinyin": "rén gé",
       "meaning": "nhân cách",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
-      "id": "cmqvh89ow0dta8dm6hfsr6fm9",
-      "chinese": "人质",
-      "pinyin": "rén zhì",
-      "meaning": "con tin",
       "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 6"
     },
@@ -4613,14 +4605,6 @@
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
-      "id": "cmqvh89ow0du88dm6p1nxueul",
-      "chinese": "啥",
-      "pinyin": "shá",
-      "meaning": "dialectal equivalent of 什么; also pr. [shà]",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
       "id": "cmqvh89ov0dhx8dm6od2q1ddb",
       "chinese": "啦",
       "pinyin": "/la/",
@@ -6061,14 +6045,6 @@
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
-      "id": "cmqvh89ow0dva8dm62r7lkd3c",
-      "chinese": "审理",
-      "pinyin": "shěn lǐ",
-      "meaning": "nghe (một trường hợp)",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
       "id": "cmqvh89ow0dvb8dm6qco11wkw",
       "chinese": "审美",
       "pinyin": "/shěnměi/",
@@ -7298,14 +7274,6 @@
       "pinyin": "/tánxìng/",
       "meaning": "Độ đàn hồi",
       "exampleSentence": "这个橡皮筋弹性很好。 (Dây thun này có độ đàn hồi rất tốt.)",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
-      "id": "cmqvh89ow0dr58dm61vlwwu8d",
-      "chinese": "强制",
-      "pinyin": "qiáng zhì",
-      "meaning": "to force; to compel; to coerce; forced; compulsory; Taiwan pr. [qiǎng zhì]",
-      "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
@@ -9669,14 +9637,6 @@
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
-      "id": "cmqvh89oy0e978dm6k9xcnz7i",
-      "chinese": "摇滚",
-      "pinyin": "yáo gǔn",
-      "meaning": "rock 'n' roll (âm nhạc)",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
       "id": "cmqvh89ox0dz98dm6t6qkfahr",
       "chinese": "摊儿",
       "pinyin": "tān r",
@@ -10626,14 +10586,6 @@
       "pinyin": "/zhì lì/",
       "meaning": "Trí tuệ, trí thông minh",
       "exampleSentence": "他的智力很高。 (Trí thông minh của anh ấy rất cao.)",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
-      "id": "cmqvh89oz0egr8dm6pcigb3hk",
-      "chinese": "智商",
-      "pinyin": "zhì shāng",
-      "meaning": "IQ (chỉ số thông minh)",
-      "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
@@ -12001,14 +11953,6 @@
       "chinese": "泄气",
       "pinyin": "xiè qì",
       "meaning": "rò rỉ (khí)",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
-      "id": "cmqvh89oy0e5y8dm6vs4leq4d",
-      "chinese": "泄露",
-      "pinyin": "xiè lù",
-      "meaning": "to leak (information); to divulge; also pr. [xiè lòu]",
       "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 6"
     },
@@ -14013,14 +13957,6 @@
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
-      "id": "cmqvh89oz0eem8dm6jdx0gklx",
-      "chinese": "着想",
-      "pinyin": "zhuó xiǎng",
-      "meaning": "to give thought (to others); to consider (other people's needs); also pr. [zháo xiǎng]",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
       "id": "cmqvh89oz0eel8dm6ycpd0myk",
       "chinese": "着手",
       "pinyin": "zhuó shǒu",
@@ -14169,14 +14105,6 @@
       "chinese": "碧玉",
       "pinyin": "bì yù",
       "meaning": "ngọc bích, ngọc bích",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
-      "id": "cmqvh89op0cnu8dm6y9249zkr",
-      "chinese": "磅",
-      "pinyin": "bàng",
-      "meaning": "pound (đơn vị đo cân nặng)",
       "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 6"
     },
@@ -16037,14 +15965,6 @@
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
-      "id": "cmqvh89oq0csa8dm61wqdqs2q",
-      "chinese": "舱",
-      "pinyin": "cāng",
-      "meaning": "khoang (tàu, máy bay), cabin",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
       "id": "cmqvh89or0cvl8dm6i7he5le5",
       "chinese": "船舶",
       "pinyin": "chuán bó",
@@ -17725,14 +17645,6 @@
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
-      "id": "cmqvh89os0cy98dm624xw0sih",
-      "chinese": "蹬",
-      "pinyin": "dēng",
-      "meaning": "to step on; to tread on; to wear (shoes); (slang) to dump (sb); Taiwan pr. [dèng]",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
       "id": "cmqvh89ot0d778dm6g7gb2jop",
       "chinese": "轨道",
       "pinyin": "/guǐdào/",
@@ -19285,14 +19197,6 @@
       "notes": "HSK 2.0 - Cấp 6"
     },
     {
-      "id": "cmqvh89ov0dib8dm6k8yi5td2",
-      "chinese": "雷达",
-      "pinyin": "léi dá",
-      "meaning": "radar (từ mượn)",
-      "exampleSentence": "",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
       "id": "cmqvh89oy0e7e8dm6v6v8w5bf",
       "chinese": "需求",
       "pinyin": "/xūqiú/",
@@ -19850,14 +19754,6 @@
       "pinyin": "/gāofēng/",
       "meaning": "Đỉnh cao, cao điểm",
       "exampleSentence": "现在是交通高峰期。 (Bây giờ là giờ cao điểm giao thông.)",
-      "notes": "HSK 2.0 - Cấp 6"
-    },
-    {
-      "id": "cmqvh89ot0d4n8dm6cbksa59v",
-      "chinese": "高明",
-      "pinyin": "Gāo míng",
-      "meaning": "Cao Minh (quận ở Phật Sơn, Quảng Đông, Trung Quốc)",
-      "exampleSentence": "",
       "notes": "HSK 2.0 - Cấp 6"
     },
     {

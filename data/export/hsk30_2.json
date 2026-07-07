@@ -2,7 +2,7 @@
   "name": "HSK 3.0 - Cấp 2",
   "group": "HSK_3_0",
   "hskLevel": 2,
-  "cardCount": 888,
+  "cardCount": 887,
   "cards": [
     {
       "id": "cmqvh88ha00x28dm6ov0xdy8n",
@@ -5178,14 +5178,6 @@
       "pinyin": "/xiàohuà/",
       "meaning": "Chuyện cười, trêu chọc",
       "exampleSentence": "他讲的笑话总是很好笑。 (Những câu chuyện cười anh ấy kể luôn rất buồn cười.)",
-      "notes": "HSK 3.0 - Cấp 2"
-    },
-    {
-      "id": "cmqvh88ha00w08dm6pwhaiwdh",
-      "chinese": "笑话儿",
-      "pinyin": "/xiàohuà er/",
-      "meaning": "",
-      "exampleSentence": "",
       "notes": "HSK 3.0 - Cấp 2"
     },
     {
