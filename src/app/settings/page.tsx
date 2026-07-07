@@ -19,7 +19,7 @@ export default async function SettingsPage() {
       </Title>
       <SettingsForm user={user} isAuthenticated={isAuthenticated} userImage={session?.user?.image ?? null} />
       <Text size="xs" c="dimmed" ta="center" mt="xl">
-        Chinese-Learn v3.0.0
+        Chinese-Learn v4.0.0
       </Text>
     </Container>
   );
