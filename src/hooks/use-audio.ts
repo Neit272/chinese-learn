@@ -27,22 +27,40 @@ export function useAudio() {
     loadAudioMap().then(setAudioMap);
   }, []);
 
+  const speakFallback = useCallback((text: string) => {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = "zh-CN";
+      utterance.rate = 0.85;
+      window.speechSynthesis.speak(utterance);
+    }
+  }, []);
+
   const playWord = useCallback(
     (word: string, override?: "male" | "female") => {
       const g = override ?? gender;
       const entry = audioMap[word];
-      const filename = entry?.[g];
+      const filename = entry?.[g] || entry?.female || entry?.male;
+
       if (filename) {
         const url = `/api/audio/${filename}`;
         if (audioRef.current) {
           audioRef.current.pause();
         }
-        audioRef.current = new Audio(url);
-        audioRef.current.play().catch(() => {});
+        const audio = new Audio(url);
+        audioRef.current = audio;
+        audio.play().catch(() => {
+          // If network / 404 error on MP3, fallback to browser SpeechSynthesis
+          speakFallback(word);
+        });
+      } else {
+        // Direct fallback when word is not mapped
+        speakFallback(word);
       }
     },
-    [audioMap, gender]
+    [audioMap, gender, speakFallback]
   );
 
-  return { playWord, hasAudio: Object.keys(audioMap).length > 0 };
+  return { playWord, hasAudio: true };
 }

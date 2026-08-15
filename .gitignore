@@ -43,8 +43,10 @@ yarn-error.log*
 # baolingo audio files (large binary assets, 46K MP3s)
 /data/baolingo_audio/phonetics/
 /data/baolingo_audio/examples/
-/data/baolingo_audio/*.json
-/data/baolingo_audio/*.txt
+/data/baolingo_audio/baolingo_extract_all_cards.json
+/data/baolingo_audio/baolingo_extract_audio_urls.txt
+/data/baolingo_audio/download_list.json
+!/data/baolingo_audio/word_audio_map.json
 
 # typescript
 *.tsbuildinfo
