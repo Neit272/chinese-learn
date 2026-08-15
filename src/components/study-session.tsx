@@ -42,13 +42,13 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
   const router = useRouter();
   const [queue, setQueue] = useState<CardItem[]>(() => [...deck.cards]);
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [masteredIds, setMasteredIds] = useState<Set<string>>(() => new Set());
   const [flipped, setFlipped] = useState(false);
   const [completed, setCompleted] = useState(false);
-  const [stats, setStats] = useState({ correct: 0, total: 0 });
 
   const currentCard = queue[currentIndex];
-  const totalCards = queue.length + stats.total;
-  const doneCards = stats.total;
+  const totalCards = deck.cards.length;
+  const masteredCount = masteredIds.size;
 
   const isTablet = useMediaQuery("(min-width: 768px)");
   const { playWord } = useAudio();
@@ -84,22 +84,19 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
         submitReview(currentCard.id, deck.id, quality);
       }
 
-      if (quality >= 3) {
-        setStats((s) => ({ ...s, correct: s.correct + 1 }));
+      const isKnown = quality >= 3;
+
+      if (isKnown) {
+        setMasteredIds((prev) => new Set(prev).add(currentCard.id));
       }
-      setStats((s) => ({ ...s, total: s.total + 1 }));
       setFlipped(false);
 
-      // Quality < 3 means "Again" — re-add card to end of queue
-      if (quality < 3) {
-        setQueue((q) => {
-          const newQ = [...q];
-          newQ.push(currentCard);
-          return newQ;
-        });
+      // Quality < 3 means "Again" — re-add card to end of queue to review again
+      if (!isKnown) {
+        setQueue((q) => [...q, currentCard]);
       }
 
-      if (currentIndex >= queue.length - 1 && quality >= 3) {
+      if (currentIndex >= queue.length - 1 && isKnown) {
         setCompleted(true);
       } else {
         setCurrentIndex((i) => i + 1);
@@ -155,29 +152,18 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
 
 
   if (completed) {
-    const accuracy =
-      stats.total > 0 ? Math.round((stats.correct / stats.total) * 100) : 0;
-
     return (
       <Container size="sm" py="xl" ta="center">
         <Text fz="xl" fw={700} mb="lg">
-          {isReviewMode ? "Đã ôn xong!" : "Hoàn thành"}
+          {isReviewMode ? "Đã ôn xong!" : "Hoàn thành phiên học"}
         </Text>
         <Group justify="center" mb="xl">
-          <Card withBorder p="lg" radius="md">
-            <Text fz={32} fw={700} c="green.6">
-              {stats.correct}
+          <Card withBorder p="lg" radius="md" style={{ minWidth: 160 }}>
+            <Text fz={36} fw={700} c="pink.6">
+              {totalCards}
             </Text>
             <Text size="sm" c="dimmed">
-              Đúng
-            </Text>
-          </Card>
-          <Card withBorder p="lg" radius="md">
-            <Text fz={32} fw={700}>
-              {accuracy}%
-            </Text>
-            <Text size="sm" c="dimmed">
-              Chính xác
+              Từ vựng đã thuộc
             </Text>
           </Card>
         </Group>
@@ -185,11 +171,11 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
           <Button
             variant="light"
             color="pink"
-            onClick={() => router.push("/")}
+            onClick={() => router.push(deck.id === "today" ? "/" : `/decks/${deck.id}`)}
           >
-            Quay lại trang chủ
+            {deck.id === "today" ? "Về trang chủ" : "Về bộ thẻ"}
           </Button>
-          {!isReviewMode && stats.correct < stats.total && (
+          {!isReviewMode && deck.id !== "today" && (
             <Button
               variant="filled"
               color="pink"
@@ -460,24 +446,26 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
     <>
       {guideModal}
       <Container size={isTablet ? "lg" : "sm"} py="lg">
-        <Group justify="space-between" mb="md">
+        <Group justify="space-between" mb="xs">
           <Button
             variant="subtle"
             color="gray"
+            size="xs"
             leftSection={<IconRotate size={16} />}
-            onClick={() => router.push(`/decks/${deck.id}`)}
+            onClick={() => router.push(deck.id === "today" ? "/" : `/decks/${deck.id}`)}
           >
             Thoát
           </Button>
-          <Text size="sm" c="dimmed">
-            {doneCards + 1}/{totalCards}
+          <Text size="sm" fw={600} c="dimmed">
+            {masteredCount}/{totalCards}
           </Text>
         </Group>
 
         <Progress
-          value={((doneCards + 1) / totalCards) * 100}
+          value={totalCards > 0 ? (masteredCount / totalCards) * 100 : 0}
           color="pink"
           size="sm"
+          radius="xl"
           mb="xl"
         />
 
@@ -489,7 +477,7 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
                   {deck.name}
                 </Text>
                 <Text size="xs" c="dimmed" mb="md">
-                  Đã ôn: {doneCards}/{totalCards} thẻ
+                  Đã thuộc: {masteredCount}/{totalCards} thẻ
                 </Text>
                 <Text fw={600} size="sm" mb="xs">
                   Từ vựng trong bộ
@@ -497,6 +485,7 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
                 <Stack gap="xs" style={{ maxHeight: "calc(100vh - 320px)", overflowY: "auto", paddingRight: 4 }}>
                   {deck.cards.map((c, idx) => {
                     const isCurrent = currentCard && c.id === currentCard.id;
+                    const isMastered = masteredIds.has(c.id);
                     return (
                       <Group
                         key={c.id}
@@ -510,9 +499,16 @@ export function StudySession({ deck, meta, isReviewMode = false, showGuide = fal
                         }}
                       >
                         <div style={{ overflow: "hidden" }}>
-                          <Text fw={isCurrent ? 700 : 500} size="sm" c={isCurrent ? "pink.6" : "inherit"} lineClamp={1}>
-                            {c.chinese}
-                          </Text>
+                          <Group gap={6} wrap="nowrap">
+                            <Text fw={isCurrent ? 700 : 500} size="sm" c={isCurrent ? "pink.6" : "inherit"} lineClamp={1}>
+                              {c.chinese}
+                            </Text>
+                            {isMastered && (
+                              <Badge color="green" variant="light" size="xs" p={4} circle>
+                                ✓
+                              </Badge>
+                            )}
+                          </Group>
                           <Text size="xs" c="dimmed" lineClamp={1}>
                             {c.pinyin}
                           </Text>

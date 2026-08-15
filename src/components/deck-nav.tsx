@@ -30,50 +30,90 @@ export function GroupActions({
 }) {
   const router = useRouter();
   return (
-    <>
-      <Group grow mb="xs" mt="md">
-        <Button
-          leftSection={<IconPlayerPlayFilled size={16} />}
-          onClick={() => router.push(`/decks/${deckId}/study`)}
-          fullWidth
-          color="pink"
-          title={isStudyDisabled ? "Ôn tập các từ đã học" : "Học từ mới"}
-        >
-          {isStudyDisabled ? "Ôn" : "Học"}
-        </Button>
-        <Button
-          variant="outline"
-          color="pink"
-          leftSection={<IconClipboardText size={16} />}
-          onClick={() => router.push(`/practice/${deckId}`)}
-          fullWidth
-        >
-          Kiểm tra
-        </Button>
-      </Group>
-      <Group grow mb="lg">
-        <Button
-          variant="outline"
-          color="pink"
-          leftSection={<IconPencil size={16} />}
-          onClick={() => router.push(`/practice/${deckId}/type`)}
-          fullWidth
-          title={isWritingDisabled ? "Ôn tập viết gõ các từ đã viết" : "Tập viết gõ phím từ mới"}
-        >
-          {isWritingDisabled ? "Ôn viết" : "Viết"}
-        </Button>
-        <Button
-          variant="outline"
-          color="pink"
-          leftSection={<IconWriting size={16} />}
-          onClick={() => router.push(`/practice/${deckId}/handwrite`)}
-          fullWidth
-          title={isWritingDisabled ? "Ôn tập viết tay các từ đã viết" : "Tập viết tay từ mới"}
-        >
-          {isWritingDisabled ? "Ôn tập viết" : "Tập viết"}
-        </Button>
-      </Group>
-    </>
+    <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "10px", marginTop: "16px", marginBottom: "20px" }}>
+      <Button
+        leftSection={<IconPlayerPlayFilled size={17} />}
+        onClick={() => router.push(`/decks/${deckId}/study`)}
+        color="pink"
+        radius="md"
+        size="sm"
+        px="xs"
+        styles={{
+          root: {
+            height: "46px",
+            fontWeight: 600,
+          },
+          label: {
+            whiteSpace: "nowrap",
+          },
+        }}
+        title={isStudyDisabled ? "Ôn tập các từ đã học" : "Học từ mới"}
+      >
+        {isStudyDisabled ? "Ôn tập" : "Học từ"}
+      </Button>
+      <Button
+        variant="light"
+        color="pink"
+        radius="md"
+        size="sm"
+        px="xs"
+        leftSection={<IconClipboardText size={17} />}
+        onClick={() => router.push(`/practice/${deckId}`)}
+        styles={{
+          root: {
+            height: "46px",
+            fontWeight: 600,
+          },
+          label: {
+            whiteSpace: "nowrap",
+          },
+        }}
+      >
+        Kiểm tra
+      </Button>
+      <Button
+        variant="default"
+        radius="md"
+        size="sm"
+        px="xs"
+        leftSection={<IconPencil size={17} color="var(--mantine-color-pink-6)" />}
+        onClick={() => router.push(`/practice/${deckId}/type`)}
+        styles={{
+          root: {
+            height: "46px",
+            fontWeight: 600,
+            border: "1px solid var(--mantine-color-default-border)",
+          },
+          label: {
+            whiteSpace: "nowrap",
+          },
+        }}
+        title={isWritingDisabled ? "Ôn tập gõ các từ đã viết" : "Luyện gõ từ mới"}
+      >
+        {isWritingDisabled ? "Ôn gõ" : "Luyện gõ"}
+      </Button>
+      <Button
+        variant="default"
+        radius="md"
+        size="sm"
+        px="xs"
+        leftSection={<IconWriting size={17} color="var(--mantine-color-pink-6)" />}
+        onClick={() => router.push(`/practice/${deckId}/handwrite`)}
+        styles={{
+          root: {
+            height: "46px",
+            fontWeight: 600,
+            border: "1px solid var(--mantine-color-default-border)",
+          },
+          label: {
+            whiteSpace: "nowrap",
+          },
+        }}
+        title={isWritingDisabled ? "Ôn tập viết tay các từ đã viết" : "Tập viết tay từ mới"}
+      >
+        {isWritingDisabled ? "Ôn viết" : "Viết tay"}
+      </Button>
+    </div>
   );
 }
 

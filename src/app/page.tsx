@@ -20,7 +20,19 @@ export default async function Home() {
   const endOfWeek = dayjs().endOf("isoWeek").toDate();
   const startOfToday = dayjs().startOf("day").toDate();
 
-  const [user, decks, totalCards, dueCount, progress, reviewsThisWeek, learnedToday, dueReviews, allReviews] = await Promise.all([
+  const [
+    user,
+    decks,
+    totalCards,
+    dueCount,
+    progress,
+    reviewsThisWeek,
+    writingThisWeek,
+    learnedToday,
+    dueReviews,
+    allReviews,
+    allWritingReviews,
+  ] = await Promise.all([
     prisma.user.findUnique({ where: { id: userId } }),
     prisma.deck.findMany({
       include: { _count: { select: { cards: true } } },
@@ -30,6 +42,13 @@ export default async function Home() {
     prisma.review.count({ where: { userId, nextReview: { lte: new Date() } } }),
     prisma.progress.findMany({ where: { userId } }),
     prisma.review.findMany({
+      where: {
+        userId,
+        updatedAt: { gte: startOfWeek, lte: endOfWeek },
+      },
+      select: { updatedAt: true },
+    }),
+    prisma.writingReview.findMany({
       where: {
         userId,
         updatedAt: { gte: startOfWeek, lte: endOfWeek },
@@ -56,13 +75,21 @@ export default async function Home() {
       select: { updatedAt: true },
       orderBy: { updatedAt: "desc" },
     }),
+    prisma.writingReview.findMany({
+      where: { userId },
+      select: { updatedAt: true },
+      orderBy: { updatedAt: "desc" },
+    }),
   ]);
 
   const totalLearned = progress.reduce((s, p) => s + p.cardsLearned, 0);
 
-  // Dynamic user streak calculation
+  // Dynamic user streak calculation from all study & writing activities
   let streak = 0;
-  const reviewDates = allReviews.map((r) => dayjs(r.updatedAt).format("YYYY-MM-DD"));
+  const reviewDates = [
+    ...allReviews.map((r) => dayjs(r.updatedAt).format("YYYY-MM-DD")),
+    ...allWritingReviews.map((w) => dayjs(w.updatedAt).format("YYYY-MM-DD")),
+  ];
   const uniqueDates = Array.from(new Set(reviewDates)).sort((a, b) => b.localeCompare(a));
   const todayStr = dayjs().format("YYYY-MM-DD");
   const yesterdayStr = dayjs().subtract(1, "day").format("YYYY-MM-DD");
@@ -94,6 +121,9 @@ export default async function Home() {
   const activeDays = new Set<number>();
   for (const r of reviewsThisWeek) {
     activeDays.add(dayjs(r.updatedAt).isoWeekday());
+  }
+  for (const w of writingThisWeek) {
+    activeDays.add(dayjs(w.updatedAt).isoWeekday());
   }
 
   const dailyLimit = user?.newCardLimit ?? 20;

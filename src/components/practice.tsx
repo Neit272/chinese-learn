@@ -49,11 +49,16 @@ export function Practice({ deck, allCards = deck.cards }: { deck: DeckItem; allC
   // Distractors from allCards
   const options = useMemo(() => {
     if (!question) return [];
-    // Distractors are wrong choices: cards that don't match the current question
-    const wrong = shuffle(
-      allCards.filter((c) => c.id !== question.id)
-    ).slice(0, 3);
-    return shuffle([...wrong.map((c) => c.meaning), question.meaning]);
+    // Distractors are wrong choices: unique meanings that don't match the current question
+    const otherMeanings = Array.from(
+      new Set(
+        allCards
+          .filter((c) => c.id !== question.id && c.meaning.trim() !== question.meaning.trim())
+          .map((c) => c.meaning.trim())
+      )
+    );
+    const wrong = shuffle(otherMeanings).slice(0, 3);
+    return shuffle([...wrong, question.meaning.trim()]);
   }, [question, allCards]);
 
   const handleStartQuiz = (limit: number) => {

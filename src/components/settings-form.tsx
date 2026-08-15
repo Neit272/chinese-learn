@@ -69,16 +69,17 @@ export function SettingsForm({ user, isAuthenticated, userImage }: { user: UserD
           </Text>
         </Group>
         <Text ta="center" fz={28} fw={700} c="pink.6" mb="xs">
-          {Math.max(1, limit)}
+          {limit}
         </Text>
         <Slider
-          min={0}
+          min={5}
           max={100}
           step={5}
           value={limit}
           onChange={setLimit}
           marks={[
-            { value: 0, label: "1" },
+            { value: 5, label: "5" },
+            { value: 25, label: "25" },
             { value: 50, label: "50" },
             { value: 100, label: "100" },
           ]}
@@ -94,16 +95,17 @@ export function SettingsForm({ user, isAuthenticated, userImage }: { user: UserD
           </Text>
         </Group>
         <Text ta="center" fz={28} fw={700} c="pink.6" mb="xs">
-          {Math.max(1, writingLimit)}
+          {writingLimit}
         </Text>
         <Slider
-          min={0}
+          min={5}
           max={100}
           step={5}
           value={writingLimit}
           onChange={setWritingLimit}
           marks={[
-            { value: 0, label: "1" },
+            { value: 5, label: "5" },
+            { value: 25, label: "25" },
             { value: 50, label: "50" },
             { value: 100, label: "100" },
           ]}
