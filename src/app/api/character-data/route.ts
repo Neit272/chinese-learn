@@ -9,7 +9,8 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: "Invalid character" }, { status: 400 });
   }
 
-  const filePath = path.join(
+  // 1. Try reading from local node_modules (local dev)
+  const localFilePath = path.join(
     process.cwd(),
     "node_modules",
     "hanzi-writer-data",
@@ -17,10 +18,34 @@ export async function GET(request: NextRequest) {
   );
 
   try {
-    const content = fs.readFileSync(filePath, "utf-8");
-    const data = JSON.parse(content);
-    return NextResponse.json(data);
+    if (fs.existsSync(localFilePath)) {
+      const content = fs.readFileSync(localFilePath, "utf-8");
+      const data = JSON.parse(content);
+      return NextResponse.json(data, {
+        headers: {
+          "Cache-Control": "public, max-age=31536000, immutable",
+        },
+      });
+    }
   } catch {
-    return NextResponse.json({ error: "Character data not found" }, { status: 404 });
+    // Continue to CDN fallback
   }
+
+  // 2. Fetch from jsdelivr CDN fallback (Vercel Serverless environment)
+  try {
+    const cdnUrl = `https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0/${encodeURIComponent(char)}.json`;
+    const res = await fetch(cdnUrl);
+    if (res.ok) {
+      const data = await res.json();
+      return NextResponse.json(data, {
+        headers: {
+          "Cache-Control": "public, max-age=31536000, immutable",
+        },
+      });
+    }
+  } catch {
+    // Return 404 below
+  }
+
+  return NextResponse.json({ error: "Character data not found" }, { status: 404 });
 }

@@ -108,13 +108,18 @@ export function HandwritePractice({
           strokeWidth: 3,
           showCharacter: false,
           showOutline: true,
-          charDataLoader: (c: string) =>
-            fetch(`/api/character-data?char=${encodeURIComponent(c)}`).then(
-              (r) => {
-                if (!r.ok) throw new Error("Character data not found");
-                return r.json();
-              }
-            ),
+          charDataLoader: async (c: string) => {
+            try {
+              const res = await fetch(`/api/character-data?char=${encodeURIComponent(c)}`);
+              if (res.ok) return await res.json();
+            } catch {
+              // Ignore and fallback to CDN
+            }
+
+            const cdnRes = await fetch(`https://cdn.jsdelivr.net/npm/hanzi-writer-data@2.0/${encodeURIComponent(c)}.json`);
+            if (!cdnRes.ok) throw new Error("Character data not found");
+            return await cdnRes.json();
+          },
         });
 
         writerRef.current = writer;
