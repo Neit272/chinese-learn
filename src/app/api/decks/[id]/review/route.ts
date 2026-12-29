@@ -11,9 +11,9 @@ export async function POST(
   const body = await request.json();
   const { cardId, quality } = body;
 
-  if (!cardId || quality == null) {
+  if (!cardId || typeof cardId !== "string" || typeof quality !== "number" || !Number.isFinite(quality)) {
     return NextResponse.json(
-      { error: "cardId and quality are required" },
+      { error: "cardId (string) and quality (number) are required" },
       { status: 400 }
     );
   }

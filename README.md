@@ -1,83 +1,66 @@
-# Chinese-Learn
+# Chinese Learn
 
-Chinese-Learn là ứng dụng web học từ vựng tiếng Trung (Flashcards) kết hợp luyện viết chữ Hán và ôn tập (Quiz) thông minh. Ứng dụng được tối ưu hóa cho trải nghiệm trên thiết bị di động và máy tính bảng, sử dụng bộ thư viện UI Mantine hiện đại kết hợp với cơ chế vuốt cử chỉ trực quan.
+Mobile-first Mandarin vocabulary, Hanzi stroke-order writing, and spaced-repetition flashcard application built with Next.js 16, React 19, Prisma, PostgreSQL, Mantine 9, and Hanzi Writer.
 
-## Công nghệ sử dụng
+**Live Demo:** https://chinese-learn-hehe.vercel.app/
 
-- **Framework**: Next.js 16 (App Router) với Webpack.
-- **UI/UX**: Mantine 9 + Motion 12 (import từ `motion/react`) cho hiệu ứng chuyển động mượt mà.
-- **Database**: PostgreSQL (Supabase) + Prisma ORM.
-- **Authentication**: NextAuth.js v5 (Auth.js) bảo mật.
-- **State Management**: Zustand 5 + TanStack Query 5.
-- **Chinese Writing**: `hanzi-writer` + `hanzi-writer-data` phục vụ tính năng tập viết chữ Hán.
-- **Date Utility**: Day.js.
+## Architecture
 
----
+```mermaid
+flowchart LR
+    UI["Next.js 16 App Router (React 19 + Mantine 9)"] --> State["Zustand + TanStack Query"]
+    UI --> API["Route Handlers (/api/*)"]
+    API --> SM2["Spaced-Repetition Scheduler (src/lib/sm2.ts)"]
+    API --> Auth["NextAuth v5 + Prisma Adapter"]
+    API --> DB["PostgreSQL (Prisma ORM)"]
+    API --> Audio["Audio Endpoint (/api/audio/[filename]) -> Local / Supabase CDN"]
+    UI --> Hanzi["Hanzi Writer Stroke Engine"]
+```
 
-## Các tính năng nổi bật
+## Key Features
 
-### 1. Học từ vựng thông minh (Study Session)
+- **Spaced-Repetition Review Engine (`src/lib/sm2.ts`)**: Deterministic interval progression (`1 -> 3 -> 7 -> 14 -> ...` days) with lapse reset, quality score clamping, and swipe-to-grade mapping.
+- **Interactive Hanzi Stroke Practice**: Animated stroke order guides and handwriting evaluation powered by `hanzi-writer` and `hanzi-writer-data`.
+- **Structured Curriculum Datasets**: Pre-built HSK 2.0, HSK 3.0, Hanyu textbook decks, and grammar points stored in PostgreSQL via Prisma.
+- **Hardened API Surface**:
+  - `POST /api/seed` is locked behind `SEED_SECRET` (`x-seed-secret` header verified with `crypto.timingSafeEqual`) and disabled by default in production.
+  - `GET /api/audio/[filename]` enforces a strict 24-hex filename allowlist plus `path.basename` check to prevent path traversal.
+  - Mutating review and settings routes validate parameter types and finite numeric bounds.
 
-- **Cử chỉ vuốt (Swipe Gesture)**: Không dùng nút nhấn tĩnh. Người học vuốt thẻ sang trái để đánh dấu **Chưa thuộc** hoặc sang phải để đánh dấu **Đã thuộc**.
-- **Giới hạn học từ mới hàng ngày**: Người dùng có thể cấu hình giới hạn từ mới học mỗi ngày (mặc định 20 từ). Khi đạt giới hạn, hệ thống sẽ đề xuất quay lại trang chủ hoặc ôn tập ngay các từ vừa học. Option "Học" sẽ tạm khóa cho đến ngày tiếp theo.
-- **Spaced Repetition (SM-2)**: Chu kỳ ôn tập tự động tính toán dựa trên kết quả vuốt thẻ để tối ưu hóa khả năng ghi nhớ dài hạn.
+## Local Setup
 
-### 2. Luyện viết & Tập viết tay (Writing Practice)
-
-- **Tập viết tay & Gõ phím**: Hỗ trợ vẽ nét chữ Hán trực quan (Handwrite) hoặc gõ bính âm để nhập chữ Hán (Type).
-- **Giới hạn viết độc lập**: Giới hạn số lượng Hán tự mới được luyện viết mỗi ngày (tính riêng biệt với giới hạn học từ vựng).
-- **Tự động chuyển chế độ Ôn tập**:
-  - Khi chưa đạt giới hạn: Luyện tập viết **các từ mới hoàn toàn**.
-  - Khi đã đạt giới hạn: Tự động đổi sang chế độ **"Ôn viết"** và **"Ôn tập viết"** để luyện viết lại các từ đã từng thực hành trước đó.
-
-### 3. Trắc nghiệm ôn tập (Practice Quiz)
-
-- Hệ thống tự động tạo câu hỏi trắc nghiệm **chỉ từ các từ vựng người dùng đã từng học**.
-- Hỗ trợ chọn số lượng câu hỏi và làm Quiz tổng hợp chéo các bộ từ vựng (`/practice/today`).
-- Việc làm trắc nghiệm ôn tập hoàn toàn không ảnh hưởng đến chu kỳ Spaced Repetition của từ vựng.
-
-### 4. Tra từ điển Inline (Dictionary Search)
-
-- Tra từ vựng trực tiếp trên ô tìm kiếm nhanh.
-- Chi tiết nghĩa, bính âm, câu ví dụ và ghi chú hiển thị dạng mở rộng ngay tại chỗ (Inline Collapse) không gây che khuất màn hình hay chuyển trang.
-
----
-
-## Hướng dẫn cài đặt & Chạy local
-
-1. **Cài đặt dependencies**:
-
+1. Copy environment variables:
    ```bash
-   npm install
+   cp .env.example .env
    ```
-
-2. **Cấu hình môi trường**: Tạo file `.env` ở thư mục gốc và điền các tham số:
-
-   ```env
-   DATABASE_URL="postgresql://username:password@host:port/database?schema=chinese_learn"
-   DIRECT_URL="postgresql://username:password@host:port/database?schema=chinese_learn"
-   AUTH_SECRET="your-next-auth-random-secret-key"
-   ```
-
-3. **Cập nhật database & Sinh mã Prisma Client**:
-
+2. Set `DATABASE_URL` (PostgreSQL). Optionally set `SEED_SECRET`, `AUTH_SECRET`, `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET`, and `SUPABASE_AUDIO_STORAGE_URL`.
+3. Install dependencies and generate Prisma client:
    ```bash
-   npx prisma db push
+   npm ci
    npx prisma generate
    ```
-
-4. **Đổ dữ liệu mẫu (Seed)**:
-
+4. Seed vocabulary decks (optional):
    ```bash
    npm run seed
    ```
-
-5. **Chạy server local**:
-
+5. Run verification:
    ```bash
-   npm run dev
+   npm run typecheck
+   npm run lint
+   npm test
+   npm run build
    ```
 
-   Mở <http://localhost:3000> trên trình duyệt để trải nghiệm.
+## Automated Tests
 
----
+Tests run with Vitest (`tests/core.test.ts`):
+
+- Spaced-repetition interval progression, lapse resets, quality clamping, and swipe mapping.
+- `POST /api/seed` production lock and constant-time secret verification.
+- `GET /api/audio/[filename]` path traversal, null-byte, and malformed filename rejection.
+
+## Tech Stack
+
+- **Frontend**: Next.js 16, React 19, TypeScript, Mantine 9, Tailwind CSS v4, Motion, TanStack Query, Zustand, Hanzi Writer
+- **Backend & Data**: Next.js Route Handlers, Prisma ORM 7 (`@prisma/adapter-pg`), PostgreSQL, NextAuth v5
+- **Testing & CI**: Vitest, ESLint, GitHub Actions (`.github/workflows/ci.yml`)

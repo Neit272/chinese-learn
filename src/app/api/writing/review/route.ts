@@ -6,8 +6,13 @@ export async function POST(req: Request) {
   const userId = await getUserId();
   const { cardId } = await req.json();
 
-  if (!cardId) {
-    return NextResponse.json({ error: "cardId is required" }, { status: 400 });
+  if (!cardId || typeof cardId !== "string") {
+    return NextResponse.json({ error: "cardId must be a non-empty string" }, { status: 400 });
+  }
+
+  const card = await prisma.card.findUnique({ where: { id: cardId }, select: { id: true } });
+  if (!card) {
+    return NextResponse.json({ error: "Card not found" }, { status: 404 });
   }
 
   // Record that the user completed writing this card

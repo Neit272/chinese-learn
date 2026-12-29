@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { readFileSync, existsSync } from "fs";
-import { join } from "path";
+import { basename, join } from "path";
+import { isValidAudioFilename } from "@/lib/security";
 
 function getSupabaseStorageBase(): string | null {
   if (process.env.SUPABASE_AUDIO_STORAGE_URL) {
@@ -26,12 +27,12 @@ export async function GET(
 ) {
   const { filename } = await params;
 
-  if (!filename.match(/^[a-f0-9]{24}_(male|female|example)\.mp3$/)) {
+  if (!isValidAudioFilename(filename)) {
     return NextResponse.json({ error: "Invalid filename" }, { status: 400 });
   }
 
   const type = filename.includes("_example") ? "examples" : "phonetics";
-  const filePath = join(process.cwd(), "data", "baolingo_audio", type, filename);
+  const filePath = join(process.cwd(), "data", "baolingo_audio", type, basename(filename));
 
   // 1. Serve from local filesystem if present (e.g. in local development)
   if (existsSync(filePath)) {

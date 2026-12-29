@@ -1,6 +1,14 @@
 import { NextResponse } from "next/server";
+import { isSeedAuthorized } from "@/lib/security";
 
-export async function POST() {
+export async function POST(request: Request) {
+  if (!isSeedAuthorized(request)) {
+    return NextResponse.json(
+      { success: false, error: "Forbidden: seeding is disabled or unauthorized" },
+      { status: 403 }
+    );
+  }
+
   try {
     const { execSync } = await import("child_process");
     execSync("npx tsx prisma/seed.ts", {

@@ -15,8 +15,25 @@ export async function POST(request: Request) {
       );
     }
 
-    const limit = Math.max(1, Math.min(100, Number(newCardLimit)));
-    const wLimit = writingLimit !== undefined ? Math.max(1, Math.min(100, Number(writingLimit))) : undefined;
+    const parsedLimit = Number(newCardLimit);
+    if (!Number.isFinite(parsedLimit)) {
+      return NextResponse.json(
+        { error: "newCardLimit must be a finite number" },
+        { status: 400 }
+      );
+    }
+    const limit = Math.max(1, Math.min(100, Math.round(parsedLimit)));
+    let wLimit: number | undefined;
+    if (writingLimit !== undefined) {
+      const parsedWLimit = Number(writingLimit);
+      if (!Number.isFinite(parsedWLimit)) {
+        return NextResponse.json(
+          { error: "writingLimit must be a finite number" },
+          { status: 400 }
+        );
+      }
+      wLimit = Math.max(1, Math.min(100, Math.round(parsedWLimit)));
+    }
 
     const user = await prisma.user.update({
       where: { id: userId },
